@@ -13,7 +13,6 @@
 * ElAntonius's Feat Pack
 * Enchanting Crafting Ingredients
 * Enhanced Vision
-* Faster Time Scale
 * Feats - Savage Attacker - Tough - War Caster
 * Fighter Spell Shield
 * Fighter Subclass - Tactician
