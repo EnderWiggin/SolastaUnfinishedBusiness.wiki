@@ -14,7 +14,11 @@ I recognize that there are plenty of players for whom avoiding melee is not what
 
 ## Builds
 
+[Become Death](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/Become-Death)
+
 [The Avatar](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Avatar)
+
+[The Holy Terror](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Holy-Terror)
 
 [The Law of Nature](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Law-of-Nature)
 
