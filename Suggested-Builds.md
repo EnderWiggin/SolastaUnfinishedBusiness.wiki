@@ -12,3 +12,12 @@ As a result, you will see a heavy presence of area control, enemy movement and a
 
 I recognize that there are plenty of players for whom avoiding melee is not what they enjoy, and for whom doing a bunch of weapon damage and scraping through encounters by the skin of their teeth is more fun than grinding down incapacitated or immobilized enemies. If that's you, you might still want to include 1-2 of these builds in a party, but you probably don't want to fill a whole party with them. I suggest checking out @Lyraele's excellent melee builds.
 
+## Builds
+
+[The Avatar](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Avatar)
+
+[The Lunar Assassin](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Lunar-Assassin)
+
+[The Primal Protector](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Primal-Protector)
+
+[The Sorlock](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Sorlock)
