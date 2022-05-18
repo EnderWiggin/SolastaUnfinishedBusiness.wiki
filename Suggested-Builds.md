@@ -16,6 +16,8 @@ I recognize that there are plenty of players for whom avoiding melee is not what
 
 [The Avatar](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Avatar)
 
+[The Law of Nature](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Law-of-Nature)
+
 [The Lunar Assassin](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Lunar-Assassin)
 
 [The Primal Protector](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Primal-Protector)
