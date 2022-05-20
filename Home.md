@@ -124,6 +124,7 @@ All settings start disabled by default. On first start the mod will display an w
 
 
 
+1. **Monk [beta]**: Monks are united in their ability to magically harness the energy that flows in their bodies. Whether channeled as a striking display of combat prowess or a subtler focus of defensive ability and speed, this energy infuses all that a monk does.
 1. **Tinkerer**: Tinkerers are inventors, alchemists, and more. They bridge the space between magic and technology
 1. **Warlock**: Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular
 1. **Witch**: Afflicted by a sinister curse, witches can spin dark magic into Maledictions, which they use to debilitate foes. They are also accompanied by their familiars, loyal magical companions which they use to deal the killing blow
@@ -195,7 +196,7 @@ While you are not wearing any armor, your AC equals 10 + your Dexterity modifier
 1. **Fighting Style: Great Weapon**: When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die. You must use the new roll, even if it is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain this benefit
 1. **Fighting Style: Protection**: When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield
 1. **Fighting Style: Pugilist**: While you are completely unarmed, your unarmed strikes deal an additional d8 of damage and you can punch with your offhand as a bonus action
-1. **Fighting Style: Titan Fighting**: You increase your melee attack damage by +2
+1. **Fighting Style: Titan Fighting**: You gain a +2 hit against creatures of size large or bigger
 1. **Fighting Style: Two Weapon**: When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack
 1. **Fighting Surge (Dexterity)**: Increase your Dexterity by 1, to a maximum of 20.
 On your turn, you can take one additional action on top of your regular action and a possible bonus action. Once you use this feature, you must finish a long rest before you can use it again
@@ -262,7 +263,7 @@ While you are not wearing any armor, your AC equals 10 + your Dexterity modifier
 1. **Blind Fighting**: You have blindsight with a range of 10 feet
 1. **Crippling**: Reduce the speed of your opponent on a melee attack hit to 10 until the end of the next turn
 1. **Pugilist**: While you are completely unarmed, your unarmed strikes deal an additional d8 of damage and you can punch with your offhand as a bonus action
-1. **Titan Fighting**: You increase your melee attack damage by +2
+1. **Titan Fighting**: You gain a +2 hit against creatures of size large or bigger
 
 
 ## **Spells**
@@ -349,3 +350,5 @@ Regardless of its current hit points, a celestial, an elemental, a fey, or a fie
 1. **Shield**: Shield of Sturdiness, Shield of Robustness, Shield of Survival, Shield of Flame Dancing, Shield of Frost Walking, Shield of Deflection
 1. **Hide Armor**: Hide Armor of Sturdiness, Hide Armor of Robustness, Hide Armor of Survival, Hide Armor of Flame Dancing, Hide Armor of Frost Walking, Hide Armor of Deflection
 1. **Studded Leather**: Studded Leather of Sturdiness, Studded Leather of Robustness, Studded Leather of Survival, Studded Leather of Flame Dancing, Studded Leather of Frost Walking, Studded Leather of Deflection
+
+
