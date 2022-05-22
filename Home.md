@@ -1,4 +1,3 @@
-
 ## ***Solasta Community Expansion***
 
 This is a collection of work from the Solasta modding community. It includes multiclass, races, classes, subclasses, feats, fighting styles, spells, items, crafting recipes, gameplay options, UI improvements, Dungeon Maker improvements and more. The general philosophy is everything is optional to enable, so you can install the mod and then enable the pieces you want. There are some minor bug fixes that are enabled by default.
@@ -12,27 +11,27 @@ This is now a standalone mod. Please uninstall any other mod from your mods fold
 
 
 * **AceHigh**: SoulBlade subclass, Tactician subclass, Power Attack and Reckless Fury feats, no identification
-* **Bazou**: Witch class
+* **Bazou**: Witch class, Fighting Styles
 * **Boofat**: alwaysAlt
 * **Burtsev-Alexey**: deep copy algorithm
-* **ChrisJohnDigital**: head developer, crafting, faction relations, feats, fighting styles, items, subclasses, progression
+* **ChrisJohnDigital**: Tinkerer class, crafting, faction relations, feats, fighting styles, items, subclasses, progression
 * **Dreadmaker**: Forest Guardian subclass
-* **DubhHerder**: 7th, 8th and 9th level spells, Crafty Feats migration, bug models replacement, additional high level monsters, Warlock class, subclasses
+* **DubhHerder**: 7th, 8th and 9th level spells, Crafty Feats migration, bug models replacement, additional high level monsters, Warlock class and subclasses
 * **ElAntonious**: Arcanist subclass, Torchbearer and Dual Flurry feats
 * **Esker**: Warlock class design, quality assurance
-* **Holic75**: SolastaModHelpers patches, SolastaExtraContent races, cantrips, spells, sprites
-* **ImpPhil**: adv/dis rules, conjurations control, auto-equip, location rotation in DM, monster's health, pause UI, sorting, stocks prices, no attunement, xp scaling, character export, save by location, combat camera, diagnostics, custom icons, refactor, screen map
+* **Holic75**: SolastaModHelpers and SolastaExtraContent
+* **ImpPhil**: adv/dis rules, conjurations control, auto-equip, monster's health, pause UI, sorting, stocks prices, no attunement, xp scaling, character export, save by location, combat camera, diagnostics, custom icons, refactor, screen map
 * **Lyraele**: Warlock class design, quality assurance
 * **Narria**: modKit creator, developer
 * **Nd**: Opportunist subclass
 * **PraiseThyBus**: quality assurance
 * **RedOrca**: Path of the Light subclass, Indomitable Might
-* **SilverGriffon**: PickPocket, lore friendly names, crafty feats, face unlocks, sylvan armor unlock, empress garb skins, arcane foci items, belt of dwarvenkin, merchants
+* **SilverGriffon**: PickPocket, lore friendly names, crafty feats, face unlocks, sylvan armor unlock, empress garb skins, arcane foci items, belt of dwarvenkin, merchants, spells
 * **Sinai-dev**: Unity Explorer UI standalone
 * **Spacehamster**: dataminer
-* **TPABOBAP**: Warlock class design, improvements and refactor, Level Up improvements, Tinkerer improvements, Holic patches 
+* **TPABOBAP**: Monk class, Warlock improvements, Tinkerer improvements, Level Up improvements, Holic75's code integration
 * **View619**: Darkvision, Superior Dark Vision
-* **Zappastuff**: multiclass, level 20, respec, level down, encounters, dungeon maker editor & pro, party size, screen gadgets highlights, inventory sorting, epic points, teleport, mod UI, diagnostics, integration, arcane defense/precision, brutal thug, charismatic defense/precision, fast hands, fighting surge, marksman, metamagic, primal, shady and wise defense/precision feats, races and spells migration, warlock pact magic, refactor
+* **Zappastuff**: multiclass, level 20, respec, level down, encounters, dungeon maker pro, party size, screen gadgets highlights, inventory sorting, epic points, teleport, mod UI, diagnostics, feats, pact magic, Holic75's code integration
 
 
 ## **How to Install**
@@ -84,33 +83,33 @@ You can contribute to this work at [Source Code (MIT License)](https://github.co
 All settings start disabled by default. On first start the mod will display an welcome message and open the UMM Mod UI settings again.
 
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/01-Character-General.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/01-Character-General.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/02-Character-ClassesSubclasses.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/02-Character-ClassesSubclasses.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/03-Character-FeatsFightingStyles.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/03-Character-FeatsFightingStyles.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/04-Character-Spells.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/04-Character-Spells.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/05-Gameplay-Rules.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/05-Gameplay-Rules.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/06-Gameplay-ItemsCraftingMerchants.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/06-Gameplay-ItemsCraftingMerchants.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/07-Gameplay-Tools.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/07-Gameplay-Tools.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/08-Interface-DungeonMaker.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/08-Interface-DungeonMaker.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/09-Interface-GameUi.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/09-Interface-GameUi.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/10-Interface-KeyboardMouse.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/10-Interface-KeyboardMouse.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/11-Encounters-General.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/11-Encounters-General.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/12-Encounters-Bestiary.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/12-Encounters-Bestiary.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/13-Encounters-Pool.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/13-Encounters-Pool.png?raw=true)
-
+[line]
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/14-CreditsDiagnostics-Credits.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/14-CreditsDiagnostics-Credits.png?raw=true)
-
+[line]
 
 ## **Races**
 
@@ -124,7 +123,7 @@ All settings start disabled by default. On first start the mod will display an w
 
 
 
-1. **Monk [beta]**: Monks are united in their ability to magically harness the energy that flows in their bodies. Whether channeled as a striking display of combat prowess or a subtler focus of defensive ability and speed, this energy infuses all that a monk does.
+1. **Monk [beta]**: Monks are united in their ability to magically harness the energy that flows in their bodies. Whether channeled as a striking display of combat prowess or a subtler focus of defensive ability and speed, this energy infuses all that a monk does
 1. **Tinkerer**: Tinkerers are inventors, alchemists, and more. They bridge the space between magic and technology
 1. **Warlock**: Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular
 1. **Witch**: Afflicted by a sinister curse, witches can spin dark magic into Maledictions, which they use to debilitate foes. They are also accompanied by their familiars, loyal magical companions which they use to deal the killing blow
@@ -147,6 +146,8 @@ All settings start disabled by default. On first start the mod will display an w
 1. **MoonLit Pact**: Your patron is a spirit of the moon, an entity that embodies the cyclical nature of light and darkness. These spirits seek to maintain the power of the moon over the night sky while keeping profane powers that stalk the darkness at bay and task their warlocks with the same, granting them command over the powers of the moon and its effects
 1. **Rift Walker Pact**: Your patron is one of the rare beings who calls the void between worlds their home. They slip between the planes with ease and the knowledge you have gained from interacting with them allows you to harness lingering rift engeries to your benefit within solasta. You might be sometimes filled with a longing for the distant realm of your patron, a desire to wander between dimensions for the rest of your days, or watch for signs of another Rift event, either to prevent or encourage
 1. **Toad King Pact**: Fey, demon or abberation caused by the Cataclysm, the true nature of the Toad King is not known, but it is known that the Toad King rules a large area of swamps and marshes within the Badlands and offers power to those willing to serve
+1. **Way of the Open Hand**: [update after features implemented]
+Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm
 
 
 ## **Official Classes Subclasses**
@@ -184,7 +185,7 @@ While you are not wearing any armor, your AC equals 10 + your Dexterity modifier
 1. **Chef (Wisdom)**: You gain +1 to Wisdom. Spend 1 hour to cook a meal to heal yourself and your companions. Once a day you may spend an hour to cook treats that provide temporary HP when eaten
 1. **Dual Flurry**: You are a master of fighting with paired weapons. On any turn where you hit twice with melee attacks while wielding a weapon in each hand, you may make an additional off-hand attack
 1. **Dual Weapon Defense**: When yielding 2 weapons your AC increases by 1
-1. **Fast Hands**: You gain a Cunning Action and can use the Bonus Action granted by it to make a Dexterity (Sleight of Hand) check, use your thieves’ tools to Disarm a trap or open a lock, or take the Use an Object action
+1. **Fast Hands**: You gain a Cunning Action and can use the Bonus Action granted by it to make a Dexterity (Sleight of Hand) check, use your thieves' tools to Disarm a trap or open a lock, or take the Use an Object action
 1. **Fey Teleportation (Charisma)**: Increase Charisma attribute by 1. Gain the ability to Misty Step once per short rest and learn the spell. Gain proficiency in Tirmarian
 1. **Fey Teleportation (Intelligence)**: Increase Intelligence attribute by 1. Gain the ability to Misty Step once per short rest and learn the spell. Gain proficiency in Tirmarian
 1. **Fey Teleportation (Wisdom)**: Increase Wisdom attribute by 1. Gain the ability to Misty Step once per short rest and learn the spell. Gain proficiency in Tirmarian
@@ -250,7 +251,7 @@ Once per turn, you can deal an extra 1d6 damage to one creature you hit with an 
 1. **Toxicologist (Wisdom)**: +1 Wisdom, Proficiency or Expertise with Poisoner's Kit and Medicine
 1. **War Caster**: You gain advantage on checks to maintain concentration.
 You gain the ability to perform the somatic component of spells even with full hands.
-When a hostile creature's movement provokes an opportunity attack from you, you can use your reaction to cast a cantrip at the creature, rather than making an opportunity attack. The cantrip must have a casting time of 1 action or bonus action and must target only that creature.
+When a hostile creature's movement provokes an opportunity attack from you, you can use your reaction to cast a cantrip at the creature, rather than making an opportunity attack. The cantrip must have a casting time of 1 action or bonus action and must target only that creature
 1. **Wise Defense**: Increase your Wisdom by 1, to a maximum of 20.
 While you are not wearing any armor, your AC equals 10 + your Dexterity modifier + your Wisdom modifier
 1. **Wise Precision**: When active on a weapon, it's attacks count as Magical and you use your wisdom for your attack and damage rolls. It has 1 minute duration and can be used twice before a long rest
@@ -276,9 +277,7 @@ While you are not wearing any armor, your AC equals 10 + your Dexterity modifier
 1. **Eldritch Blast**: A beam of crackling energy streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 force damage.
 The spell creates more than one beam when you reach higher levels: two beams at 5th level, three beams at 11th level, and four beams at 17th level. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam
 1. **Eldritch Orb**: You fling a ball of eldritch energy at a creature or object within range and deal force damage in small radius
-1. **Illuminating Sphere**: <b><i>Morwenna's Illuminating Sphere</i></b> causes light sources such as torches and mana lamps in the area of effect to light up. 
-
-<i>"Don't worry, its highly unlikely to ignite torches or candles in packs or pockets. Probably."  -Morwenna Leafheart</i>
+1. **Illuminating Sphere**: Causes light sources such as torches and mana lamps in the area of effect to light up
 1. **Minor Lifesteal**: You drain life energy from a hostile creature you can see within range. You then heal hit points equal to the amount of damage dealt. This spell has no effect on undead or constructs
 1. **Resonating Strike**: Select one creature within melee range of you and a different creature that you can see within 5 feet of main target. You make a melee attack with current weapon against first creature. On a hit, the target suffers the weapon attack's normal effects, and resonating sound leaps to second target, dealing thunder damage equal to your spellcasting ability modifier.
 At 5th level, the melee attack deals extra 1d8 thunder damage to the target on a hit, and the thunder damage to the second creature increases to 1d8 + your spellcasting ability modifier. Both damage rolls increase by 1d8 at 11th and 17th levels
@@ -287,13 +286,9 @@ At 5th level, the melee attack deals extra 1d8 thunder damage to the target on a
 At 5th level, the melee attack deals an extra 1d8 radiant damage to the target. The damage increases by another 1d8 at 11th level and 17th level
 1. **Find Familiar**: You gain the service of a familiar
 1. **Hellish Rebuke**: You point your finger, and the creature that damaged you is momentarily surrounded by hellish flames. The creature must make a Dexterity saving throw. It takes 2d10 fire damage on a failed save, or half as much damage on a successful one
-1. **Mule**: The recipient of this spell is able to ignore the effects of heavy loads or armor on movement speed. They can also carry slightly more weight. 
-
-<i>"If they have to come along, they might as well carry your stuff."  -Morwenna Leafheart</i>
+1. **Mule**: The recipient of this spell is able to ignore the effects of heavy loads or armor on movement speed. They can also carry slightly more weight
 1. **Pact Mark**: You place a mark form your pact onto a creature you can see within 90ft. It becomes vulnerable to you and takes an additional 1d6 damage whenever you hit it with an attack (physical or spell attack). This damage is the same type as the attack that hits
-1. **Radiant Motes**: <b><i>Morwenna's Radiant Motes</i></b> unleashes a swarm of radiant projectiles that deal minor damage, but never miss. Targets may radiate light for up to 1 minute. 
-
-<i>"I got the inspiration from watching a Dwarf being overwhelmed by scorching badlands fireflies. Good times."  -Morwenna Leafheart</i>
+1. **Radiant Motes**: Unleashes a swarm of radiant projectiles that deal minor damage, but never miss. Targets may radiate light for up to 1 minute
 1. **Petal Storm**: Choose an unoccupied 15-foot cube of air that you can see within range. An elemental force of swirling winds appears in the cube and lasts for the spell's duration. The cloud heavily obscures its area. Any creature that enters the storm for the first time on a turn or starts its turn there must make a Strength saving throw. On a failed save, the creature takes 3d4 slashing damage. As a bonus action, you can move the storm up to 30 feet in any direction
 1. **Protect Threshold**: Tracing arcane sigils along its boundary, you can ward a doorway, window, or other portal from entry. For the duration, an invisible eldritch creature stalks the warded portal. Any creature that attempts to pass through the portal must make a Wisdom saving throw or take 4d6 psychic damage, or half as much on a successful save
 1. **Earth Tremor**: You strike the ground and unleash a tremor of seismic force, hurling up earth, rock, and sand
@@ -305,7 +300,7 @@ At 5th level, the melee attack deals an extra 1d8 radiant damage to the target. 
 40 hit points or fewer: deafened and blinded for 10 minutes
 30 hit points or fewer: blinded, deafened, and stunned for 1 hour
 20 hit points or fewer: killed instantly
-Regardless of its current hit points, a celestial, an elemental, a fey, or a fiend that fails its save is forced back to its plane of origin (if it isn’t there already) and can’t return to your current plane for 24 hours by any means short of a wish spell.
+Regardless of its current hit points, a celestial, an elemental, a fey, or a fiend that fails its save is forced back to its plane of origin (if it isn't there already) and can't return to your current plane for 24 hours by any means short of a wish spell.
 
 1. **Finger of Death (No Zombie)**: The target must make a Constitution saving throw. It takes 7d8 + 30 necrotic damage on a failed save, or half as much damage on a successful one
 1. **Reverse Gravity**: This spell reverses gravity in a 50-foot-radius, 100-foot-high cylinder centered on a point within range
@@ -350,5 +345,3 @@ Regardless of its current hit points, a celestial, an elemental, a fey, or a fie
 1. **Shield**: Shield of Sturdiness, Shield of Robustness, Shield of Survival, Shield of Flame Dancing, Shield of Frost Walking, Shield of Deflection
 1. **Hide Armor**: Hide Armor of Sturdiness, Hide Armor of Robustness, Hide Armor of Survival, Hide Armor of Flame Dancing, Hide Armor of Frost Walking, Hide Armor of Deflection
 1. **Studded Leather**: Studded Leather of Sturdiness, Studded Leather of Robustness, Studded Leather of Survival, Studded Leather of Flame Dancing, Studded Leather of Frost Walking, Studded Leather of Deflection
-
-
