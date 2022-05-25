@@ -9,7 +9,6 @@ This is now a standalone mod. Please uninstall any other mod from your mods fold
 ## **Credits**
 
 
-
 * **AceHigh**: SoulBlade subclass, Tactician subclass, Power Attack and Reckless Fury feats, no identification
 * **Bazou**: Witch class, Fighting Styles
 * **Boofat**: alwaysAlt
@@ -24,6 +23,7 @@ This is now a standalone mod. Please uninstall any other mod from your mods fold
 * **Lyraele**: Warlock class design, quality assurance
 * **Narria**: modKit creator, developer
 * **Nd**: Opportunist subclass
+* **Nyowwww**: Chinese translation
 * **PraiseThyBus**: quality assurance
 * **RedOrca**: Path of the Light subclass, Indomitable Might
 * **SilverGriffon**: PickPocket, lore friendly names, crafty feats, face unlocks, sylvan armor unlock, empress garb skins, arcane foci items, belt of dwarvenkin, merchants, spells
@@ -83,33 +83,33 @@ You can contribute to this work at [Source Code (MIT License)](https://github.co
 All settings start disabled by default. On first start the mod will display an welcome message and open the UMM Mod UI settings again.
 
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/01-Character-General.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/01-Character-General.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/02-Character-ClassesSubclasses.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/02-Character-ClassesSubclasses.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/03-Character-FeatsFightingStyles.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/03-Character-FeatsFightingStyles.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/04-Character-Spells.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/04-Character-Spells.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/05-Gameplay-Rules.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/05-Gameplay-Rules.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/06-Gameplay-ItemsCraftingMerchants.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/06-Gameplay-ItemsCraftingMerchants.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/07-Gameplay-Tools.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/07-Gameplay-Tools.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/08-Interface-DungeonMaker.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/08-Interface-DungeonMaker.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/09-Interface-GameUi.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/09-Interface-GameUi.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/10-Interface-KeyboardMouse.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/10-Interface-KeyboardMouse.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/11-Encounters-General.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/11-Encounters-General.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/12-Encounters-Bestiary.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/12-Encounters-Bestiary.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/13-Encounters-Pool.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/13-Encounters-Pool.png?raw=true)
-[line]
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/14-CreditsDiagnostics-Credits.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/14-CreditsDiagnostics-Credits.png?raw=true)
-[line]
+
 
 ## **Races**
 
@@ -146,8 +146,7 @@ All settings start disabled by default. On first start the mod will display an w
 1. **MoonLit Pact**: Your patron is a spirit of the moon, an entity that embodies the cyclical nature of light and darkness. These spirits seek to maintain the power of the moon over the night sky while keeping profane powers that stalk the darkness at bay and task their warlocks with the same, granting them command over the powers of the moon and its effects
 1. **Rift Walker Pact**: Your patron is one of the rare beings who calls the void between worlds their home. They slip between the planes with ease and the knowledge you have gained from interacting with them allows you to harness lingering rift engeries to your benefit within solasta. You might be sometimes filled with a longing for the distant realm of your patron, a desire to wander between dimensions for the rest of your days, or watch for signs of another Rift event, either to prevent or encourage
 1. **Toad King Pact**: Fey, demon or abberation caused by the Cataclysm, the true nature of the Toad King is not known, but it is known that the Toad King rules a large area of swamps and marshes within the Badlands and offers power to those willing to serve
-1. **Way of the Open Hand**: [update after features implemented]
-Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm
+1. **Way of the Open Hand**: Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm
 
 
 ## **Official Classes Subclasses**
@@ -227,7 +226,7 @@ You learn the Quickned metamagic and gain 2 sorcery points
 1. **Metamagic: Twinned**: Increase your Charisma by 1, to a maximum of 20.
 You learn the Twinned metamagic and gain 2 sorcery points
 1. **Pickpocket**: You gain proficiency with Sleight Of Hand, or expertise if already proficient. You also have advantage on Sleight of Hand Dexterity checks
-1. **Power attack**: You learned to trade accuracy to lander deadlier/harder blows. You can choose to take a -3 penalty to your to hit in order to do more damage (+3 damage for one handed weapons, +6 damage for two handed weapons). Lasts for the whole turn once activated. Works with melee and ranged weapons
+1. **Power attack**: You learned to trade accuracy to land deadlier blows. You can choose to take a -Proficiency Bonus penalty to your to hit in order to do more damage (+Proficiency Bonus damage for one handed weapons, double that for two handed and versatile weapons). Works only with melee weapons.
 1. **Primal Rage (Constitution)**: Increase your Constitution by 1, to a maximum of 20.
 You can enter a rage as a bonus action as defined in the Barbarian's rage class feature with a +1 rage damage that can stack with Barbarian's rage. Once you have raged this way you must finish a long rest before using this feature again.
 While you are not wearing any armor, your AC equals 10 + your Dexterity modifier + your Constitution modifier
@@ -344,4 +343,5 @@ Regardless of its current hit points, a celestial, an elemental, a fey, or a fie
 1. **Shield [Wooden]**: Wooden Shield of Sturdiness, Wooden Shield of Robustness, Wooden Shield of Survival, Wooden Shield of Flame Dancing, Wooden Shield of Frost Walking, Wooden Shield of Deflection
 1. **Shield**: Shield of Sturdiness, Shield of Robustness, Shield of Survival, Shield of Flame Dancing, Shield of Frost Walking, Shield of Deflection
 1. **Hide Armor**: Hide Armor of Sturdiness, Hide Armor of Robustness, Hide Armor of Survival, Hide Armor of Flame Dancing, Hide Armor of Frost Walking, Hide Armor of Deflection
+1. **Leather Druid**: Druid Leather of Sturdiness, Druid Leather of Robustness, Druid Leather of Survival, Druid Leather of Flame Dancing, Druid Leather of Frost Walking, Druid Leather of Deflection
 1. **Studded Leather**: Studded Leather of Sturdiness, Studded Leather of Robustness, Studded Leather of Survival, Studded Leather of Flame Dancing, Studded Leather of Frost Walking, Studded Leather of Deflection
