@@ -46,3 +46,11 @@ For example, the "classic" D&D party is a balanced party. It features:
 - Wizard (controller, blaster, AoE)
 
 Other balanced  party compositions are possible, and even often more effective than the classic party, but the classic is a classic for a reason, it pretty handily covers every role with 4 characters. Specialized parties will tend to pick a narrower range of roles, but have more characters covering that role, and often in ways where the overlaps amplify one another in effect. So it’s a thing, and it can be quite effective, I just rarely do it. It is an exercise for the reader to decide what their individual tastes in character and party building are, do what is fun for you, we’re here for the fun.
+
+## Builds
+
+[Spiritual Guardian](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/Spiritual-Guardian)
+
+[Knight of The Inquisition](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/Knight-of-The-Inquisition)
+
+[The Whispering Death](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Whispering-Death)
