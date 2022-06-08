@@ -1,10 +1,10 @@
 # The (Spiritual) Guardian
 
-**Primary Combat Role:** Area of Effect Damage (Spirit Guardians and Fireball), Buffs (Bless and Aid)
-**Secondary Combat Roles:** Single-Target Damage (melee or blade cantrip), Heals (Healing Word)
-**Out of Combat Role:** Resurrection (Revivify)
-**Lineage:** Half Elf
-**Background:** Acolyte
+**Primary Combat Role:** Area of Effect Damage (Spirit Guardians and Fireball), Buffs (Bless and Aid)   
+**Secondary Combat Roles:** Single-Target Damage (melee or blade cantrip), Heals (Healing Word)   
+**Out of Combat Role:** Resurrection (Revivify)   
+**Lineage:** Half Elf   
+**Background:** Acolyte   
 
 ## Build Notes
 
@@ -12,12 +12,12 @@ We start as Fighter for CON save proficiency, heavy armor proficiency, and the d
 
 ## Ability Scores
 
-**STR:** 14 _+1_
-DEX: 8
-**CON:** 15 _+1_
-INT: 8
-**WIS:** 17 _+2_
-**CHA:** 13
+**STR:** 14 _+1_   
+DEX: 8   
+**CON:** 15 _+1_   
+INT: 8   
+**WIS:** 17 _+2_   
+**CHA:** 13   
 
 ## Level Progression
 
@@ -36,18 +36,18 @@ INT: 8
 
 ## Spell Selection
 
-1. —-
+1. --
 2. ^Magic Missile, ^Shield of Faith, **Bless**, **Healing Word**, _Light_, _Guidance_, _Sparkle_
-3. —-
+3. --
 4. ^Acid Arrow, ^Flaming Sphere, Spiritual Weapon, **Aid**
-5. —-
+5. --
 5. ^**Fireball**, ^Haste, **Spirit Guardians**
-6. —-
+6. --
 7. ^**Shield**, _Sunlit Blade_, _Resonating Strike_, _Minor Lifesteal_
-8. —-
+8. --
 9. ^Stoneskin, ^Phantasmal Killer
-10. ---
-11. —-
+10. --
+11. --
 12. ^**Misty Step**, Knock, Blur or Invisibility
 
 ^spell denotes a spell granted by a subclass, **spell** denotes a recommended spell, and _cantrip_ denotes a recommended cantrip

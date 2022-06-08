@@ -1,10 +1,10 @@
 # Knight of the Inquisition
 
-**Primary Combat Role:** Passive Buffs (Aura of Protection, Aura of Judgement, Aura of Courage), Active Buffs (Bless and Aid)
-**Secondary Combat Roles:**  Single-Target Damage (melee or blade cantrip or Eldritch Blast), Heals (Lay on Hands)
-**Out of Combat Role:** Negotiator, Resurrection (Revivify)
-**Lineage:** Half Elf
-**Background:** Aristocrat
+**Primary Combat Role:** Passive Buffs (Aura of Protection, Aura of Judgement, Aura of Courage), Active Buffs (Bless and Aid)   
+**Secondary Combat Roles:**  Single-Target Damage (melee or blade cantrip or Eldritch Blast), Heals (Lay on Hands)   
+**Out of Combat Role:** Negotiator, Resurrection (Revivify)   
+**Lineage:** Half Elf   
+**Background:** Aristocrat   
 
 ## Build Notes
 
@@ -12,12 +12,12 @@ We start as Paladin for heavy armor and defense fighting style (or dueling if we
 
 ## Ability Scores
 
-**STR:** 15 _+1_
-DEX: 8
-**CON:** 15 _+1_
-INT: 8
-WIS: 10
-**CHA:** 17 _+2_
+**STR:** 15 _+1_   
+DEX: 8   
+**CON:** 15 _+1_   
+INT: 8   
+WIS: 10   
+**CHA:** 17 _+2_   
 
 ## Level Progression
 
@@ -36,17 +36,17 @@ WIS: 10
 
 ## Spell Selection
 
-1. —-
+1. --
 2. Pact Mark, **Shield**, _Eldritch Blast_, _Sunlit Blade_
 3. **Bless**, **Shield of Faith**
 4. ^Guiding Bolt, ^**Protection vs Evil and Good**
-5. —-
+5. --
 6. ^**Hold Person**, ^Enhance Ability, **Aid**, Lesser Restoration, Protection from Poison
-7. ---
-8. —-
-9. ---
-10. —-
+7. --
+8. --
+9. --
+10. --
 11. ^**Hypnotic Pattern**, ^Haste, Revivify
-12. —-
+12. --
 
 ^spell denotes a spell granted by a subclass, **spell** denotes a recommended spell, and _cantrip_ denotes a recommended cantrip

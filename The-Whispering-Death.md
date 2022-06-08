@@ -1,10 +1,10 @@
 # The Whispering Death
 
-**Primary Combat Role:** Single Target Damage (ranged)
-**Secondary Combat Roles:** AoE Damage(Spike Growth)
-**Out of Combat Role:** Scout, Lockpicker, Heals (Goodberry)
-**Lineage:** Sylvan Elf
-**Background:** Spy
+**Primary Combat Role:** Single Target Damage (ranged)   
+**Secondary Combat Roles:** AoE Damage(Spike Growth)   
+**Out of Combat Role:** Scout, Lockpicker, Heals (Goodberry)   
+**Lineage:** Sylvan Elf   
+**Background:** Spy   
 
 ## Build Notes
 
@@ -12,12 +12,12 @@ We start as a Ranger, because we want to rush Archery Fighting Style and Extra A
 
 ## Ability Scores
 
-STR: 8
-**DEX:** 17 _+2_
-**CON:** 14 
-INT: 12
-**WIS:** 15 _+1_
-CHA: 8
+STR: 8   
+**DEX:** 17 _+2_   
+**CON:** 14    
+INT: 12   
+**WIS:** 15 _+1_   
+CHA: 8   
 
 ## Level Progression
 
@@ -36,17 +36,17 @@ CHA: 8
 
 ## Spell Selection
 
-1. —-
+1. --
 2. **Hunter's Mark**, **Goodberry**
 3. ^**Shield**, Cure Wounds
-4. ---
+4. --
 5. ^**Misty Step**, -Cure Wounds, **Spike Growth**, **Pass Without Trace*
-6. —--
-7. ---
-8. —--
-9. ---
-10. ---
-11. —-
-12. ---
+6. --
+7. --
+8. --
+9. --
+10. --
+11. --
+12. --
 
 ^spell denotes a spell granted by a subclass, **spell** denotes a recommended spell, and _cantrip_ denotes a recommended cantrip

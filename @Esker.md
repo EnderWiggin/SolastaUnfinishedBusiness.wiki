@@ -10,20 +10,14 @@ These builds are optimized for being able to take on the most challenging combat
 
 As a result, you will see a heavy presence of area control, enemy movement and action debuffs, and ranged damage in these builds, and little melee; though part of minimizing the risk of death is being equipped to survive when Plan A fails or can't be executed, and so every character has strong personal defenses. Usually that means getting at least Medium Armor and Shield proficiency and the Shield spell, though there are some exceptions for characters that emphasize Dexterity and have other ways to evade damage without compromising their primary role (such as the Moonlit Warlock's invisibility). 
 
-I recognize that there are plenty of players for whom avoiding melee is not what they enjoy, and for whom doing a bunch of weapon damage and scraping through encounters by the skin of their teeth is more fun than grinding down incapacitated or immobilized enemies. If that's you, you might still want to include 1-2 of these builds in a party, but you probably don't want to fill a whole party with them. I suggest checking out @Lyraele's excellent melee builds.
+I recognize that there are plenty of players for whom avoiding melee is not what they enjoy, and for whom doing a bunch of weapon damage and scraping through encounters by the skin of their teeth is more fun than grinding down incapacitated or immobilized enemies. If that's you, you might still want to include 1-2 of these builds in a party, but you probably don't want to fill a whole party with them. I suggest checking out @[[@Lyraele]]'s excellent melee builds.
 
 ## Builds
 
-[Become Death](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/Become-Death)
-
-[The Avatar](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Avatar)
-
-[The Holy Terror](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Holy-Terror)
-
-[The Law of Nature](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Law-of-Nature)
-
-[The Lunar Assassin](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Lunar-Assassin)
-
-[The Primal Protector](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Primal-Protector)
-
-[The Sorlock](https://github.com/SolastaMods/SolastaCommunityExpansion/wiki/The-Sorlock)
+- [[Become Death]]
+- [[The Avatar]]
+- [[The Holy Terror]]
+- [[The Law of Nature]]
+- [[The Lunar Assassin]]
+- [[The Primal Protector]]
+- [[The Sorlock]]
