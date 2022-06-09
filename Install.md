@@ -1,6 +1,7 @@
-## How to Install
+## **How to Install - Windows**
 
 **STEP 1:** Install Unity Mod Manager (UMM):
+
 
 *  Download Unity Mod Manager from [Nexus Mods](https://www.nexusmods.com/site/mods/21) and extract the zip to a folder of your preference [don't use the Solasta game folder].
 *  Start the program *UnityModManager.exe*
@@ -8,13 +9,39 @@
 *  Manually select the game folder in case UMM fails to auto detect it
 *  The Unity Mod Manager should now launch when game is launched
 
+
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-01.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-01.png?raw=true)
 
 **HINT:** Doorstop Proxy is the preferred install method but won't work on some Windows configurations or MacOS. Use the Assembly method as an alternative in case you don't see the UMM UI upon game launch.
 
 **STEP 2:** Install Community Expansion (CE):
 
+
 *  Download CE from the files section and drag and drop the zip over the UMM Mods tab
+
 
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-02.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-02.png?raw=true)
 
+## **How to Install - MacOS**
+
+**STEP 1:** Install Unity Mod Manager (UMM):
+
+
+*  Download the custom MacOS UMM from optional files on this mod, unzip and copy the **Contents** folder to the clipboard
+*  Open Steam or GOG client, navigate to your game library, select Solasta and *Browse Local Files*
+
+    ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-00.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-00.png?raw=true)
+
+*  Right-click **Solasta** and *Show Package Contents*
+
+    ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-01.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-01.png?raw=true)
+
+*  Paste here the contents folder from the clipboard. CHOOSE MERGE!
+
+    ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-02.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-02.png?raw=true)
+
+
+**STEP 2:** Install Community Expansion (CE):
+
+*  Create the folder **/Applications/Mods**
+*  Download CE from the files section, unzip and copy it under above folder

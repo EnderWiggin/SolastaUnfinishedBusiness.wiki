@@ -9,16 +9,19 @@
 * **Esker**: Warlock class design, quality assurance
 * **Holic75**: SolastaModHelpers and SolastaExtraContent
 * **ImpPhil**: adv/dis rules, conjurations control, auto-equip, monster's health, pause UI, sorting, stocks prices, no attunement, xp scaling, character export, save by location, combat camera, diagnostics, custom icons, refactor, screen map
+* **JetBrains**: 3 Rider full licenses
 * **Lyraele**: Warlock class design, quality assurance
 * **Narria**: modKit creator, developer
-* **Nd**: Opportunist subclass
-* **Nyowwww**: Chinese translation
+* **Nd**: Marshal subclass, Opportunist subclass
+* **Nyowwww**: Chinese translations
 * **PraiseThyBus**: quality assurance
+* **Tactical Adventures**: support to our initiative
 * **RedOrca**: Path of the Light subclass, Indomitable Might
 * **SilverGriffon**: PickPocket, lore friendly names, crafty feats, face unlocks, sylvan armor unlock, empress garb skins, arcane foci items, belt of dwarvenkin, merchants, spells
 * **Sinai-dev**: Unity Explorer UI standalone
 * **Spacehamster**: dataminer
-* **TPABOBAP**: Monk class, Warlock improvements, Tinkerer improvements, Level Up improvements, Holic75's code integration
+* **TPABOBAP**: Monk class and subclasses, Warlock improvements, Tinkerer improvements, Level Up improvements, Feats, Spells, infrastructure patches, Holic75's code integration
 * **View619**: Darkvision, Superior Dark Vision
-* **Zappastuff**: multiclass, level 20, respec, level down, encounters, dungeon maker pro, party size, screen gadgets highlights, inventory sorting, epic points, teleport, mod UI, diagnostics, feats, pact magic, Holic75's code integration
+* **Vylantze**: English terms review
+* **Zappastuff**: repository maintenance, translations, multiclass, level 20, respec, level down, default party, encounters, dungeon maker pro, party size, screen gadgets highlights, inventory sorting, epic points, teleport, mod UI, diagnostics, feats, pact magic, Infrastructure and QoL patches, Holic75's code integration
 

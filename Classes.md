@@ -18,6 +18,7 @@ The official implemention of **Fighter** and it's subclasses was part of the bas
 
 The Fighter subclasses added by the Community Expansion mod are:
 - **Marshal**: Skilled in studying enemies' weaknesses and coordinating attacks of other party member to exploit them, fighters who trained in this martial part are famous ochestrator of the battle field.
+- **Royal Knight**: A knight who inspires greatness in others by committing brave deeds in battle. A lone knight is a skilled warrior, but one leading a band of allies can transform even the most poorly equipped militia into a ferocious war band.
 - **Spell Shield**: Spell Shields are fighters that specialize in defense and protection. They use magic to aid their natural abilities.
 - **The Tactician**: The Tactician uses their knowledge and might on the battlefield to perform different gambits as they are needed. They can knock down foes, inspire their allies and get in deadly counter-strikes against their foes. _Mod note - This class re-uses channel divinity for these features._
 
@@ -27,6 +28,7 @@ _Monks are united in their ability to magically harness the energy that flows in
 
 The **Monk** has not been implemented officially by Tactical Adventures, and thus is only available via the Community Expansion mod. The subclasses of Monk are:
 - **Way of the Open Hand**: Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm.
+- **Way of the Distant Hand**: Practitioners of the Way of the Distant Hand train to make arrows an extension of their hands. They are proficent in using bows and delivering ki-empowered effects through arrows.
 
 ## Ranger
 
