@@ -27,7 +27,7 @@
 **STEP 1:** Install Unity Mod Manager (UMM):
 
 
-*  Download the custom MacOS UMM from optional files on this mod, unzip and copy the **Contents** folder to the clipboard
+*  Download the [custom MacOS UMM](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/MacOS/SolastaCommunityExpansion-UMM-MACOS.zip), unzip and copy the **Contents** folder to the clipboard
 *  Open Steam or GOG client, navigate to your game library, select Solasta and *Browse Local Files*
 
     ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-00.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-00.png?raw=true)
