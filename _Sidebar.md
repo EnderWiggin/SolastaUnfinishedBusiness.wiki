@@ -29,3 +29,5 @@
 - [[Knight of the Inquisition]]
 - [[Spiritual Guardian]]
 - [[The Whispering Death]]
+- [[Blaster of Elements]]
+- [[Praetorian Arcanist]]

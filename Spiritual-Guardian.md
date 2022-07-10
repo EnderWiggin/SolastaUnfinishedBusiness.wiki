@@ -32,7 +32,7 @@ INT: 8
 9. Cleric 7
 10. Cleric 8 [Feature: Scholar of Battle] [Feat: Telekinetic (WIS)] or [Feat: Tough] _if your Tinkerer is still giving you Mind Sharpener_
 11. Sorcerer 2 [Feature: Sorcery Points] [Feature: Flexible Casting]
-12. Sorcerer 3 [Metamagic: Extend Spell] [Metamagic: Quicken Spell]
+12. Sorcerer 3 [Metamagic: Empower Spell] or [Metamagic: Extend Spell] [Metamagic: Quicken Spell] _Use Empowered to get more damage out of Spirit Guardians or Fireball, use Extended Spell on large maps where you want to insure Spirit Guardians will last the entire level._
 
 ## Spell Selection
 
