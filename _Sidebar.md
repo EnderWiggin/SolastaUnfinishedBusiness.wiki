@@ -11,6 +11,8 @@
 - [[Lineages]]
 - [[Feats]]
 - [[Fighting Styles]]
+- [[Invocations]]
+- [[Races]]
 - [[Spells]]
 - [[Items and Crafting]]
 
