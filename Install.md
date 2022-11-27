@@ -14,10 +14,10 @@
 
 **HINT:** Doorstop Proxy is the preferred install method but won't work on some Windows configurations or MacOS. Use the Assembly method as an alternative in case you don't see the UMM UI upon game launch.
 
-**STEP 2:** Install Community Expansion (CE):
+**STEP 2:** Install Unfinished Business (UB):
 
 
-*  Download CE from the files section and drag and drop the zip over the UMM Mods tab
+*  Download UB from the files section and drag and drop the zip over the UMM Mods tab
 
 
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-02.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-02.png?raw=true)
@@ -41,7 +41,7 @@
     ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-02.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/macos-02.png?raw=true)
 
 
-**STEP 2:** Install Community Expansion (CE):
+**STEP 2:** Install Unfinished Business (UB):
 
 *  Create the folder **/Applications/Mods**
-*  Download CE from the files section, unzip and copy it under above folder
+*  Download UB from the files section, unzip and copy it under above folder
