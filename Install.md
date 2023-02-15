@@ -43,5 +43,5 @@
 
 **STEP 2:** Install Unfinished Business (UB):
 
-*  Create the folder **/Applications/Mods**
+*  Create the folder **/Applications/Mods**. Tip: The /Applications folder is the same folder where Mac keep the applications for all users. You can use Finder, click Applications on left bar, create Mods folder in this location.
 *  Download UB from the files section, unzip and copy it under above folder
