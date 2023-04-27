@@ -4,7 +4,6 @@
 - [[Home]]
 - [[Credits]]
 - [[Install]]
-- [[Settings]]
 
 ## Character Building Options
 - [[Classes]]
