@@ -5,15 +5,27 @@
 - [[Credits]]
 - [[Install]]
 
-## Character Building Options
+## Character Building Options [UB]
+- [[Races]]
 - [[Classes]]
-- [[Lineages]]
+- [[Subclasses]]
 - [[Feats]]
 - [[Fighting Styles]]
 - [[Invocations]]
-- [[Races]]
+- [[Metamagic]]
 - [[Spells]]
-- [[Items and Crafting]]
+- [[Armors and Weapons]]
+
+## Character Building Options [Vanilla]
+- [[Vanilla Races]]
+- [[Vanilla Classes]]
+- [[Vanilla Subclasses]]
+- [[Vanilla Feats]]
+- [[Vanilla Fighting Styles]]
+- [[Vanilla Invocations]]
+- [[Vanilla Metamagic]]
+- [[Vanilla Spells]]
+- [[Vanilla Armors and Weapons]]
 
 ## Suggested Character Builds
 
