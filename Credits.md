@@ -1,40 +1,80 @@
 
-# **Zappastuff**: maintenance, mod UI, infrastructure, gameplay, rules, quality of life, feats, fighting styles, invocations, metamagic, spells, Fairy, Half-elf, Roguish Acrobat, Roguish Arcane Scoundrel, Roguish Duelist, Roguish Slayer, College of Guts, College of Life, Circle of the Ancient Forest, Circle of the Eternal Grove, Wizard Bladedancer, Wizard Deadmaster, Sorcerous Field Manipulator, Sorcerous Forceblade, Sorcerous Sorr-Akkath, Oath of Dread, Oath of Hatred, Path of the Elements, Path of the Reaver, Path of the Savagery, Ranger Hellwalker, Ranger Lightbearer, Ranger Survivalist, Ranger Wildmaster, Martial Royal Knight, Martial Weapon Master, Way of the Discordance, Way of the Silhouette, Way of the Tempest, Innovation Artillerist, Multiclass
+# **Zappastuff**:
 
-# **TPABOBAP**: custom behaviors, game UI, infrastructure, gameplay, rules, quality of life, feats, fighting styles, invocations, metamagic, spells, quality of life, Patron Elementalist, Patron Moonlit, Patron Riftwalker, Patron Soulblade, Martial Tactician, Way of Distant Hand, Innovation Armor, Innovation Grenadier, Innovation Weapon, Inventor
+ maintenance, mod UI, infrastructure, gameplay, rules, quality of life, feats, fighting styles, invocations, metamagic, spells, Fairy, Half-elf, Roguish Acrobat, Roguish Arcane Scoundrel, Roguish Duelist, Roguish Slayer, College of Guts, College of Life, Circle of the Ancient Forest, Circle of the Eternal Grove, Wizard Bladedancer, Wizard Deadmaster, Sorcerous Field Manipulator, Sorcerous Forceblade, Sorcerous Sorr-Akkath, Oath of Dread, Oath of Hatred, Path of the Elements, Path of the Reaver, Path of the Savagery, Ranger Hellwalker, Ranger Lightbearer, Ranger Survivalist, Ranger Wildmaster, Martial Royal Knight, Martial Weapon Master, Way of the Discordance, Way of the Silhouette, Way of the Tempest, Innovation Artillerist, Multiclass
 
-# **ImpPhil**: api, builders, gameplay, rules, quality of life
+# **TPABOBAP**:
 
-# **ChrisJohnDigital**: builders, gameplay, feats, fighting styles, Wizard Arcane Fighter, Wizard Spellmaster, Martial Spell Shield
+ custom behaviors, game UI, infrastructure, gameplay, rules, quality of life, feats, fighting styles, invocations, metamagic, spells, quality of life, Patron Elementalist, Patron Moonlit, Patron Riftwalker, Patron Soulblade, Martial Tactician, Way of Distant Hand, Innovation Armor, Innovation Grenadier, Innovation Weapon, Inventor
 
-# **HiddenHax**: homebrew content design [Circle of the Eternal Grove, Path of the Elemental Fury, Path of the Reaver, Path of the Savagery, Oath of Dread, Roguish Arcane Scoundrel, Roguish Duelist, Roguish Slayer, Sorcerous Field Manipulator, Sorcerous Forceblade, Sorcerous Sorr-Akkath, Martial Weapon Master, Way of the Discordance, Way of the Dragon, Way of the Tempest]
+# **ImpPhil**:
 
-# **Haxermn**: spells, Domain Defiler, Domain Smith, Oath of Ancient, Oath of Hatred, Way of Dragon
+ api, builders, gameplay, rules, quality of life
 
-# **Nd**: College of Harlequin, College of Wardancer, Martial Marshal, Roguish Opportunist, Roguish Raven
+# **ChrisJohnDigital**:
 
-# **SilverGriffon**: gameplay, visuals, spells, Dark Elf, Draconic Kobold, Grey Dwarf, Sorcerous Divine Heart
+ builders, gameplay, feats, fighting styles, Wizard Arcane Fighter, Wizard Spellmaster, Martial Spell Shield
 
-# **tivie**: Circle of the Night, Path of the Spirits
+# **HiddenHax**:
 
-# **ElAntonius**: feats, fighting styles, Ranger Arcanist
+ homebrew content design [Circle of the Eternal Grove, Path of the Elemental Fury, Path of the Reaver, Path of the Savagery, Oath of Dread, Roguish Arcane Scoundrel, Roguish Duelist, Roguish Slayer, Sorcerous Field Manipulator, Sorcerous Forceblade, Sorcerous Sorr-Akkath, Martial Weapon Master, Way of the Discordance, Way of the Dragon, Way of the Tempest]
 
-# **RedOrca**: Path of the Light
+# **Haxermn**:
 
-# **DreadMaker**: Circle of the Forest Guardian
+ spells, Domain Defiler, Domain Smith, Oath of Ancient, Oath of Hatred, Way of Dragon
 
-# **Bazou**: fighting styles, rules, spells
+# **Nd**:
 
-# **Holic75**: spells, Bolgrif
+ College of Harlequin, College of Wardancer, Martial Marshal, Roguish Opportunist, Roguish Raven
 
-# **Taco**: homebrew content design [Roguish Acrobat, Defiler Domain, Oath of Altruism], fighting styles, races, subclasses, powers, weapons, favored terrain and preferred enemy icons
+# **SilverGriffon**:
 
-# **DubhHerder**: quality of life, spells, homebrew content design [Elementalist, Moonlit, Riftwalker]
+ gameplay, visuals, spells, Dark Elf, Draconic Kobold, Grey Dwarf, Sorcerous Divine Heart
 
-# **Stuffies12**: homebrew content design [Ranger Hellwalker, Ranger Lightbearer]
+# **tivie**:
 
-# **Earendil**: homebrew content design [Ranger Survivalist]
+ Circle of the Night, Path of the Spirits
 
-# **Narria**: modKit, mod UI improvements, Party Editor
+# **ElAntonius**:
 
-# **Pikachar2**: spells
+ feats, fighting styles, Ranger Arcanist
+
+# **RedOrca**:
+
+ Path of the Light
+
+# **DreadMaker**:
+
+ Circle of the Forest Guardian
+
+# **Bazou**:
+
+ fighting styles, rules, spells
+
+# **Holic75**:
+
+ spells, Bolgrif
+
+# **Taco**:
+
+ homebrew content design [Roguish Acrobat, Defiler Domain, Oath of Altruism], fighting styles, races, subclasses, powers, weapons, favored terrain and preferred enemy icons
+
+# **DubhHerder**:
+
+ quality of life, spells, homebrew content design [Elementalist, Moonlit, Riftwalker]
+
+# **Stuffies12**:
+
+ homebrew content design [Ranger Hellwalker, Ranger Lightbearer]
+
+# **Earendil**:
+
+ homebrew content design [Ranger Survivalist]
+
+# **Narria**:
+
+ modKit, mod UI improvements, Party Editor
+
+# **Pikachar2**:
+
+ spells
