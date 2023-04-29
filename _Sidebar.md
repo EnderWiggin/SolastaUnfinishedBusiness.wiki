@@ -5,7 +5,7 @@
 - [[Credits]]
 - [[Install]]
 
-## Character Building Options [UB]
+## Character Options [UB]
 - [[Races]]
 - [[Classes]]
 - [[Subclasses]]
@@ -16,7 +16,7 @@
 - [[Spells]]
 - [[Armors and Weapons]]
 
-## Character Building Options [Vanilla]
+## Character Options [Vanilla]
 - [[Vanilla Races]]
 - [[Vanilla Classes]]
 - [[Vanilla Subclasses]]
