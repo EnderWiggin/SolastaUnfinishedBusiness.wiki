@@ -102,7 +102,7 @@ This enchanted armor was created using the ancient knowledge of Manacalon's mast
 
 This enchanted dagger was forged by the priests of Misaye to fight giants and beasts.
 
-# CloakA
+# Cloak
 
 A simple outfit of leather, linen, and wool, showing signs of old age and dirt.
 
@@ -110,25 +110,7 @@ A simple outfit of leather, linen, and wool, showing signs of old age and dirt.
 
 This cloth was designed and enchanted by the clerics of a Tirmarian cult to equip their paladins.
 
-# ClothesDefiler
-
-ClothesDefiler
-
-# ClothesTabard
-
-Tabard
-
-# ClothesTabard
-
-Tabard
-
-# ClothesTabard
-
-Tabard
-
 # Club
-
-
 
 # Cog of Cohh
 
@@ -137,14 +119,6 @@ The exquisite craftsmanship of this cog ensures that the bearer is held in high 
 # Colthannin Chain
 
 This magical chain mail was designed for the sylvan fighters of Colthannin, who were not proficient with heavy armor.
-
-# Commoner's Clothing
-
-Basic clothing made of wool, leather, and linen.
-
-# Commoner's Clothing
-
-Basic clothing made of wool, leather, and linen.
 
 # Commoner's Clothing
 
@@ -159,18 +133,6 @@ A favorite of the Snow Alliance rangers, this crossbow is imbued with magic.
 A masterpiece of the Snow Alliance wizards of a long-lost tradition of Mountain Magicians.
 
 # Crossbow of Accuracy
-
-
-
-# Dagger
-
-
-
-# Dagger
-
-
-
-# Dagger
 
 
 
@@ -273,11 +235,6 @@ A nigh perfectly crafted gauntlet infused with powerful magic, its incredible sh
 # Greataxe
 
 
-
-# Greataxe
-
-
-
 # Greataxe +1
 
 A typical dwarven weapon, probably crafted by the smiths of the Snow Alliance.
@@ -350,10 +307,6 @@ A deadly weapon, designed and enchanted to pierce the heaviest armor.
 
 This crude armor consists of thick furs and pelts. It is commonly worn by barbarian tribes, evil humanoids, and other folk who lack access to the tools and materials needed to create better armor.
 
-# Hide
-
-This crude armor consists of thick furs and pelts. It is commonly worn by barbarian tribes, evil humanoids, and other folk who lack access to the tools and materials needed to create better armor.
-
 # Hide Armor +1
 
 Somehow, an enchanter deemed imbuing this hide armor with magic, making it more efficient.
@@ -374,14 +327,6 @@ Crafted by ancient druids, this hide armor gives you +1 protection and the abili
 
 
 
-# Javelin
-
-
-
-# Javelin
-
-
-
 # Javelin +1
 
 
@@ -389,10 +334,6 @@ Crafted by ancient druids, this hide armor gives you +1 protection and the abili
 # Kaikkonen Family Armor
 
 This scale mail is a family heirloom, made with the renowned craftsmanship of the dwarven master smiths of the Snow Alliance.
-
-# Leather
-
-
 
 # Leather
 
@@ -458,10 +399,6 @@ This enchanted weapon was created using the ancient knowledge of Colthannin's ma
 
 
 
-# Longsword
-
-
-
 # Longsword +1
 
 A Tirmarian inquisitor's longsword, blessed with divine magic.
@@ -501,10 +438,6 @@ This is the magical sword Annie is looking for. It seems strongly imbued with ma
 # Manacalon Morningstar +1
 
 A finely decorated morningstar used by the Manacalon Imperial shock troops, imbued with magic.
-
-# Maul
-
-A simple, good, and heavy maul to crush your opponents.
 
 # Maul
 
@@ -553,42 +486,6 @@ A cursed blade, forged by the ancient smiths of the Sorr-Akkath in the forges of
 # Noble Clothes
 
 Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# Noble Clothes
-
-Fine clothes of costly fabrics, decorated with gold or silver embroidery.
-
-# None
-
-
 
 # Ogre Javelin
 
@@ -862,10 +759,6 @@ This unique weapon is an Anfarel family treasure. It gives its wielder +2 to hit
 
 
 
-# Shield
-
-
-
 # Shield +1
 
 A light and sturdy magical shield, used by Manacalon Imperial shock troops.
@@ -873,10 +766,6 @@ A light and sturdy magical shield, used by Manacalon Imperial shock troops.
 # Shield +2
 
 A powerful magical shield used by the Tirmarian Golden Cavalry at the time of the Cataclysm.
-
-# Shortbow
-
-
 
 # Shortbow
 
@@ -897,10 +786,6 @@ This enchanted weapon was forged using the ancient knowledge of Colthannin's mas
 # Shortbow+1
 
 A superbly balanced enchanted shortbow from the Manacalon era, used by the Imperial scout corps.
-
-# Shortsword
-
-
 
 # Shortsword
 
@@ -930,10 +815,6 @@ A set of clothes typically worn by sorcerers. Does not provide protection.
 
 This enchanted weapon was forged using the ancient knowledge of Manacalon's master smiths. A favorite of Silent Whisper agents, this weapon was designed by Cylordir Redblade.
 
-# Souldrinker Dagger
-
-This enchanted weapon was forged using the ancient knowledge of Manacalon's master smiths. A favorite of Silent Whisper agents, this weapon was designed by Cylordir Redblade.
-
 # Soulstealer Crossbow
 
 
@@ -951,10 +832,6 @@ A piece of equipment typical for a rich elf of the elite Manacalon infantry.
 Used mostly as a sign of status, this weapon may not have tasted blood during the Manacalon era.
 
 # Spear of Acuteness
-
-
-
-# Spell/&DivineBladeTitle
 
 
 
@@ -1020,7 +897,7 @@ This enchanted mace was created by the priests of Maraike, to fight undead and f
 
 # Superb Shield
 
-TBC
+
 
 # Sylvan Armor
 
