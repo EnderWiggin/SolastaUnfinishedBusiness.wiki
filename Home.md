@@ -6,7 +6,7 @@ This is a collection of work from the Solasta modding community. It includes mul
 
 We did all possible efforts to ensure this Mod will work under a multiplayer session. You must ensure all players have this mod installed and at least all settings under UB Mod UI > Gameplay matches across all players. The easiest way to achieve that is ask the host to share his Mod settings.xml file with guests before a session.
 
-## How to Report Bugs
+## How to report issues
 
 *  The versions of Solasta and this mod.
 *  A list of other mods you have installed [you shouldn't have any].
