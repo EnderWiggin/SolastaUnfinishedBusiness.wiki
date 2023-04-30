@@ -27,7 +27,7 @@
 - [[Vanilla Spells]]
 - [[Vanilla Armors and Weapons]]
 
-## Suggested Character Builds
+## Character Builds
 
 ### By [[@Esker]]
 - [[Become Death]]
