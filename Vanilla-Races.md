@@ -25,6 +25,14 @@ Select the type of (and associated damage type) of your draconic ancestry.
 
 You can use your action to exhale destructive energy based on your draconic ancestry.
 
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
+
 
 
 
@@ -56,6 +64,14 @@ Unaffected by heavy armor penalties.
 
 5◎
 
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
+
 
 
 
@@ -86,6 +102,52 @@ Proficient with the Perception skill.
 * Trance
 
 4 hours of meditation are sufficient to rest.
+
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
+
+
+
+
+# Gnome
+
+Originating from the mountains bordering the Inner Sea, gnomes
+ are by preference underground-dwellers. Where dwarves have mastered dourness
+ and seriousness, life underground gave gnomes a zest for life shown in their
+humor, and flexible approach to honor and morality. The only trait they share
+with dwarves is a fascination for tinkering.
+
+
+## Level 1
+
+* Ability Score Increase
+
+Intelligence + 2
+
+* Darkvision
+
+See normally in dim light, and in natural darkness as if in dim light.
+
+* Gnome Cunning
+
+You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.
+
+* Move
+
+5◎
+
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
 
 
 
@@ -122,6 +184,14 @@ Common, Elvish, and one language of your choice
 
 6◎
 
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
+
 
 
 
@@ -151,6 +221,14 @@ When you roll a 1 on an attack roll, ability check, or saving throw, reroll and 
 * Move
 
 5◎
+
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
 
 
 
@@ -185,6 +263,14 @@ When you are reduced to 0 hit points but not killed outright, you drop to 1 hit 
 * Savage Attacks
 
 When you score a critical hit with a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add the result to the extra damage of the critical hit
+
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
 
 
 
@@ -252,10 +338,6 @@ Originally born on Tirmar and brought to Solasta before the Cataclysm, <#B5D3DE>
 
 ## Level 1
 
-* Ability Score Increase
-
-+1 to all ability scores
-
 * Languages
 
 Common and one language of your choice.
@@ -263,6 +345,22 @@ Common and one language of your choice.
 * Move
 
 6◎
+
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* 2 Bonus Feats
+
+Select 2 additional feats for your character.
+
+* Ability Score
+
+Increase two ability scores of your choice by 1 point each, or a single score by 2 points.
+
+* Bonus Skill
+
+Choose any skill
 
 
 
@@ -315,6 +413,51 @@ Areas with marshes and ponds and a humid atmosphere are considered swamp terrain
 
 
 
+# Rock Gnome
+
+Living inside mountains made of rock, gnomes are hardy and inventive. They
+can live under the sky, but underground is home.
+
+
+## Level 1
+
+* Ability Score Increase
+
+Dexterity + 1
+
+* Artificer's Lore
+
+Whenever you make an Intelligence (History) check, you can add twice your proficiency bonus, instead of any proficiency bonus you normally apply.
+
+* Tinker
+
+You have proficiency with artisan's tools (smith's tools). Using these tools, you spend a quarter of the normal time to craft a basic item, and your proficiency bonus is doubled when making the roll to determine whether your crafting progresses.
+
+
+
+
+# Shadow Gnome
+
+While rock gnomes chose to settle underground, shadow gnomes used a natural ability to hide in plain sight. As such, they weathered the Cataclysm in improbable places. Seemingly shy and aloof, their talent for stealth makes them feared practical jokers.
+
+
+## Level 1
+
+* Ability Score Increase
+
+Dexterity + 1
+
+* Stealthy
+
+You have stealth proficiency.
+
+* Illusion Trickster
+
+You know the Annoying Bee cantrip. Intelligence is your spellcasting ability for it.
+
+
+
+
 # Snow Dwarf
 
 <#B5D3DE>Snow dwarves</color> are sturdy and adventurous, adapted to harsh terrain and low temperatures. Blocky, agile, and sturdy, they are fierce warriors and keepers of their ancestral culture and traditions.
@@ -337,6 +480,14 @@ See normally in dim light, and in natural darkness as if in dim light.
 * Languages
 
 Common, Dwarvish
+
+* None
+
+Immunity to the "<#B5D3DE>Frozen" condition type
+
+* Resistant to cold weather.
+
+Immune to the effects of moderately cold weather.
 
 * Snow Dwarf Endurance
 
@@ -372,6 +523,48 @@ Common, Elvish, Dwarvish, and Halfling
 
 Proficient with Survival and Athletics.
 Advantage on Survival when hunting
+
+
+
+
+# Tiefling
+
+One of their ancestors sold his soul to a fiend from the Outer Planes and now all his offspring carry the taint of fiendish blood. Their bodies reflect this inheritance, which leads many to distrust them at first sight. Because of these prejudices, most tieflings live reclusive lives in tightly knit communities.
+
+
+## Level 1
+
+* Ability Score Increase
+
+Charisma + 2
+
+* Ability Score Increase
+
+Intelligence + 1
+
+* Darkvision
+
+See normally in dim light, and in natural darkness as if in dim light.
+
+* Hellish Resistance
+
+You have resistance to fire damage.
+
+* Move
+
+6◎
+
+* Infernal Legacy
+
+You know the Produce Flame cantrip. When you reach level 3, you can cast the Hellish Rebuke spell as a level 2 spell once with this trait, and regain the ability to do so again when you finish a long rest. When you reach level 5, you can cast the Darkness spell once with this trait, and regain the ability to do so again when you finish a long rest. Charisma is your spellcasting ability for these spells.
+
+* Help
+
+You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
+
+* Bonus Feat
+
+Select an additional feat for your character.
 
 
 
