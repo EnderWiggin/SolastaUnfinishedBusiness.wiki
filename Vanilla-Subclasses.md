@@ -531,7 +531,7 @@ Choose a new fighting style option.
 Your weapon attacks score a critical hit on a roll of 18, 19 or 20.
 
 
-## Level 18
+## Level 18 [UNFINISHED BUSINESS]
 
 * Survivor
 
@@ -597,7 +597,7 @@ Mountaineers are trained to fight in difficult terrain and confined spaces. They
 
 Advantage on shove attempts when using a shield.
 
-* Tunnel Fighter
+* Tunnel Fighter 
 
 While using a shield, gain +2 AC when you have a wall on one of your four sides (no diagonals).
 
@@ -625,7 +625,7 @@ If wielding a shield and targeting an enemy engaged with another creature that i
   This creature's attack rolls have advantage
 
 
-## Level 18
+## Level 18 [UNFINISHED BUSINESS]
 
 * Position of Strength
 
@@ -671,7 +671,7 @@ Target a creature and move it one cell in any direction if it fails a STR save.
 Whenever you cast a spell on your turn, your speed increases by 3 cells until the end of the current turn.
 
 
-## Level 18
+## Level 18 [UNFINISHED BUSINESS]
 
 * Cantrip Attack
 
@@ -706,7 +706,7 @@ Starting at the 6th level, when a creature misses you with a melee attack roll, 
 Starting at the 11th level, when you use Flurry of Blows, you can make up to one additional attack with it (up to a total of 3 flurry of blows attacks).
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Purity of Light
 
@@ -742,7 +742,7 @@ Starting at the 6th level, any time you strike a target affected by Shine or Lum
 Starting at the 11th level, as a bonus action, you can spend 2 Ki points to generate a blinding burst of light. All creatures within 3 cells of you must roll a CON saving throw or take 3d6 radiant damage, and become blinded until the end of your next turn (half damage on success).
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Purity of Light
 
@@ -780,7 +780,7 @@ Starting at the 6th level, whenever you take damage from any source, you heal a 
 Starting at the 11th level, you now add your CON modifier to the damage rolls of your unarmed strikes and monk weapons.
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Physical Perfection
 
@@ -820,7 +820,7 @@ At the 6th level, you gain the ability to heal yourself. As an action, you can r
 At level 11, when you are about to be hit by an attack or single target spell, you can spend one Ki point to gain the benefits of the spell Shield.
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Quivering Palm
 
@@ -1372,7 +1372,7 @@ When you hit with a melee weapon and deal at least 1 point of damage, your targe
 When you are in dim light or darkness outside of the enemy's line of sight, you can use your bonus action to become hidden and invisible until the end of your turn.
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Dark Assault
 
@@ -1447,7 +1447,7 @@ If you are targeted by a damaging spell, whether it damages you or not, you can 
 You can use your Sneak Attack when you damage enemies with spells which require an attack roll as if you were using a finesse or a ranged weapon. All the other rules for Sneak Attack still apply to you.
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Shadow Form
 
@@ -1489,7 +1489,7 @@ You have advantage on DEX (Stealth) ability checks.
 By level 13, you have learned enough about the workings of magic that you can improvise the use of items even when they are not intended for you. You ignore all class, ancestry, and level requirements on the use of magic items.
 
 
-## Level 17
+## Level 17 [UNFINISHED BUSINESS]
 
 * Thief's Reflexes
 
