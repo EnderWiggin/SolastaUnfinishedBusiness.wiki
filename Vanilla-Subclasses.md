@@ -706,6 +706,13 @@ Starting at the 6th level, when a creature misses you with a melee attack roll, 
 Starting at the 11th level, when you use Flurry of Blows, you can make up to one additional attack with it (up to a total of 3 flurry of blows attacks).
 
 
+## Level 17
+
+* Purity of Light
+
+You can attack three times, instead of twice, whenever you take the Attack action on your turn.
+
+
 
 
 # Way of Light
