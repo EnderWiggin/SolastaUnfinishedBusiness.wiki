@@ -57,7 +57,7 @@
 
 ## **Taco**:
 
- homebrew content design [Roguish Acrobat, Defiler Domain, Oath of Altruism], fighting styles, races, subclasses, powers, weapons, favored terrain and preferred enemy icons
+ sprites [fighting styles, powers, spells, subclasses], homebrew content design [Roguish Acrobat, Defiler Domain, Oath of Altruism]
 
 ## **DubhHerder**:
 
