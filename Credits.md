@@ -17,7 +17,7 @@
 
 ## **HiddenHax**:
 
- homebrew content design [Circle of the Eternal Grove, Path of the Elemental Fury, Path of the Reaver, Path of the Savagery, Oath of Dread, Roguish Arcane Scoundrel, Roguish Duelist, Roguish Slayer, Sorcerous Field Manipulator, Sorcerous Forceblade, Sorcerous Sorr-Akkath, Martial Weapon Master, Way of the Discordance, Way of the Dragon, Way of the Tempest]
+ homebrew design [Circle of the Eternal Grove, Path of the Elemental Fury, Path of the Reaver, Path of the Savagery, Oath of Dread, Roguish Arcane Scoundrel, Roguish Duelist, Roguish Slayer, Sorcerous Field Manipulator, Sorcerous Forceblade, Sorcerous Sorr-Akkath, Martial Weapon Master, Way of the Discordance, Way of the Dragon, Way of the Tempest]
 
 ## **Haxermn**:
 
@@ -57,19 +57,19 @@
 
 ## **Taco**:
 
- sprites [fighting styles, powers, spells, subclasses], homebrew content design [Roguish Acrobat, Defiler Domain, Oath of Altruism]
+ sprites [fighting styles, powers, spells, subclasses], homebrew design [Roguish Acrobat, Defiler Domain, Oath of Altruism]
 
 ## **DubhHerder**:
 
- quality of life, spells, homebrew content design [Elementalist, Moonlit, Riftwalker]
+ quality of life, spells, homebrew design [Elementalist, Moonlit, Riftwalker]
 
 ## **Stuffies12**:
 
- homebrew content design [Ranger Hellwalker, Ranger Lightbearer]
+ homebrew design [Ranger Hellwalker, Ranger Lightbearer]
 
 ## **Earendil**:
 
- homebrew content design [Ranger Survivalist]
+ homebrew design [Ranger Survivalist]
 
 ## **Narria**:
 
