@@ -1,4 +1,4 @@
-# Inventor
+# 1. - Inventor
 
 Inventors are tinkerers, alchemists, and more. They bridge the space between magic and technology.
 
@@ -176,3 +176,8 @@ Select 2 new infusions to learn.
 * Ability Score Choice
 
 Choose between increasing your ability scores or gaining a bonus feat.
+
+
+
+
+
