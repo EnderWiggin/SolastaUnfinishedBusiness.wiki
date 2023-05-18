@@ -5,6 +5,10 @@
 - [[Credits]]
 - [[Install]]
 
+## Monsters
+
+- [[Solasta Monsters]]
+
 ## Character Options [UB]
 - [[Races]]
 - [[Classes]]
