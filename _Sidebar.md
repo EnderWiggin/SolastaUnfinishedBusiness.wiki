@@ -6,7 +6,18 @@
 - [[Install]]
 
 ## Monsters
+- [[Aberrations]]
+- [[Beasts]]
+- [[Celestials]]
+- [[Constructs]]
+- [[Dragons]]
+- [[Elementals]]
+- [[Fey]]
+- [[Fiend]]
+- [[Giants]]
 - [[Humanoids]]
+- [[Monstrosities]]
+- [[Undead]]
 
 ## Character Options [UB]
 - [[Races]]
