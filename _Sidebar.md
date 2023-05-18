@@ -5,7 +5,7 @@
 - [[Credits]]
 - [[Install]]
 
-[[Monsters]]
+## [[Monsters]]
 
 ## Character Options [UB]
 - [[Races]]
