@@ -5,6 +5,9 @@
 - [[Credits]]
 - [[Install]]
 
+## Monsters
+- [[Humanoids]]
+
 ## Character Options [UB]
 - [[Races]]
 - [[Classes]]
