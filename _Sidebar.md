@@ -1,23 +1,23 @@
 # Solasta Unfinished Business
 
 ## Introduction
-- [Home]
-- [Credits]
-- [Install]
+- [[Home]]
+- [[Credits]]
+- [[Install]]
 
 ## Monsters
-- [Aberrations]
-- [Beasts]
-- [Celestials]
-- [Constructs]
-- [Dragons]
-- [Elementals]
-- [Fey]
-- [Fiend]
-- [Giants]
-- [Humanoids]
-- [Monstrosities]
-- [Undead]
+- [[Aberrations]]
+- [[Beasts]]
+- [[Celestials]]
+- [[Constructs]]
+- [[Dragons]]
+- [[Elementals]]
+- [[Fey]]
+- [[Fiend]]
+- [[Giants]]
+- [[Humanoids]]
+- [[Monstrosities]]
+- [[Undead]]
 
 ## Character Options [UB]
 - [[UB Races]]
