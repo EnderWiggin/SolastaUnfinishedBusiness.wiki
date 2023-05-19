@@ -1,17 +1,19 @@
-# 1. - Acolyte [DM: Monster]
+# 1. - Acolyte
 
 A wandering cleric seeking glory and battle.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 10 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  10  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 10 | 10 | 10 | 14 | 11 |
+|  10 |  10 |  10 |  10 |  14 |  11 |
 
 *Features:*
 * Walk 6
@@ -32,19 +34,21 @@ Size: *Medium*
 | Club | 1 | 2 | 1 |
 
 
-# 2. - Adria [DM: None]
+# 2. - Adria
 
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 16 | 14 | 18 | 11 | 16 |
+|  10 |  16 |  14 |  18 |  11 |  16 |
 
 *Features:*
 * Walk 6
@@ -76,19 +80,21 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 3. - Aksha [DM: None]
+# 3. - Aksha
 
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 10D8 | 7 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 10 D8 | 07.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 18 | 18 | 18 | 12 | 18 |
+|  18 |  18 |  18 |  18 |  12 |  18 |
 
 *Features:*
 * Feature/&ConditionAffinityCircleLandLandsStrideTitle
@@ -115,19 +121,21 @@ Size: *Medium*
 | Bite | 1 | 8 | 1 |
 
 
-# 4. - Angbi Kramsson [DM: NPC]
+# 4. - Angbi Kramsson
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -158,20 +166,22 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 5. - Arbal [DM: NPC]
+# 5. - Arbal
 
 Chieftains are the stronger orcs who have survived battles and challenges from other orcs to seize a position of power.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 14 | 18 | 11 | 11 | 14 |
+|  18 |  14 |  18 |  11 |  11 |  14 |
 
 *Features:*
 * Walk 6
@@ -185,20 +195,22 @@ Size: *Medium*
 | Spear | 1 | 6 | 1 |
 
 
-# 6. - Archmage [DM: Monster]
+# 6. - Archmage
 
 An evil mage who has sought an isolated location to perform unspeakable experiments without interference.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 9D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 11 | 17 | 12 | 11 |
+|  09 |  14 |  11 |  17 |  12 |  11 |
 
 *Features:*
 * Walk 6
@@ -228,20 +240,22 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 7. - Archmage [DM: Monster]
+# 7. - Archmage
 
 An evil mage who has sought an isolated location to perform unspeakable experiments without interference.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 9D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 11 | 17 | 12 | 11 |
+|  09 |  14 |  11 |  17 |  12 |  11 |
 
 *Features:*
 * Walk 6
@@ -271,20 +285,22 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 8. - Archmage [DM: None]
+# 8. - Archmage
 
 An evil mage who has sought an isolated location to perform unspeakable experiments without interference.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 9D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 11 | 17 | 12 | 11 |
+|  09 |  14 |  11 |  17 |  12 |  11 |
 
 *Features:*
 * Walk 6
@@ -314,20 +330,22 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 9. - Badlands Hunter [DM: Monster]
+# 9. - Badlands Hunter
 
 A wandering ranger seeking glory and battle.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 15D10 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 15 D10 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 18 | 12 | 10 | 15 | 08 |
+|  10 |  18 |  12 |  10 |  15 |  08 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -342,20 +360,22 @@ Size: *Medium*
 | Shortsword | 1 | 6 | 1 |
 
 
-# 10. - Bandit [DM: Monster]
+# 10. - Bandit
 
 A malevolent fighter using a scimitar.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.125 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.1 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 10 | 10 |
+|  11 |  12 |  12 |  10 |  10 |  10 |
 
 *Features:*
 * Walk 6
@@ -367,20 +387,22 @@ Size: *Medium*
 | Scimitar | 1 | 3 | 1 |
 
 
-# 11. - Bandit [DM: Monster]
+# 11. - Bandit
 
 A malevolent fighter using a scimitar.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.125 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.1 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 10 | 10 |
+|  11 |  12 |  12 |  10 |  10 |  10 |
 
 *Features:*
 * Walk 6
@@ -392,20 +414,22 @@ Size: *Medium*
 | Light Crossbow | 1 | 3 | 1 |
 
 
-# 12. - Bandit [DM: None]
+# 12. - Bandit
 
 A malevolent fighter using a scimitar.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.125 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.1 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 10 | 10 |
+|  11 |  12 |  12 |  10 |  10 |  10 |
 
 *Features:*
 * Walk 6
@@ -417,20 +441,54 @@ Size: *Medium*
 | Light Crossbow | 1 | 3 | 1 |
 
 
-# 13. - Bandit Captain [DM: Monster]
+# 13. - Bandit Archer
+
+An experienced elf bandit, as skilled with a shortsword as with a longbow.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 11 D10 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  11 |  18 |  15 |  11 |  13 |  10 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Longbow | 1 | 6 | 1 |
+| Shortsword | 1 | 6 | 1 |
+
+
+# 14. - Bandit Captain
 
 An experienced bandit, much more skilled than his followers.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 10D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 10 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 16 | 14 | 14 | 11 | 14 |
+|  15 |  16 |  14 |  14 |  11 |  14 |
 
 *Features:*
 * Walk 6
@@ -441,21 +499,62 @@ Size: *Medium*
 | ---- | ----- | --------- | -------- |
 | Dagger | 1 | 5 | 1 |
 | Scimitar | 1 | 5 | 1 |
+| Scimitar | 1 | 5 | 1 |
 
 
-# 14. - Bandit Quartermaster [DM: None]
+# 15. - Bandit Captain
+
+An experienced bandit, much more skilled than his followers.
+
+Alignment: *Neutral Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 14 D8 | 08.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  11 |  18 |  11 |  14 |  15 |
+
+*Features:*
+* Feature/&AdditionalDamageBrandingSmiteTitle
+* Walk 6
+* Parry
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 1 | Command | You speak one word to command a creature to perform a simple action |
+| 2 | Acid Arrow | Launch an acid arrow that deals some damage even if you miss your shot. |
+| 3 | Dispel Magic | End active spells on a creature or object. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Scimitar | 1 | 7 | 1 |
+| Shortbow | 1 | 3 | 1 |
+
+
+# 16. - Bandit Quartermaster
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 04 | 10 |
+|  11 |  12 |  12 |  10 |  04 |  10 |
 
 *Features:*
 * Walk 6
@@ -467,20 +566,22 @@ Size: *Medium*
 | Scimitar | 1 | 3 | 1 |
 
 
-# 15. - Barbarian [DM: Monster]
+# 17. - Barbarian
 
 A wandering barbarian.
 
 Alignment: *Chaotic Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 9D12 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 09 D12 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 10 | 16 | 08 | 08 | 10 |
+|  18 |  10 |  16 |  08 |  08 |  10 |
 
 *Features:*
 * Walk 8
@@ -494,20 +595,22 @@ Size: *Medium*
 | Maul | 1 | 6 | 1 |
 
 
-# 16. - Berserker [DM: Monster]
+# 18. - Berserker
 
 Hailing from barbaric lands, berserkers come together in war parties to seek battle.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 9D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 09 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 12 | 17 | 09 | 11 | 09 |
+|  16 |  12 |  17 |  09 |  11 |  09 |
 
 *Features:*
 * Walk 6
@@ -520,19 +623,21 @@ Size: *Medium*
 | Greataxe | 1 | 5 | 1 |
 
 
-# 17. - Coparann Guard [DM: None]
+# 19. - Coparann Guard
 
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 5D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 05 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 10 | 14 | 08 | 08 | 08 |
+|  14 |  10 |  14 |  08 |  08 |  08 |
 
 *Features:*
 * Walk 6
@@ -546,19 +651,21 @@ Size: *Medium*
 | Battleaxe | 1 | 4 | 1 |
 
 
-# 18. - Coparann Guard [DM: None]
+# 20. - Coparann Guard
 
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 3D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 03 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 10 | 12 | 08 | 08 | 08 |
+|  14 |  10 |  12 |  08 |  08 |  08 |
 
 *Features:*
 * Walk 6
@@ -572,20 +679,22 @@ Size: *Medium*
 | Battleaxe | 1 | 4 | 1 |
 
 
-# 19. - Cult Fanatic [DM: Monster]
+# 21. - Cult Fanatic
 
 Part of a cult's leadership, these fanatics use their dogma and charisma to influence and prey on the weak-willed.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 6D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 06 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 14 | 12 | 10 | 13 | 14 |
+|  11 |  14 |  12 |  10 |  13 |  14 |
 
 *Features:*
 * Walk 6
@@ -607,20 +716,59 @@ Size: *Medium*
 | Dagger | 1 | 4 | 1 |
 
 
-# 20. - Dark Apprentice [DM: None]
+# 22. - Cultist Archer
+
+This archer is a worshipper of Arivad.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 09 D10 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  16 |  16 |  10 |  10 |  10 |
+
+*Features:*
+* Predator
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 1 | Shield | Increase your AC by 5 just before you would take a hit. |
+| 2 | Invisibility | Make an ally invisible for a limited time. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shortsword | 1 | 6 | 1 |
+| Light Crossbow | 1 | 8 | 1 |
+
+
+# 23. - Dark Apprentice
 
 A dangerous but not yet fully learned necromancer, probably a student of a more experienced master residing nearby.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D6 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D6 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 13 | 12 | 16 | 12 | 08 |
+|  09 |  13 |  12 |  16 |  12 |  08 |
 
 *Features:*
 * Walk 6
@@ -650,20 +798,22 @@ Size: *Medium*
 | Withering Touch | 1 | 3 | 1 |
 
 
-# 21. - Darkweaver [DM: Monster]
+# 24. - Darkweaver
 
 A wandering rogue seeking glory and battle.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 17D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 17 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 18 | 12 | 10 | 11 | 12 |
+|  12 |  18 |  12 |  10 |  11 |  12 |
 
 *Features:*
 * Cunning Action
@@ -682,20 +832,22 @@ Size: *Medium*
 | Shortsword | 1 | 7 | 1 |
 
 
-# 22. - Evil Priest [DM: Monster]
+# 25. - Evil Priest
 
 An evil priest leads a religious sect conducting depraved rites in the shadows of respectable society.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 10 | 12 | 13 | 16 | 13 |
+|  10 |  10 |  12 |  13 |  16 |  13 |
 
 *Features:*
 * Walk 6
@@ -724,20 +876,22 @@ Size: *Medium*
 | Mace | 1 | 2 | 1 |
 
 
-# 23. - Evil Priest [DM: None]
+# 26. - Evil Priest
 
 An evil priest leads a religious sect conducting depraved rites in the shadows of respectable society.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 10 | 12 | 13 | 16 | 13 |
+|  10 |  10 |  12 |  13 |  16 |  13 |
 
 *Features:*
 * Walk 6
@@ -766,20 +920,390 @@ Size: *Medium*
 | Mace | 1 | 2 | 1 |
 
 
-# 24. - Goblin [DM: Monster]
+# 27. - Gallivan Archer
+
+A typical archer from the armies of the Kingdom of Gallivan, heavily armored, wielding a longbow.
+
+Alignment: *Lawful Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 04 D8 | 01.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  12 |  18 |  12 |  10 |  10 |  12 |
+
+*Features:*
+* Walk 6
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Longbow | 1 | 6 | 1 |
+| Shortsword | 1 | 5 | 1 |
+
+
+# 28. - Gallivan Archmage
+
+A shock arcanist serving as support for Gallivan's troops.
+
+Alignment: *Neutral Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  09 |  14 |  11 |  17 |  12 |  11 |
+
+*Features:*
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 1 | Magic Missile | Strike one or more enemies with projectiles that can't miss. |
+| 1 | Shield | Increase your AC by 5 just before you would take a hit. |
+| 2 | Misty Step | Teleports you to a free cell you can see, no more than 6 cells away. |
+| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
+| 3 | Counterspell | Interrupt an enemy's spellcasting. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 3 | Fly | An ally you touch gains the ability to fly for a limited time. |
+| 3 | Sleet Storm | Creates an area where the ground is slippery, vision is obscured, and concentration is harder. |
+| 3 | Lightning Bolt | Unleash a stroke of lightning in a direction of your choice, damaging everyone it touches. |
+| 4 | Greater Invisibility | Target becomes invisible for the duration, even when attacking or casting spells. |
+| 4 | Cold Shield | Resistance to fire damage; attackers receive cold damage. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 5 | 1 |
+
+
+# 29. - Gallivan Cleric
+
+A battle cleric leading shock troops of the Kingdom of Gallivan. This one worships Misaye, which is contrary to tradition.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 08 D10 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  14 |  14 |  14 |  10 |  10 |  12 |
+
+*Features:*
+* Walk 6
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Shadow Dagger | Launches an illusionary dagger that causes psychic damage. |
+| 0 | Shocking Grasp | Damage and daze an enemy on a successful touch. |
+| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
+| 1 | Sleep | Put a number of creatures to sleep for a limited time. Roll 5d8: the total is how many hit points of creatures this spell can affect. |
+| 1 | Hideous Laughter | Make an enemy helpless with irresistible laughter. |
+| 1 | Invisibility | Make an ally invisible for a limited time. |
+| 2 | Blur | Makes you blurry and harder to hit for up to one minute. |
+| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
+| 2 | Misty Step | Teleports you to a free cell you can see, no more than 6 cells away. |
+| 2 | Prayer of Healing | Heal multiple allies at the same time. |
+| 3 | Counterspell | Interrupt an enemy's spellcasting. |
+| 3 | Hypnotic Pattern | Charms enemies to make them harmless until attacked, but also affects allies in range. |
+| 3 | Slow | Slows and impairs the actions of up to 6 creatures. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Mace | 1 | 5 | 1 |
+
+
+# 30. - Gallivan Corporal
+
+A powerful soldier, champion of the Gallivan army, right-hand man of the highest ranking generals.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  19  | 22 D8 | 09.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  20 |  14 |  14 |  10 |  13 |  14 |
+
+*Features:*
+* Walk 6
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Heavy Crossbow | 1 | 7 | 1 |
+| Spear | 1 | 9 | 1 |
+
+
+# 31. - Gallivan Druid
+
+A druid from the deep forests of Gallivan, serving the army of the Kingdom.
+
+Alignment: *Chaotic Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 09 D8 | 02.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  09 |  14 |  11 |  17 |  12 |  11 |
+
+*Features:*
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Venomous Spike | A bone spike that pierces and poisons its target. |
+| 0 | Shadow Dagger | Launches an illusionary dagger that causes psychic damage. |
+| 0 | Resistance | Grant an ally a one-time bonus to saving throws. |
+| 1 | Charm Person | Makes an ally of an enemy. |
+| 1 | Healing Word | Heal an ally you can see. |
+| 1 | Fog Cloud | Generate a sphere of thick fog for a limited time. Creatures inside it cannot attack those on the outside. |
+| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
+| 2 | Barkskin | Gives you or an ally you can touch an AC of at least 16. |
+| 2 | Silence | Creates a sphere four cells in radius, inside which sound cannot exist. Stops thunder damage and prevents spellcasting using verbal components. |
+| 3 | Call Lightning | Conjures a storm cloud from which you can call a vertical bolt of lightning to strike targets, dealing 3D10 lightning damage. Another bolt can be repeated every turn by using an action. |
+| 3 | Beacon of Hope | Raise hope and vitality. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 4 | Stoneskin | Grants resistance to non-magical bludgeoning, slashing, and piercing damage. |
+| 4 | Ice Storm | Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Scimitar | 1 | 6 | 1 |
+
+
+# 32. - Gallivan General
+
+An officer of the Gallivan army, probably a Sorak pawn, infiltrator, or polymorphed Sorak.
+
+Alignment: *Lawful Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  22  | 10 D10 | 05.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  20 |  12 |  20 |  12 |  11 |  14 |
+
+*Features:*
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Prophet of Darkness - Dim
+* Prophet of Darkness - Darkness
+* Prophet of Darkness - Unlit
+* Walk 6
+* Shadow Escape
+* Advantage on saving throws against spells
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Light Crossbow | 1 | 5 | 1 |
+| Longsword | 1 | 11 | 1 |
+
+
+# 33. - Gallivan Shadowcaster
+
+A specialist of Gallivan's army, able to infiltrate and cast spells as a support operative.
+
+Alignment: *Chaotic Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 10 D8 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  10 |  18 |  14 |  12 |  12 |  10 |
+
+*Features:*
+* Sneak Attack
+* Walk 6
+* Shadow Dodge
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Annoying Bee | The target sees an illusional bee harassing them and has disadvantage on concentration checks until the start of their next turn. |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 0 | Chill Touch | Deal damage to one enemy and prevent healing for a limited time. |
+| 1 | Shield | Increase your AC by 5 just before you would take a hit. |
+| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
+| 2 | Blur | Makes you blurry and harder to hit for up to one minute. |
+| 2 | Invisibility | Make an ally invisible for a limited time. |
+| 2 | Blindness | Blind an enemy for one minute. |
+| 2 | Ray of Enfeeblement | Weaken an enemy so they deal less damage for one minute. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shortbow | 1 | 6 | 1 |
+| Shortsword | 1 | 3 | 1 |
+
+
+# 34. - Gallivan Smasher
+
+A member of an elite troop of the Kingdom of Gallivan, composed solely of women.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 08 D10 | 01.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  12 |  16 |  10 |  10 |  12 |
+
+*Features:*
+* Walk 6
+* Action Surge
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 2 | 1 |
+| Morningstar | 1 | 5 | 1 |
+
+
+# 35. - Gallivan Smasher
+
+A member of an elite troop of the Kingdom of Gallivan, composed solely of women.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 08 D10 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  12 |  16 |  10 |  10 |  12 |
+
+*Features:*
+* Walk 6
+* Action Surge
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 2 | 1 |
+| Morningstar | 1 | 5 | 1 |
+
+
+# 36. - Gallivan Trooper
+
+A standard foot soldier of the armies of Gallivan.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 04 D8 | 01.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  12 |  12 |  12 |  10 |  10 |  10 |
+
+*Features:*
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Light Crossbow | 1 | 3 | 1 |
+| Spear | 1 | 3 | 1 |
+
+
+# 37. - Goblin
 
 A greenish, evil little creature.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D6 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D6 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 14 | 10 | 10 | 08 | 08 |
+|  08 |  14 |  10 |  10 |  08 |  08 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -794,20 +1318,22 @@ Size: *Small*
 | Scimitar | 1 | 4 | 1 |
 
 
-# 25. - Goblin Cutthroat [DM: Monster]
+# 38. - Goblin Cutthroat
 
 A veteran goblin who became a skilled killer.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 16 | 14 | 12 | 10 | 08 |
+|  08 |  16 |  14 |  12 |  10 |  08 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -824,20 +1350,22 @@ Size: *Small*
 | Shortbow | 1 | 5 | 1 |
 
 
-# 26. - Goblin Cutthroat [DM: None]
+# 39. - Goblin Cutthroat
 
 A veteran goblin who became a skilled killer.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 16 | 14 | 12 | 10 | 08 |
+|  08 |  16 |  14 |  12 |  10 |  08 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -855,20 +1383,22 @@ Size: *Small*
 | Shortbow | 1 | 5 | 1 |
 
 
-# 27. - Goblin Shaman [DM: Monster]
+# 40. - Goblin Shaman
 
 A goblin with quasi-clerical powers.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D6 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D6 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 14 | 12 | 10 | 12 | 08 |
+|  08 |  14 |  12 |  10 |  12 |  08 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -899,20 +1429,22 @@ Size: *Small*
 | Pebble | 1 | 2 | 1 |
 
 
-# 28. - Goblin Skirmisher [DM: Monster]
+# 41. - Goblin Skirmisher
 
 A goblin archer.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D6 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D6 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 14 | 10 | 10 | 08 | 08 |
+|  08 |  14 |  10 |  10 |  08 |  08 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -927,20 +1459,22 @@ Size: *Small*
 | Shortbow | 1 | 4 | 1 |
 
 
-# 29. - Guard [DM: Monster]
+# 42. - Guard
 
 A low-ranking soldier, used to perform mundane security tasks.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 10 | 10 |
+|  11 |  12 |  12 |  10 |  10 |  10 |
 
 *Features:*
 * Walk 6
@@ -952,20 +1486,22 @@ Size: *Medium*
 | Longsword | 1 | 3 | 1 |
 
 
-# 30. - Guard [DM: None]
+# 43. - Guard
 
 A low-ranking soldier, used to perform mundane security tasks.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 04 | 10 |
+|  11 |  12 |  12 |  10 |  04 |  10 |
 
 *Features:*
 * Walk 6
@@ -977,20 +1513,22 @@ Size: *Medium*
 | Longsword | 1 | 3 | 1 |
 
 
-# 31. - High Priest [DM: Monster]
+# 44. - High Priest
 
 A powerful cleric wandering the land to spread his faith with soft words and hard deeds.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 13D10 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 13 D10 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 13 | 16 | 13 | 16 | 12 |
+|  12 |  13 |  16 |  13 |  16 |  12 |
 
 *Features:*
 * Walk 6
@@ -1023,20 +1561,22 @@ Size: *Medium*
 | Morningstar | 1 | 4 | 1 |
 
 
-# 32. - Highwayman [DM: Monster]
+# 45. - Highwayman
 
 Tall and powerful, this bandit wields a greatsword.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D10 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D10 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 12 | 14 | 10 | 10 | 10 |
+|  14 |  12 |  14 |  10 |  10 |  10 |
 
 *Features:*
 * Walk 6
@@ -1048,19 +1588,78 @@ Size: *Medium*
 | Greatsword | 1 | 4 | 1 |
 
 
-# 33. - Lizzaria of Grimhold [DM: Monster]
+# 46. - Incubus
+
+A demon impersonating Vigdis' butler.
+
+Alignment: *Lawful Good* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 10 D8 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  14 |  11 |  18 |  10 |  20 |  10 |
+
+*Features:*
+* Walk 5
+* Darkvision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+
+
+# 47. - Knight
+
+Pledging service to rulers or religious orders, the knights are ferocious warriors dedicated to the cause they believe in.
+
+Alignment: *Neutral Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 08 D8 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  11 |  14 |  11 |  11 |  15 |
+
+*Features:*
+* Brave
+* Walk 6
+* Parry
+* Parry
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Greatsword | 1 | 5 | 1 |
+| Heavy Crossbow | 1 | 2 | 1 |
+
+
+# 48. - Lizzaria of Grimhold
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 9D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 13 | 18 | 12 | 11 |
+|  09 |  14 |  13 |  18 |  12 |  11 |
 
 *Features:*
 * Walk 6
@@ -1091,19 +1690,21 @@ Size: *Medium*
 | Withering Touch | 1 | 7 | 1 |
 
 
-# 34. - Loan Shark [DM: None]
+# 49. - Loan Shark
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 12 | 12 | 10 | 10 | 10 |
+|  11 |  12 |  12 |  10 |  10 |  10 |
 
 *Features:*
 * Walk 6
@@ -1115,20 +1716,22 @@ Size: *Medium*
 | Scimitar | 1 | 3 | 1 |
 
 
-# 35. - Lorson [DM: NPC]
+# 50. - Lorson
 
 An experienced bandit, much more skilled than his followers.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 10D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 10 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 16 | 14 | 14 | 11 | 14 |
+|  15 |  16 |  14 |  14 |  11 |  14 |
 
 *Features:*
 * Walk 6
@@ -1139,22 +1742,25 @@ Size: *Medium*
 | ---- | ----- | --------- | -------- |
 | Dagger | 1 | 5 | 1 |
 | Scimitar | 1 | 5 | 1 |
+| Scimitar | 1 | 5 | 1 |
 
 
-# 36. - Lorson [DM: Monster]
+# 51. - Lorson
 
 An experienced bandit, much more skilled than his followers.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 10D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 10 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 16 | 14 | 14 | 11 | 14 |
+|  15 |  16 |  14 |  14 |  11 |  14 |
 
 *Features:*
 * Walk 6
@@ -1164,310 +1770,85 @@ Size: *Medium*
 | Type | Reach | Hit Bonus | Max Uses |
 | ---- | ----- | --------- | -------- |
 | Dagger | 1 | 5 | 1 |
+| Dagger | 1 | 5 | 1 |
 | Scimitar | 1 | 5 | 1 |
 
 
-# 37. - Monster/&Sorak_Kratshar_Title [DM: None]
+# 52. - Master Arcanist
 
-Monster/&Sorak_Kratshar_Description
+A master arcanist and former royal advisor who fell from grace, now serving dark purposes by corrupting the weak-minded he encounters.
 
-Alignment: *Lawful Evil* 
+Alignment: *Neutral Evil* 
+
+Dungeon Maker: *YES* 
 
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 13D8 | 8 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 18 D8 | 12.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 18 | 16 | 20 | 12 | 13 |
+|  10 |  14 |  12 |  20 |  15 |  16 |
 
 *Features:*
-* Condition Affinity Calm Emotion Charmed Immunity
-* Condition Affinity Calm Emotion Frightened Immunity
-* Condition Affinity Charm Immunity
-* Condition Affinity Charm Immunity
-* Condition Affinity Frightened Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Condition Affinity Poison Immunity
-* Prophet of Darkness - Dim
-* Prophet of Darkness - Darkness
-* Prophet of Darkness - Unlit
-* Movement Affinity Spider Climb
-* Fly 8
-* Walk 8
-* Feature/&SorakWordOfDarkness_Title
-* Saving Throw Affinity Shapechanger Moonbeam
+* Damage Affinity Bludgeoning Resistance
+* Damage Affinity Piercing Resistance
+* Damage Affinity Slashing Resistance
+* Walk 6
 * Advantage on saving throws against spells
 * Normal Vision
-* Superior Darkvision
 
 *Spells:*
 | Level | Spell | Description |
 | ----- | ----- | ----------- |
-| 0 | Shadow Dagger | Launches an illusionary dagger that causes psychic damage. |
 | 0 | Fire Bolt | Launch a fire bolt. |
-| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
-| 1 | Shield | Increase your AC by 5 just before you would take a hit. |
-| 1 | Guiding Bolt | Launch a radiant attack against an enemy and make them easy to hit. |
+| 0 | Light | An object you can touch emits a powerful light for a limited time. |
+| 0 | Shocking Grasp | Damage and daze an enemy on a successful touch. |
+| 1 | Detect Magic | Detect nearby magic objects or creatures. |
+| 1 | Identify | Identify the hidden properties of an object. |
+| 1 | Mage Armor | Provide magical armor to an ally who doesn't wear armor. |
+| 1 | Magic Missile | Strike one or more enemies with projectiles that can't miss. |
+| 2 | Misty Step | Teleports you to a free cell you can see, no more than 6 cells away. |
+| 2 | Mirror Image | Three illusory duplicates of yourself appear in your space. Until the spell ends, each time a creature targets you with an attack, roll a d20 to determine whether the attack instead targets one of your duplicates.
+If you have 3 duplicates, you must roll a 6 or higher to change the attack's target to a duplicate. With 2 duplicates, you must roll an 8 or higher. With 1 duplicate, you must roll an 11 or higher.
+A duplicate's armor class is equal to 10 + your Dexterity modifier. If an attack hits a duplicate, the duplicate is destroyed. A duplicate can be destroyed only by an attack that hits it. It ignores all other damage and effects. The spell ends when all three duplicates are destroyed.
+A creature is unaffected by this spell if it is Blinded, or has Blindsight, Truesight or Tremorsense (doesn't apply if you don't touch ground). |
 | 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
-| 2 | Acid Arrow | Launch an acid arrow that deals some damage even if you miss your shot. |
-| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
 | 3 | Counterspell | Interrupt an enemy's spellcasting. |
-| 4 | Blight | Drains life from a creature, causing massive necrotic damage. |
-| 4 | Confusion | Creates confusion and erratic behavior in a creature, possibly leading it to attack its allies. |
-| 4 | Phantasmal Killer | Causes psychic damage to the target creature with each turn, unless a saving throw is successful or the effect ends. |
+| 3 | Fly | An ally you touch gains the ability to fly for a limited time. |
+| 3 | Lightning Bolt | Unleash a stroke of lightning in a direction of your choice, damaging everyone it touches. |
+| 4 | Banishment | Banishes a creature as long as you concentrate. The creature can be permanently banished if it is extraplanar. |
+| 4 | Fire Shield | Grants resistance to fire or cold, and damages creatures attacking the caster with melee attacks. |
+| 4 | Stoneskin | Grants resistance to non-magical bludgeoning, slashing, and piercing damage. |
 | 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
-| 5 | Mind Twist | Causes massive psychic damage to hostile creatures around you, and incapacitates them if they fail their INT saving throw. |
-| 6 | Blade Barrier (Ring) | Conjures a wall of razor sharp blades which causes 6d10 slashing damage to anyone crossing it |
-| 6 | Freezing Sphere | Toss a huge ball of cold energy that explodes on impact |
-| 6 | Disintegrate | Causes massive force damage on the target, which can be disintegrated if reduced to 0 hit points |
+| 5 | Wall of Force | Conjures an invisible wall that blocks movement and attacks. |
+| 6 | Globe Of Invulnerability | A sphere surrounding you prevents any spell up to 5th level to affect anyone inside it.  |
+| 7 | Gravity Slam | Increase gravity to slam everyone in a specific area onto the ground. |
+| 8 | Power Word Stun | Overwhelm the mind of a creature that has 150 hit points or fewer, leaving it stunned. |
 
 
 *Attacks:*
 | Type | Reach | Hit Bonus | Max Uses |
 | ---- | ----- | --------- | -------- |
-| MonsterAttacks/&Attack_Shrieker_Dagger | 1 | 8 | 1 |
+| Dagger | 1 | 5 | 1 |
 
 
-# 38. - Monster/&SorakHarasser_Title [DM: None]
-
-Monster/&SorakHarasser_Description
-
-Alignment: *Lawful Evil* 
-
-Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 11D8 | 5 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 14 | 20 | 16 | 14 | 12 | 14 |
-
-*Features:*
-* Sneak Attack
-* Condition Affinity Charm Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Poison Resistance
-* 
-* Prophet of Darkness - Dim
-* Prophet of Darkness - Darkness
-* Prophet of Darkness - Unlit
-* Movement Affinity Spider Climb
-* Walk 8
-* Shadow Murder
-* Feature/&SorakDreadLaughter_Title
-* Shadow Escape
-* Feature/&SorakWordOfDarkness_Title
-* Saving Throw Affinity Shapechanger Moonbeam
-* Normal Vision
-* Superior Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Poisonous Spine | 1 | 7 | 1 |
-| MonsterAttacks/&Attack_Shrieker_Dagger | 1 | 8 | 1 |
-
-
-# 39. - Monster/&Sorr-Akkath_Archpriest_of_Sorr-TarrTitle [DM: None]
-
-Monster/&Sorr-Akkath_Archpriest_of_Sorr-TarrDescription
-
-Alignment: *Lawful Evil* 
-
-Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 14D10 | 5 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 14 | 14 | 14 | 14 | 20 | 14 |
-
-*Features:*
-* Condition Affinity Charm Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Poison Resistance
-* Apostle of Darkness - Dim
-* Apostle of Darkness - Darkness
-* Apostle of Darkness - Unlit
-* Walk 6
-* Call of the Night
-* Saving Throw Affinity Shapechanger Moonbeam
-* Superior Darkvision
-
-*Spells:*
-| Level | Spell | Description |
-| ----- | ----- | ----------- |
-| 0 | Ray of Frost | Launch a freezing ray at an enemy to damage and slow them. |
-| 0 | Poison Spray | Fire a poison spray at an enemy you can see, within range. |
-| 0 | Shocking Grasp | Damage and daze an enemy on a successful touch. |
-| 1 | Inflict Wounds | Deal necrotic damage to an enemy you hit. |
-| 1 | Guiding Bolt | Launch a radiant attack against an enemy and make them easy to hit. |
-| 1 | Shield | Increase your AC by 5 just before you would take a hit. |
-| 1 | Healing Word | Heal an ally you can see. |
-| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
-| 2 | Blindness | Blind an enemy for one minute. |
-| 2 | Shatter | Triggers a sudden noise that causes Thunder Damage in a 2-cell radius. |
-| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
-| 3 | Haste | Make an ally faster and more agile, and grant them an additional action for a limited time. |
-| 3 | Fear | Frighten creatures and force them to flee. |
-| 3 | Counterspell | Interrupt an enemy's spellcasting. |
-| 3 | Fly | An ally you touch gains the ability to fly for a limited time. |
-
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Dagger | 1 | 4 | 1 |
-
-
-# 40. - Monster/&Sorr-Akkath_Priest_of_Sorr-TarrTitle [DM: None]
-
-Monster/&Sorr-Akkath_Priest_of_Sorr-TarrDescription
-
-Alignment: *Lawful Evil* 
-
-Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 12D10 | 3 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 12 | 14 | 14 | 12 | 18 | 14 |
-
-*Features:*
-* Condition Affinity Charm Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Poison Resistance
-* Apostle of Darkness - Dim
-* Apostle of Darkness - Darkness
-* Apostle of Darkness - Unlit
-* Walk 6
-* Call of the Night
-* Saving Throw Affinity Shapechanger Moonbeam
-* Superior Darkvision
-
-*Spells:*
-| Level | Spell | Description |
-| ----- | ----- | ----------- |
-| 0 | Ray of Frost | Launch a freezing ray at an enemy to damage and slow them. |
-| 0 | Poison Spray | Fire a poison spray at an enemy you can see, within range. |
-| 0 | Shocking Grasp | Damage and daze an enemy on a successful touch. |
-| 1 | Inflict Wounds | Deal necrotic damage to an enemy you hit. |
-| 1 | Guiding Bolt | Launch a radiant attack against an enemy and make them easy to hit. |
-| 1 | Shield | Increase your AC by 5 just before you would take a hit. |
-| 1 | Healing Word | Heal an ally you can see. |
-| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
-| 2 | Blindness | Blind an enemy for one minute. |
-| 2 | Shatter | Triggers a sudden noise that causes Thunder Damage in a 2-cell radius. |
-| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
-| 3 | Haste | Make an ally faster and more agile, and grant them an additional action for a limited time. |
-| 3 | Fear | Frighten creatures and force them to flee. |
-| 3 | Counterspell | Interrupt an enemy's spellcasting. |
-| 3 | Fly | An ally you touch gains the ability to fly for a limited time. |
-
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Dagger | 1 | 4 | 1 |
-
-
-# 41. - Monster/&Sorr-Akkath_SlayerTitle [DM: None]
-
-Monster/&Sorr-Akkath_SlayerDescription
-
-Alignment: *Lawful Evil* 
-
-Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 12D8 | 3 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 20 | 18 | 14 | 14 | 12 | 14 |
-
-*Features:*
-* Sneak Attack
-* Condition Affinity Charm Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Poison Resistance
-* 
-* Apostle of Darkness - Dim
-* Apostle of Darkness - Darkness
-* Apostle of Darkness - Unlit
-* Movement Affinity Spider Climb
-* Walk 8
-* Shadow Murder
-* Saving Throw Affinity Shapechanger Moonbeam
-* Normal Vision
-* Superior Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Dagger | 1 | 6 | 1 |
-| Poisonous Spine | 1 | 6 | 1 |
-
-
-# 42. - Monster/&Sorr-Akkath_TemplarTitle [DM: None]
-
-Monster/&Sorr-Akkath_TemplarDescription
-
-Alignment: *Lawful Evil* 
-
-Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 7D12 | 2 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 20 | 14 | 16 | 10 | 12 | 14 |
-
-*Features:*
-* Condition Affinity Charm Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Poison Resistance
-* Child of Darkness - Darkness
-* Child of Darkness - Unlit
-* Movement Affinity Spider Climb
-* Walk 6
-* Saving Throw Affinity Shapechanger Moonbeam
-* Normal Vision
-* Superior Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Claws | 1 | 4 | 1 |
-| Spine | 1 | 3 | 1 |
-
-
-# 43. - Morden Kyre [DM: None]
+# 53. - Morden Kyre
 
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 9D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 09 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 12 | 14 | 18 | 14 | 16 |
+|  12 |  12 |  14 |  18 |  14 |  16 |
 
 *Features:*
 * Walk 6
@@ -1500,20 +1881,76 @@ Size: *Medium*
 | Dagger | 1 | 4 | 1 |
 
 
-# 44. - Necromancer [DM: Monster]
+# 54. - Mountain Druid
+
+A kind of hermit generally found in the Snow Alliance mountains.
+
+Alignment: *Chaotic Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 12 D8 | 07.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  11 |  15 |  16 |  10 |  20 |  13 |
+
+*Features:*
+* Walk 6
+* Wild Shape
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Ray of Frost | Launch a freezing ray at an enemy to damage and slow them. |
+| 0 | Shillelagh | Conjures a magical club whose attacks are magical and use your spellcasting ability instead of strength. |
+| 0 | Resistance | Grant an ally a one-time bonus to saving throws. |
+| 1 | Entangle | Creatures in a four-cell square area are restrained if they fail a STR saving throw |
+| 1 | Fog Cloud | Generate a sphere of thick fog for a limited time. Creatures inside it cannot attack those on the outside. |
+| 1 | Thunderwave | Emit a wave of force that causes damage and pushes creatures and objects away. |
+| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
+| 2 | Barkskin | Gives you or an ally you can touch an AC of at least 16. |
+| 2 | Silence | Creates a sphere four cells in radius, inside which sound cannot exist. Stops thunder damage and prevents spellcasting using verbal components. |
+| 3 | Conjure Animal | Summon spirits in the form of beasts to help you in battle |
+| 3 | Sleet Storm | Creates an area where the ground is slippery, vision is obscured, and concentration is harder. |
+| 3 | Wind Wall | Create a wall of wind that causes damage, pushes creatures and objects away, and disperses fogs and gases. |
+| 4 | Dominate Beast | Grants you control over an enemy beast. |
+| 4 | Cold Shield | Resistance to fire damage; attackers receive cold damage. |
+| 4 | Ice Storm | Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+| 5 | Conjure Elemental | Conjures an elemental of the chosen element that fights alongside you. If you lose concentration, the elemental remains and becomes hostile. |
+| 5 | Conjure Elemental | Conjures an elemental of the chosen element that fights alongside you. If you lose concentration, the elemental remains and becomes hostile. |
+| 6 | Wall of Thorns | Creates a wall of tough of needle-sharp thorns, that hurts and slows every creature in it. |
+| 6 | Heal | Heals 70 hit points and also removes blindness and diseases |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Quarterstaff | 1 | 3 | 1 |
+
+
+# 55. - Necromancer
 
 An evil wizard specializing in necromancy.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 9D8 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 09 D8 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 14 | 18 | 12 | 08 |
+|  09 |  14 |  14 |  18 |  12 |  08 |
 
 *Features:*
 * Walk 6
@@ -1544,20 +1981,22 @@ Size: *Medium*
 | Withering Touch | 1 | 7 | 1 |
 
 
-# 45. - Orc [DM: Monster]
+# 56. - Orc
 
 Orcs are brutish, tribal warriors, known for their barbaric habits. They live by raiding and looting.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 12 | 16 | 07 | 11 | 10 |
+|  16 |  12 |  16 |  07 |  11 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1572,20 +2011,22 @@ Size: *Medium*
 | Javelin | 1 | 5 | 1 |
 
 
-# 46. - Orc [DM: None]
+# 57. - Orc
 
 Orcs are brutish, tribal warriors, known for their barbaric habits. They live by raiding and looting.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 12 | 16 | 07 | 11 | 10 |
+|  16 |  12 |  16 |  07 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -1599,20 +2040,22 @@ Size: *Medium*
 | Javelin | 1 | 5 | 1 |
 
 
-# 47. - Orc [DM: None]
+# 58. - Orc
 
 Orcs are brutish, tribal warriors, known for their barbaric habits. They live by raiding and looting.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 12 | 16 | 07 | 11 | 10 |
+|  16 |  12 |  16 |  07 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -1625,20 +2068,22 @@ Size: *Medium*
 | Greataxe | 1 | 5 | 1 |
 
 
-# 48. - Orc Archer [DM: Monster]
+# 59. - Orc Archer
 
 Orcs have archers among their troops. Despite their effectiveness, they are perceived as cowards and are generally second rank warriors.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 12 | 16 | 07 | 11 | 10 |
+|  16 |  12 |  16 |  07 |  11 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1653,20 +2098,22 @@ Size: *Medium*
 | Shortbow | 1 | 3 | 1 |
 
 
-# 49. - Orc Beastmaster [DM: Monster]
+# 60. - Orc Beastmaster
 
 An elusive orc, less confrontational than most, who uses his tamed beasts to fight for him.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 16 | 08 | 12 | 10 |
+|  14 |  16 |  16 |  08 |  12 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1683,20 +2130,22 @@ Size: *Medium*
 | Shortbow | 1 | 5 | 1 |
 
 
-# 50. - Orc Beastmaster [DM: None]
+# 61. - Orc Beastmaster
 
 An elusive orc, less confrontational than most, who uses his tamed beasts to fight for him.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 16 | 08 | 12 | 10 |
+|  14 |  16 |  16 |  08 |  12 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1713,23 +2162,25 @@ Size: *Medium*
 | Shortbow | 1 | 5 | 1 |
 
 
-# 51. - Orc Berserker [DM: Monster]
+# 62. - Orc Berserker
 
 Berserkers are crazed warriors who ignore all danger while in their battle trance. Fast and violent, they don't feel pain or fear.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 18 | 16 | 10 | 08 | 10 |
+|  16 |  18 |  16 |  10 |  08 |  10 |
 
 *Features:*
-* Ability Check Affinity Orc Berserker Shove
+* Grounded
 * Action Affinity Aggressive
 * Condition Affinity Frightened Immunity
 * Walk 8
@@ -1744,23 +2195,25 @@ Size: *Medium*
 | Mace | 1 | 5 | 1 |
 
 
-# 52. - Orc Berserker [DM: None]
+# 63. - Orc Berserker
 
 Berserkers are crazed warriors who ignore all danger while in their battle trance. Fast and violent, they don't feel pain or fear.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 18 | 16 | 10 | 08 | 10 |
+|  16 |  18 |  16 |  10 |  08 |  10 |
 
 *Features:*
-* Ability Check Affinity Orc Berserker Shove
+* Grounded
 * Action Affinity Aggressive
 * Condition Affinity Frightened Immunity
 * Walk 8
@@ -1775,20 +2228,22 @@ Size: *Medium*
 | Mace | 1 | 5 | 1 |
 
 
-# 53. - Orc Chieftain [DM: Monster]
+# 64. - Orc Chieftain
 
 Chieftains are the stronger orcs who have survived battles and challenges from other orcs to seize a position of power.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 14 | 18 | 11 | 11 | 14 |
+|  18 |  14 |  18 |  11 |  11 |  14 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1803,20 +2258,22 @@ Size: *Medium*
 | Spear | 1 | 6 | 1 |
 
 
-# 54. - Orc Grimblade [DM: Monster]
+# 65. - Orc Grimblade
 
 A sneaky orc trained to use the shadows to stab its enemies in the back.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 9D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 09 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 18 | 16 | 10 | 10 | 10 |
+|  14 |  18 |  16 |  10 |  10 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1832,20 +2289,22 @@ Size: *Medium*
 | Ice Dagger | 1 | 7 | 1 |
 
 
-# 55. - Orc Shaman [DM: NPC]
+# 66. - Orc Shaman
 
 The closest thing the orcs have to a cleric, with some mystical powers.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 12 | 14 | 12 | 16 | 10 |
+|  14 |  12 |  14 |  12 |  16 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1880,20 +2339,22 @@ Size: *Medium*
 | Quarterstaff | 1 | 4 | 1 |
 
 
-# 56. - Orc Shaman [DM: Monster]
+# 67. - Orc Shaman
 
 The closest thing the orcs have to a cleric, with some mystical powers.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 12 | 14 | 12 | 16 | 10 |
+|  14 |  12 |  14 |  12 |  16 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1928,20 +2389,22 @@ Size: *Medium*
 | Quarterstaff | 1 | 4 | 1 |
 
 
-# 57. - Orc Shaman [DM: None]
+# 68. - Orc Shaman
 
 The closest thing the orcs have to a cleric, with some mystical powers.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 12 | 14 | 12 | 16 | 10 |
+|  14 |  12 |  14 |  12 |  16 |  10 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -1976,19 +2439,170 @@ Size: *Medium*
 | Quarterstaff | 1 | 4 | 1 |
 
 
-# 58. - Priest of Arivad [DM: None]
+# 69. - Perlevinn Duelist
+
+A duelist of House Perlevinn.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 09 D10 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  16 |  10 |  18 |  10 |  10 |
+
+*Features:*
+* Walk 6
+* Action Surge
+* Second Wind
+* Snow Dwarf Endurance
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 7 | 1 |
+| Longsword | 1 | 7 | 1 |
+
+
+# 70. - Perlevinn Duelist
+
+A duelist of House Perlevinn.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 09 D10 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  16 |  10 |  18 |  10 |  10 |
+
+*Features:*
+* Walk 6
+* Action Surge
+* Second Wind
+* Snow Dwarf Endurance
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 7 | 1 |
+| Longsword | 1 | 7 | 1 |
+
+
+# 71. - Perlevinn Sharpshooter
+
+An archer of House Perlevinn.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 08 D10 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  12 |  18 |  14 |  10 |  10 |  12 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shortbow | 1 | 5 | 1 |
+| Shortsword | 1 | 3 | 1 |
+
+
+# 72. - Perlevinn Spellmaster
+
+A sorcerer of House Perlevinn.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 08 D8 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  08 |  13 |  12 |  18 |  14 |  10 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Charmed By Hypnotic Pattern
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Darkvision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Shocking Grasp | Damage and daze an enemy on a successful touch. |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 1 | Magic Missile | Strike one or more enemies with projectiles that can't miss. |
+| 1 | Hideous Laughter | Make an enemy helpless with irresistible laughter. |
+| 1 | Thunderwave | Emit a wave of force that causes damage and pushes creatures and objects away. |
+| 2 | Acid Arrow | Launch an acid arrow that deals some damage even if you miss your shot. |
+| 2 | Blindness | Blind an enemy for one minute. |
+| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
+| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
+| 2 | Misty Step | Teleports you to a free cell you can see, no more than 6 cells away. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 3 | Sleet Storm | Creates an area where the ground is slippery, vision is obscured, and concentration is harder. |
+| 4 | Black Tentacles | Conjures black tentacles that restrain and damage creatures within the area of effect. |
+| 4 | Ice Storm | Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain. |
+| 4 | Phantasmal Killer | Causes psychic damage to the target creature with each turn, unless a saving throw is successful or the effect ends. |
+| 4 | Dimension Door | Transfers the caster and a friendly creature to a specified destination. |
+| 5 | Mind Twist | Causes massive psychic damage to all creatures around you, and incapacitates them if they fail their INT saving throw. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Quarterstaff | 1 | 3 | 1 |
+
+
+# 73. - Priest of Arivad
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 13D10 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 13 D10 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 13 | 16 | 13 | 16 | 12 |
+|  12 |  13 |  16 |  13 |  16 |  12 |
 
 *Features:*
 * Walk 6
@@ -2022,20 +2636,246 @@ Size: *Medium*
 | Morningstar | 1 | 4 | 1 |
 
 
-# 59. - Redscar Orc [DM: Monster]
+# 74. - Raider Arcanist
+
+A damage-dealing spellcaster.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 08 D8 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  08 |  13 |  12 |  18 |  14 |  10 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Acid Splash | Launch an acid bolt. |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 0 | Light | An object you can touch emits a powerful light for a limited time. |
+| 0 | Poison Spray | Fire a poison spray at an enemy you can see, within range. |
+| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
+| 1 | False Life | Gain a few temporary hit points for a limited time. |
+| 1 | Sleep | Put a number of creatures to sleep for a limited time. Roll 5d8: the total is how many hit points of creatures this spell can affect. |
+| 2 | Blindness | Blind an enemy for one minute. |
+| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
+| 2 | Misty Step | Teleports you to a free cell you can see, no more than 6 cells away. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 3 | Lightning Bolt | Unleash a stroke of lightning in a direction of your choice, damaging everyone it touches. |
+| 4 | Blight | Drains life from a creature, causing massive necrotic damage. |
+| 4 | Ice Storm | Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+| 5 | Flame Strike | Conjures a burning column of fire and radiance affecting all creatures inside. |
+| 5 | Mind Twist | Causes massive psychic damage to all creatures around you, and incapacitates them if they fail their INT saving throw. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 3 | 1 |
+
+
+# 75. - Raider Archer
+
+A plunderer who uses ranged weapons.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 08 D10 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  12 |  18 |  14 |  10 |  10 |  12 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shortbow | 1 | 5 | 1 |
+| Shortsword | 1 | 3 | 1 |
+
+
+# 76. - Raider Shaman
+
+An enemy support healer.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 08 D8 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  08 |  13 |  12 |  18 |  14 |  10 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Charmed By Hypnotic Pattern
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Light | An object you can touch emits a powerful light for a limited time. |
+| 0 | Sacred Flame | Strike an enemy with radiant damage. |
+| 0 | Spare the Dying | Touch a dying ally to stabilize them. |
+| 1 | Cure Wounds | Heal an ally by touch. |
+| 1 | Guiding Bolt | Launch a radiant attack against an enemy and make them easy to hit. |
+| 1 | Bless | Increase your allies' saving throws and attack rolls for a limited time. |
+| 2 | Lesser Restoration | Remove a detrimental condition from an ally. |
+| 2 | Blindness | Blind an enemy for one minute. |
+| 3 | Dispel Magic | End active spells on a creature or object. |
+| 3 | Slow | Slows and impairs the actions of up to 6 creatures. |
+| 3 | Sleet Storm | Creates an area where the ground is slippery, vision is obscured, and concentration is harder. |
+| 3 | Counterspell | Interrupt an enemy's spellcasting. |
+| 4 | Blight | Drains life from a creature, causing massive necrotic damage. |
+| 5 | Flame Strike | Conjures a burning column of fire and radiance affecting all creatures inside. |
+| 5 | Mass Cure Wounds | Heals up to 6 creatures. |
+| 5 | Contagion | Hit a creature to inflict a disease from the options. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 3 | 1 |
+
+
+# 77. - Raider Sorcerer
+
+An enemy damage-dealing caster.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 08 D8 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  08 |  13 |  12 |  18 |  14 |  10 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Charmed By Hypnotic Pattern
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Shocking Grasp | Damage and daze an enemy on a successful touch. |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 1 | Magic Missile | Strike one or more enemies with projectiles that can't miss. |
+| 1 | Hideous Laughter | Make an enemy helpless with irresistible laughter. |
+| 1 | Thunderwave | Emit a wave of force that causes damage and pushes creatures and objects away. |
+| 2 | Acid Arrow | Launch an acid arrow that deals some damage even if you miss your shot. |
+| 2 | Blindness | Blind an enemy for one minute. |
+| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
+| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
+| 2 | Misty Step | Teleports you to a free cell you can see, no more than 6 cells away. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 3 | Sleet Storm | Creates an area where the ground is slippery, vision is obscured, and concentration is harder. |
+| 4 | Black Tentacles | Conjures black tentacles that restrain and damage creatures within the area of effect. |
+| 4 | Ice Storm | Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain. |
+| 4 | Phantasmal Killer | Causes psychic damage to the target creature with each turn, unless a saving throw is successful or the effect ends. |
+| 4 | Dimension Door | Transfers the caster and a friendly creature to a specified destination. |
+| 5 | Mind Twist | Causes massive psychic damage to all creatures around you, and incapacitates them if they fail their INT saving throw. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Quarterstaff | 1 | 3 | 1 |
+
+
+# 78. - Raider Warrior
+
+A strong melee warrior.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 09 D10 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  16 |  10 |  18 |  10 |  10 |
+
+*Features:*
+* Condition Affinity Elf Fey Ancestry Charm
+* Condition Affinity Elf Fey Ancestry Charmed By Hypnotic Pattern
+* Condition Affinity Elf Fey Ancestry Sleep
+* Walk 6
+* Action Surge
+* Second Wind
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Dagger | 1 | 7 | 1 |
+| Longsword | 1 | 7 | 1 |
+
+
+# 79. - Redscar Orc
 
 One of Arrok's pawns, this orc has been blessed with the power of fire.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D12 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D12 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 14 | 16 | 10 | 08 | 08 |
+|  16 |  14 |  16 |  10 |  08 |  08 |
 
 *Features:*
 * Action Affinity Aggressive
@@ -2053,20 +2893,22 @@ Size: *Medium*
 | Shortbow | 1 | 5 | 1 |
 
 
-# 60. - Scout [DM: Monster]
+# 80. - Scout
 
 Scouts are skilled hunters and trackers who offer their services for a fee.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 14 | 12 | 11 | 13 | 11 |
+|  11 |  14 |  12 |  11 |  13 |  11 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -2081,20 +2923,22 @@ Size: *Medium*
 | Shortsword | 1 | 4 | 1 |
 
 
-# 61. - Scout [DM: Monster]
+# 81. - Scout
 
 Scouts are skilled hunters and trackers who offer their services for a fee.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 14 | 12 | 11 | 13 | 11 |
+|  11 |  14 |  12 |  11 |  13 |  11 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -2109,20 +2953,22 @@ Size: *Medium*
 | Shortsword | 1 | 4 | 1 |
 
 
-# 62. - Shock Arcanist [DM: Monster]
+# 82. - Shock Arcanist
 
 A powerful battle wizard looking for a challenge.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 13D8 | 7 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 13 D8 | 07.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 16 | 12 | 18 | 10 | 16 |
+|  08 |  16 |  12 |  18 |  10 |  16 |
 
 *Features:*
 * Arcane Warfare
@@ -2147,7 +2993,7 @@ Size: *Medium*
 | 4 | Ice Storm | Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain. |
 | 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
 | 5 | Flame Strike | Conjures a burning column of fire and radiance affecting all creatures inside. |
-| 5 | Mind Twist | Causes massive psychic damage to hostile creatures around you, and incapacitates them if they fail their INT saving throw. |
+| 5 | Mind Twist | Causes massive psychic damage to all creatures around you, and incapacitates them if they fail their INT saving throw. |
 
 
 *Attacks:*
@@ -2156,19 +3002,21 @@ Size: *Medium*
 | Dagger | 1 | 6 | 1 |
 
 
-# 63. - Sorak Infiltrator [DM: None]
+# 83. - Sorak Infiltrator
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 12 | 14 | 10 | 10 | 11 |
+|  15 |  12 |  14 |  10 |  10 |  11 |
 
 *Features:*
 * Pack Tactics
@@ -2182,19 +3030,21 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 64. - Sorak Infiltrator [DM: None]
+# 84. - Sorak Infiltrator
 
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 7D10 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 07 D10 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 17 | 18 | 11 | 14 | 12 |
+|  16 |  17 |  18 |  11 |  14 |  12 |
 
 *Features:*
 * Improved Critical
@@ -2210,20 +3060,22 @@ Size: *Medium*
 | Warhammer | 1 | 6 | 1 |
 
 
-# 65. - Sorak Infiltrator [DM: None]
+# 85. - Sorak Infiltrator
 
 A Sorr-Akkath ranged fighter.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 4D6 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 04 D6 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 16 | 14 | 10 | 12 | 12 |
+|  12 |  16 |  14 |  10 |  12 |  12 |
 
 *Features:*
 * Damage Affinity Poison Resistance
@@ -2232,7 +3084,7 @@ Size: *Medium*
 * Movement Affinity Spider Climb
 * Walk 8
 * Shadow Escape
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2243,20 +3095,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 5 | 20 |
 
 
-# 66. - Sorcerer [DM: Monster]
+# 86. - Sorcerer
 
 A wandering sorcerer.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 9D6 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 09 D6 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 14 | 12 | 09 | 18 |
+|  09 |  14 |  14 |  12 |  09 |  18 |
 
 *Features:*
 * Walk 6
@@ -2286,102 +3140,22 @@ Size: *Medium*
 | ---- | ----- | --------- | -------- |
 
 
-# 67. - Sorr-Akkath Abomination [DM: Monster]
-
-A very large type of Sorr-Akkath, much stronger and deadlier than its smaller comrades, and apparently less intelligent.
-
-Alignment: *Lawful Evil* 
-
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 11D12 | 7 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 20 | 12 | 20 | 08 | 08 | 10 |
-
-*Features:*
-* Condition Affinity Calm Emotion Charmed Immunity
-* Condition Affinity Calm Emotion Frightened Immunity
-* Condition Affinity Charm Immunity
-* Condition Affinity Charm Immunity
-* Condition Affinity Frightened Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Bludgeoning Resistance
-* Damage Affinity Piercing Resistance
-* Damage Affinity Poison Resistance
-* Damage Affinity Sorak Abomination _ Slashing Resistance
-* Prophet of Darkness - Dim
-* Prophet of Darkness - Darkness
-* Prophet of Darkness - Unlit
-* Walk 8
-* Saving Throw Affinity Shapechanger Moonbeam
-* Normal Vision
-* Superior Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Claws | 1 | 8 | 1 |
-
-
-# 68. - Sorr-Akkath Abomination [DM: None]
-
-A very large type of Sorr-Akkath, much stronger and deadlier than its smaller comrades, and apparently less intelligent.
-
-Alignment: *Lawful Evil* 
-
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 11D12 | 7 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 20 | 12 | 20 | 08 | 08 | 10 |
-
-*Features:*
-* Condition Affinity Calm Emotion Charmed Immunity
-* Condition Affinity Calm Emotion Frightened Immunity
-* Condition Affinity Charm Immunity
-* Condition Affinity Charm Immunity
-* Condition Affinity Frightened Immunity
-* MIND CONTROLLED IMMUNITY
-* DOMINATED IMMUNITY
-* Damage Affinity Bludgeoning Resistance
-* Damage Affinity Piercing Resistance
-* Damage Affinity Poison Resistance
-* Damage Affinity Sorak Abomination _ Slashing Resistance
-* Prophet of Darkness - Dim
-* Prophet of Darkness - Darkness
-* Prophet of Darkness - Unlit
-* Walk 8
-* Saving Throw Affinity Shapechanger Moonbeam
-* Normal Vision
-* Superior Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Claws | 1 | 8 | 1 |
-
-
-# 69. - Sorr-Akkath Acolyte of Sorr-Tarr [DM: Monster]
+# 87. - Sorr-Akkath Acolyte of Sorr-Tarr
 
 These spellcasters seem to be clerics of Sorr-Tarr.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 14 | 14 | 12 | 16 | 14 |
+|  12 |  14 |  14 |  12 |  16 |  14 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2393,7 +3167,7 @@ Size: *Medium*
 * Apostle of Darkness - Unlit
 * Walk 6
 * Call of the Night
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Superior Darkvision
 
 *Spells:*
@@ -2422,20 +3196,22 @@ Size: *Medium*
 | Dagger | 1 | 4 | 1 |
 
 
-# 70. - Sorr-Akkath Assassin [DM: None]
+# 88. - Sorr-Akkath Assassin
 
 A deadly killer who lurks in the shadows.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 5D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 05 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 20 | 16 | 14 | 14 | 14 |
+|  14 |  20 |  16 |  14 |  14 |  14 |
 
 *Features:*
 * Sneak Attack
@@ -2456,20 +3232,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 6 | 1 |
 
 
-# 71. - Sorr-Akkath Assassin [DM: Monster]
+# 89. - Sorr-Akkath Assassin
 
 A deadly killer who lurks in the shadows.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 18 | 14 | 14 | 12 | 14 |
+|  14 |  18 |  14 |  14 |  12 |  14 |
 
 *Features:*
 * Sneak Attack
@@ -2484,7 +3262,7 @@ Size: *Medium*
 * Movement Affinity Spider Climb
 * Walk 8
 * Shadow Murder
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2495,20 +3273,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 6 | 1 |
 
 
-# 72. - Sorr-Akkath Assassin [DM: None]
+# 90. - Sorr-Akkath Assassin
 
 A deadly killer who lurks in the shadows.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 18 | 14 | 14 | 12 | 14 |
+|  14 |  18 |  14 |  14 |  12 |  14 |
 
 *Features:*
 * Sneak Attack
@@ -2523,7 +3303,7 @@ Size: *Medium*
 * Movement Affinity Spider Climb
 * Walk 8
 * Shadow Murder
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2534,20 +3314,244 @@ Size: *Medium*
 | Poisonous Spine | 1 | 6 | 1 |
 
 
-# 73. - Sorr-Akkath Saboteur [DM: Monster]
+# 91. - Sorr-Akkath Harasser
+
+A dreadful infiltrator and assassin evolved from the Sorak assassin.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D8 | 05.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  14 |  20 |  16 |  14 |  12 |  14 |
+
+*Features:*
+* Sneak Attack
+* Condition Affinity Charm Immunity
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Damage Affinity Poison Resistance
+* 
+* Prophet of Darkness - Dim
+* Prophet of Darkness - Darkness
+* Prophet of Darkness - Unlit
+* Movement Affinity Spider Climb
+* Walk 8
+* Shadow Murder
+* Dread Laughter
+* Shadow Escape
+* Word of Darkness
+* Moonbeam weakness
+* Normal Vision
+* Superior Darkvision
+* Truesight
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Poisonous Spine | 1 | 7 | 1 |
+| Shrieker Dagger | 1 | 8 | 1 |
+
+
+# 92. - Sorr-Akkath Harasser
+
+A dreadful infiltrator and assassin evolved from the Sorak assassin.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D8 | 05.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  14 |  20 |  16 |  14 |  12 |  14 |
+
+*Features:*
+* Sneak Attack
+* Condition Affinity Charm Immunity
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Damage Affinity Poison Resistance
+* 
+* Prophet of Darkness - Dim
+* Prophet of Darkness - Darkness
+* Prophet of Darkness - Unlit
+* Movement Affinity Spider Climb
+* Walk 8
+* Shadow Murder
+* Dread Laughter
+* Shadow Escape
+* Word of Darkness
+* Moonbeam weakness
+* Normal Vision
+* Superior Darkvision
+* Truesight
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Poisonous Spine | 1 | 7 | 1 |
+| Shrieker Dagger | 1 | 8 | 1 |
+
+
+# 93. - Sorr-Akkath Kratshar
+
+A Sorak battlemage, trained in the best magic schools of Solasta under a false identity.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 13 D8 | 08.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  10 |  18 |  16 |  20 |  12 |  13 |
+
+*Features:*
+* Condition Affinity Calm Emotion Charmed Immunity
+* Condition Affinity Calm Emotion Frightened Immunity
+* Condition Affinity Charm Immunity
+* Condition Affinity Charm Immunity
+* Condition Affinity Frightened Immunity
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Condition Affinity Poison Immunity
+* Prophet of Darkness - Dim
+* Prophet of Darkness - Darkness
+* Prophet of Darkness - Unlit
+* Movement Affinity Spider Climb
+* Fly 8
+* Walk 8
+* Word of Darkness
+* Moonbeam weakness
+* Advantage on saving throws against spells
+* Normal Vision
+* Superior Darkvision
+* Truesight
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Shadow Dagger | Launches an illusionary dagger that causes psychic damage. |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
+| 1 | Guiding Bolt | Launch a radiant attack against an enemy and make them easy to hit. |
+| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
+| 2 | Acid Arrow | Launch an acid arrow that deals some damage even if you miss your shot. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 3 | Counterspell | Interrupt an enemy's spellcasting. |
+| 4 | Blight | Drains life from a creature, causing massive necrotic damage. |
+| 4 | Confusion | Creates confusion and erratic behavior in a creature, possibly leading it to attack its allies. |
+| 4 | Phantasmal Killer | Causes psychic damage to the target creature with each turn, unless a saving throw is successful or the effect ends. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+| 5 | Mind Twist | Causes massive psychic damage to all creatures around you, and incapacitates them if they fail their INT saving throw. |
+| 6 | Blade Barrier (Ring) | Conjures a wall of razor sharp blades which causes 6d10 slashing damage to anyone crossing it |
+| 6 | Freezing Sphere | Toss a huge ball of cold energy that explodes on impact |
+| 7 | Gravity Slam | Increase gravity to slam everyone in a specific area onto the ground. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shrieker Dagger | 1 | 8 | 1 |
+
+
+# 94. - Sorr-Akkath Kratshar
+
+A Sorak battlemage, trained in the best magic schools of Solasta under a false identity.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 13 D8 | 08.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  10 |  18 |  16 |  20 |  12 |  13 |
+
+*Features:*
+* Condition Affinity Calm Emotion Charmed Immunity
+* Condition Affinity Calm Emotion Frightened Immunity
+* Condition Affinity Charm Immunity
+* Condition Affinity Charm Immunity
+* Condition Affinity Frightened Immunity
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Condition Affinity Poison Immunity
+* Prophet of Darkness - Dim
+* Prophet of Darkness - Darkness
+* Prophet of Darkness - Unlit
+* Movement Affinity Spider Climb
+* Fly 8
+* Walk 8
+* Word of Darkness
+* Moonbeam weakness
+* Advantage on saving throws against spells
+* Normal Vision
+* Superior Darkvision
+* Truesight
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Shadow Dagger | Launches an illusionary dagger that causes psychic damage. |
+| 0 | Fire Bolt | Launch a fire bolt. |
+| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
+| 1 | Guiding Bolt | Launch a radiant attack against an enemy and make them easy to hit. |
+| 2 | Scorching Ray | Fling rays of fire at one or more enemies. |
+| 2 | Acid Arrow | Launch an acid arrow that deals some damage even if you miss your shot. |
+| 3 | Fireball | Launch a fireball that explodes from a point of your choosing. |
+| 3 | Counterspell | Interrupt an enemy's spellcasting. |
+| 4 | Blight | Drains life from a creature, causing massive necrotic damage. |
+| 4 | Confusion | Creates confusion and erratic behavior in a creature, possibly leading it to attack its allies. |
+| 4 | Phantasmal Killer | Causes psychic damage to the target creature with each turn, unless a saving throw is successful or the effect ends. |
+| 5 | Cone of Cold | Inflicts massive cold damage in the cone of effect. |
+| 5 | Mind Twist | Causes massive psychic damage to all creatures around you, and incapacitates them if they fail their INT saving throw. |
+| 6 | Blade Barrier (Ring) | Conjures a wall of razor sharp blades which causes 6d10 slashing damage to anyone crossing it |
+| 6 | Freezing Sphere | Toss a huge ball of cold energy that explodes on impact |
+| 7 | Gravity Slam | Increase gravity to slam everyone in a specific area onto the ground. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shrieker Dagger | 1 | 8 | 1 |
+
+
+# 95. - Sorr-Akkath Saboteur
 
 A support fighter, fast, cunning, and vicious.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 4D6 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 04 D6 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 16 | 14 | 10 | 08 | 12 |
+|  16 |  16 |  14 |  10 |  08 |  12 |
 
 *Features:*
 * Ability Check Affinity Saboteur Strength Bonus
@@ -2561,7 +3565,7 @@ Size: *Medium*
 * Walk 8
 * Call of the Night
 * Doom Laughter
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2571,20 +3575,61 @@ Size: *Medium*
 | Poisonous Bite | 1 | 5 | 1 |
 
 
-# 74. - Sorr-Akkath Shikkath [DM: Monster]
+# 96. - Sorr-Akkath Saboteur
+
+A support fighter, fast, cunning, and vicious.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 04 D6 | 01.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  16 |  14 |  10 |  08 |  12 |
+
+*Features:*
+* Ability Check Affinity Saboteur Strength Bonus
+* Condition Affinity Charm Immunity
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Damage Affinity Poison Resistance
+* Child of Darkness - Darkness
+* Child of Darkness - Unlit
+* Movement Affinity Spider Climb
+* Walk 8
+* Call of the Night
+* Doom Laughter
+* Moonbeam weakness
+* Normal Vision
+* Superior Darkvision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Poisonous Bite | 1 | 5 | 1 |
+
+
+# 97. - Sorr-Akkath Shikkath
 
 A powerful armored fighter, with superior resistances and magical abilities.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 17D10 | 10 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 17 D10 | 10.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 21 | 14 | 18 | 10 | 12 | 16 |
+|  21 |  14 |  18 |  10 |  12 |  16 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -2604,7 +3649,7 @@ Size: *Medium*
 * Movement Affinity Spider Climb
 * Walk 8
 * Call of the Night
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2615,20 +3660,22 @@ Size: *Medium*
 | Nekkesh Blade | 1 | 11 | 1 |
 
 
-# 75. - Sorr-Akkath Skirmisher [DM: Monster]
+# 98. - Sorr-Akkath Skirmisher
 
 A Sorr-Akkath ranged fighter.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 16 | 12 | 10 | 12 | 12 |
+|  12 |  16 |  12 |  10 |  12 |  12 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2640,7 +3687,7 @@ Size: *Medium*
 * Movement Affinity Spider Climb
 * Walk 8
 * Shadow Escape
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2651,20 +3698,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 5 | 20 |
 
 
-# 76. - Sorr-Akkath Skirmisher [DM: NPC]
+# 99. - Sorr-Akkath Skirmisher
 
 A Sorr-Akkath ranged fighter.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 16 | 12 | 10 | 12 | 12 |
+|  12 |  16 |  12 |  10 |  12 |  12 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2676,7 +3725,7 @@ Size: *Medium*
 * Movement Affinity Spider Climb
 * Walk 8
 * Shadow Escape
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2687,20 +3736,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 5 | 20 |
 
 
-# 77. - Sorr-Akkath Tshar [DM: Monster]
+# 100. - Sorr-Akkath Tshar
 
 The leader of the Soraks on Solasta, an ancient and powerful Acolyte of Sorr-Tarr.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 19 | 17D10 | 15 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  19  | 17 D10 | 15.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 14 | 20 | 18 | 16 | 16 |
+|  20 |  14 |  20 |  18 |  16 |  16 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -2721,7 +3772,7 @@ Size: *Medium*
 * Walk 8
 * Call of the Night
 * Blast
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2732,20 +3783,22 @@ Size: *Medium*
 | Nekkesh Blade | 1 | 11 | 1 |
 
 
-# 78. - Sorr-Akkath Warrior [DM: Monster]
+# 101. - Sorr-Akkath Warrior
 
 A basic Sorr-Akkath fighter, aggressive and ruthless.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 12 | 14 | 10 | 12 | 14 |
+|  14 |  12 |  14 |  10 |  12 |  14 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2756,7 +3809,7 @@ Size: *Medium*
 * Child of Darkness - Unlit
 * Movement Affinity Spider Climb
 * Walk 6
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 * Superior Darkvision
 
@@ -2767,19 +3820,96 @@ Size: *Medium*
 | Spine | 1 | 3 | 1 |
 
 
-# 79. - Spectral Avenger [DM: NPC]
+# 102. - Sorr-Akkath Warrior
+
+A basic Sorr-Akkath fighter, aggressive and ruthless.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D8 | 01.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  14 |  12 |  14 |  10 |  12 |  14 |
+
+*Features:*
+* Condition Affinity Charm Immunity
+* MIND CONTROLLED IMMUNITY
+* DOMINATED IMMUNITY
+* Damage Affinity Poison Resistance
+* Child of Darkness - Darkness
+* Child of Darkness - Unlit
+* Movement Affinity Spider Climb
+* Walk 6
+* Moonbeam weakness
+* Normal Vision
+* Superior Darkvision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Claws | 1 | 4 | 1 |
+| Spine | 1 | 3 | 1 |
+
+
+# 103. - Sorr-Tarr's Avatar
+
+A demigod sent by Sorr-Tarr himself in the Demon Realms to kill you!
+
+Alignment: *Neutral Evil* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  22  | 15 D8 | 18.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  18 |  18 |  18 |  18 |  18 |
+
+*Features:*
+* Condition Affinity _ Lair Effect _ Palace Of Ice Immunity
+* Damage Affinity Bludgeoning Resistance
+* Damage Affinity Piercing Resistance
+* Damage Affinity Slashing Resistance
+* Prophet of Darkness - Dim
+* Prophet of Darkness - Darkness
+* Prophet of Darkness - Unlit
+* Walk 8
+* Shadow Escape
+* Blast
+* Advantage on saving throws against spells
+* Darkvision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Poisonous Spine | 1 | 12 | 1 |
+| Nekkesh Blade | 1 | 12 | 1 |
+
+
+# 104. - Spectral Avenger
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 14 | 10 | 12 | 17 |
+|  07 |  13 |  14 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2802,19 +3932,21 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 80. - Spectral Servant [DM: None]
+# 105. - Spectral Servant
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2837,19 +3969,21 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 81. - Spectral Servant [DM: None]
+# 106. - Spectral Servant
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2872,19 +4006,21 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 82. - Spectral Servant [DM: None]
+# 107. - Spectral Servant
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2907,19 +4043,21 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 83. - Spectral Servant [DM: None]
+# 108. - Spectral Servant
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -2942,20 +4080,22 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 84. - Spy [DM: Monster]
+# 109. - Spy
 
 A lawless rogue trained to spy and kill for wealthy masters.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 6D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 06 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 15 | 10 | 12 | 14 | 16 |
+|  10 |  15 |  10 |  12 |  14 |  16 |
 
 *Features:*
 * Cunning Action
@@ -2970,20 +4110,22 @@ Size: *Medium*
 | Shortsword | 1 | 4 | 1 |
 
 
-# 85. - Spy [DM: None]
+# 110. - Spy
 
 A lawless rogue trained to spy and kill for wealthy masters.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 6D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 06 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 15 | 10 | 12 | 14 | 16 |
+|  10 |  15 |  10 |  12 |  14 |  16 |
 
 *Features:*
 * Cunning Action
@@ -2998,19 +4140,21 @@ Size: *Medium*
 | Shortsword | 1 | 4 | 1 |
 
 
-# 86. - Talbut the Grey [DM: NPC]
+# 111. - Talbut the Grey
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 13 | 14 | 10 | 11 | 10 |
+|  16 |  13 |  14 |  10 |  11 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -3029,20 +4173,22 @@ Size: *Medium*
 | Longsword | 1 | 4 | 1 |
 
 
-# 87. - Thug [DM: Monster]
+# 112. - Thug
 
 Thugs are ruthless enforcers skilled at intimidation and violence. They work for money and have few scruples.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 11 | 14 | 10 | 10 | 11 |
+|  15 |  11 |  14 |  10 |  10 |  11 |
 
 *Features:*
 * Pack Tactics
@@ -3056,20 +4202,22 @@ Size: *Medium*
 | Mace | 1 | 4 | 1 |
 
 
-# 88. - Thug [DM: Monster]
+# 113. - Thug
 
 Thugs are ruthless enforcers skilled at intimidation and violence. They work for money and have few scruples.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 11 | 14 | 10 | 10 | 11 |
+|  15 |  11 |  14 |  10 |  10 |  11 |
 
 *Features:*
 * Pack Tactics
@@ -3083,19 +4231,21 @@ Size: *Medium*
 | Mace | 1 | 4 | 1 |
 
 
-# 89. - Tuznan Anfarel [DM: None]
+# 114. - Tuznan Anfarel
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 9D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 11 | 17 | 12 | 11 |
+|  09 |  14 |  11 |  17 |  12 |  11 |
 
 *Features:*
 * Walk 6
@@ -3125,19 +4275,21 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 90. - Tuznan Anfarel [DM: Monster]
+# 115. - Tuznan Anfarel
 
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 9D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 09 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 09 | 14 | 11 | 17 | 12 | 11 |
+|  09 |  14 |  11 |  17 |  12 |  11 |
 
 *Features:*
 * Walk 6
@@ -3167,20 +4319,22 @@ Size: *Medium*
 | Dagger | 1 | 5 | 1 |
 
 
-# 91. - Unknown Human [DM: None]
+# 116. - Unknown Human
 
 A human working in the Badlands, of unknown affiliation.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 12 | 12 | 10 | 11 | 10 |
+|  13 |  12 |  12 |  10 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -3192,19 +4346,21 @@ Size: *Medium*
 | Shortsword | 1 | 3 | 1 |
 
 
-# 92. - Veteran [DM: None]
+# 117. - Veteran
 
 
 Alignment: *Chaotic Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 13 | 14 | 10 | 11 | 10 |
+|  16 |  13 |  14 |  10 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -3219,20 +4375,22 @@ Size: *Medium*
 | Shortsword | 1 | 5 | 1 |
 
 
-# 93. - Veteran [DM: Monster]
+# 118. - Veteran
 
 Veteran
 
 Alignment: *Chaotic Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 13 | 14 | 10 | 11 | 10 |
+|  16 |  13 |  14 |  10 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -3246,19 +4404,21 @@ Size: *Medium*
 | Shortsword | 1 | 5 | 1 |
 
 
-# 94. - Veteran [DM: Monster]
+# 119. - Veteran
 
 
 Alignment: *Chaotic Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 13 | 14 | 10 | 11 | 10 |
+|  16 |  13 |  14 |  10 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -3272,19 +4432,21 @@ Size: *Medium*
 | Shortsword | 1 | 5 | 1 |
 
 
-# 95. - Veteran [DM: None]
+# 120. - Veteran
 
 
 Alignment: *Chaotic Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 13 | 14 | 10 | 11 | 10 |
+|  16 |  13 |  14 |  10 |  11 |  10 |
 
 *Features:*
 * Walk 6
@@ -3298,20 +4460,22 @@ Size: *Medium*
 | Shortsword | 1 | 5 | 1 |
 
 
-# 96. - Warlord [DM: Monster]
+# 121. - Warlord
 
 A very experienced and powerful fighter who has gathered followers and won territories.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 21 | 13D10 | 7 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  21  | 13 D10 | 07.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 10 | 18 | 11 | 12 | 10 |
+|  18 |  10 |  18 |  11 |  12 |  10 |
 
 *Features:*
 * Attack Modifier Fighting Style Dueling
@@ -3326,20 +4490,22 @@ Size: *Medium*
 | Longsword | 1 | 7 | 1 |
 
 
-# 97. - Watchman [DM: Monster]
+# 122. - Watchman
 
 A soldier posted to stop intruders.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 5D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 05 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 10 | 16 | 10 | 10 | 10 |
+|  16 |  10 |  16 |  10 |  10 |  10 |
 
 *Features:*
 * Condition Affinity Elf Fey Ancestry Charm
@@ -3355,20 +4521,22 @@ Size: *Medium*
 | Longsword | 1 | 5 | 1 |
 
 
-# 98. - Werewolf [DM: Monster]
+# 123. - Werewolf
 
 A shapechanger in human form, he retains some of his unnatural powers, including a fantastic resistance to non-silvered weapons.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 13 | 14 | 10 | 11 | 10 |
+|  15 |  13 |  14 |  10 |  11 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -3377,7 +4545,7 @@ Size: *Medium*
 * Damage Affinity Werewolf _ Piercing Immunity
 * Damage Affinity Werewolf _ Slashing Immunity
 * Walk 6
-* Saving Throw Affinity Shapechanger Moonbeam
+* Moonbeam weakness
 * Normal Vision
 
 *Attacks:*

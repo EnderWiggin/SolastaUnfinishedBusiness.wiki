@@ -1,17 +1,47 @@
-# 1. - Mutant Tiger Drake [DM: Monster]
+# 1. - Dren Ice-Eye
+
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D8 | 03.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  13 |  14 |  10 |  11 |  10 |
+
+*Features:*
+* Walk 6
+* Second Wind
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Greatsword | 1 | 5 | 1 |
+| Heavy Crossbow | 1 | 2 | 1 |
+
+
+# 2. - Mutant Tiger Drake
 
 A hybrid of the Tiger Drake and other monsters from the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 18 | 14 | 04 | 12 | 08 |
+|  12 |  18 |  14 |  04 |  12 |  08 |
 
 *Features:*
 * Condition Affinity Poison Immunity
@@ -30,20 +60,22 @@ Size: *Medium*
 | Poisonous Bite | 1 | 6 | 1 |
 
 
-# 2. - Mutant Troll [DM: Monster]
+# 3. - Mutant Troll
 
 This mutant is clearly different from normal trolls, and almost certainly more dangerous.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 12D10 | 8 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 12 D10 | 08.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 13 | 21 | 07 | 09 | 07 |
+|  23 |  13 |  21 |  07 |  09 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -60,20 +92,22 @@ Size: *Large*
 | Claws | 1 | 8 | 1 |
 
 
-# 3. - Mutated Bear [DM: Monster]
+# 4. - Mutated Bear
 
 This Badlands Bear has been intentionally modified with magic, making it more brutal and dangerous than it used to be.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 11D10 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 11 D10 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 12 | 20 | 06 | 06 | 10 |
+|  20 |  12 |  20 |  06 |  06 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -96,20 +130,22 @@ Size: *Large*
 | Claws | 1 | 8 | 1 |
 
 
-# 4. - Mutated Bear [DM: None]
+# 5. - Mutated Bear
 
 This Badlands Bear has been intentionally modified with magic, making it more brutal and dangerous than it used to be.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 11D10 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D10 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 12 | 20 | 06 | 06 | 10 |
+|  20 |  12 |  20 |  06 |  06 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -125,20 +161,22 @@ Size: *Large*
 | Claws | 1 | 8 | 1 |
 
 
-# 5. - Mutated Bulette [DM: Monster]
+# 6. - Mutated Bulette
 
 This bulette is another hybrid born out of the hideous experiments at the secret facility - and, of course, it's even worse than a normal bulette.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 15D10 | 9 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 15 D10 | 09.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 24 | 15 | 21 | 02 | 10 | 05 |
+|  24 |  15 |  21 |  02 |  10 |  05 |
 
 *Features:*
 * Condition Affinity Blindness Immunity
@@ -168,20 +206,22 @@ Size: *Large*
 | Bite | 1 | 11 | 1 |
 
 
-# 6. - Mutated Dryad [DM: Monster]
+# 7. - Mutated Dryad
 
 This dryad seems to have undergone monstrous mutations.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 13D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 13 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 15 | 15 | 14 | 14 | 16 |
+|  14 |  15 |  15 |  14 |  14 |  16 |
 
 *Features:*
 * Damage Affinity Bludgeoning Resistance
@@ -210,20 +250,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 4 | 1 |
 
 
-# 7. - Mutated Giant Ape [DM: Monster]
+# 8. - Mutated Giant Ape
 
 A mutated version of the giant ape, incredibly powerful and able to regenerate.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Huge* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 17D12 | 10 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 17 D12 | 10.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 14 | 20 | 07 | 12 | 07 |
+|  23 |  14 |  20 |  07 |  12 |  07 |
 
 *Features:*
 * Condition Affinity Calm Emotion Frightened Immunity
@@ -246,20 +288,22 @@ Size: *Huge*
 | Rock | 1 | 10 | 5 |
 
 
-# 8. - Mutated Giant Ape [DM: Monster]
+# 9. - Mutated Giant Ape
 
 A mutated version of the giant ape, incredibly powerful and able to regenerate.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 4D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 04 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 16 | 14 | 06 | 12 | 07 |
+|  18 |  16 |  14 |  06 |  12 |  07 |
 
 *Features:*
 * Walk 7
@@ -272,20 +316,22 @@ Size: *Large*
 | Rock | 1 | 5 | 5 |
 
 
-# 9. - Oni [DM: None]
+# 10. - Oni
 
 NotUsed_DoNotTranslate
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 13D10 | 7 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 13 D10 | 07.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 19 | 11 | 16 | 04 | 12 | 15 |
+|  19 |  11 |  16 |  04 |  12 |  15 |
 
 *Features:*
 * Fly 6

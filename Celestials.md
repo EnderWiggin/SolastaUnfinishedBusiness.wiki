@@ -1,17 +1,19 @@
-# 1. - Monster/&CouatlTitle [DM: None]
+# 1. - Couatl
 
-Monster/&CouatlDescription
+A celestial feathered serpent with wings.
 
 Alignment: *Lawful Good* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 19 | 13D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  19  | 13 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 20 | 17 | 18 | 20 | 18 |
+|  16 |  20 |  17 |  18 |  20 |  18 |
 
 *Features:*
 * Condition Affinity Poison Immunity
@@ -22,7 +24,7 @@ Size: *Medium*
 * Damage Affinity Slashing Immunity _except _magical
 * Fly 12
 * Walk 6
-* Feature/&Power_Couatl_Constrict_Title
+* Constrict
 * Normal Vision
 * Truesight
 
@@ -32,20 +34,22 @@ Size: *Medium*
 | Poisonous Bite | 1 | 8 | 1 |
 
 
-# 2. - Monster/&KutkartalTitle [DM: None]
+# 2. - Kutkartal
 
-Monster/&KutkartalDescription
+A celestial eagle.
 
 Alignment: *Lawful Good* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 9D10 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 09 D10 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 20 | 15 | 16 | 20 | 18 |
+|  14 |  20 |  15 |  16 |  20 |  18 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -58,7 +62,7 @@ Size: *Medium*
 * Damage Affinity Slashing Resistance
 * Fly 12
 * Walk 8
-* Rules/&PowerIncreasedRelianceTitle
+* Increased Reliance
 * Normal Vision
 * Truesight
 
@@ -69,20 +73,22 @@ Size: *Medium*
 | Talons | 1 | 8 | 1 |
 
 
-# 3. - Monster/&MelekTitle [DM: None]
+# 3. - Melek
 
-Monster/&MelekDescription
+A celestial angel.
 
 Alignment: *Lawful Good* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 14D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 14 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 16 | 18 | 20 | 18 | 18 |
+|  18 |  16 |  18 |  20 |  18 |  18 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -95,8 +101,7 @@ Size: *Medium*
 * Damage Affinity Slashing Resistance
 * Fly 12
 * Walk 8
-* Feature/&PowerMelekTeleport_Title
-* Feature/&PowerMelekTeleport_Title
+* Teleport
 * Advantage on saving throws against spells
 * Darkvision
 * Normal Vision

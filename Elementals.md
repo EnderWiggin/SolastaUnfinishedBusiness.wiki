@@ -1,17 +1,19 @@
-# 1. - Air Elemental [DM: Monster]
+# 1. - Air Elemental
 
 A flying current of whirling air animated by magical elemental forces.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 20 | 14 | 06 | 10 | 06 |
+|  14 |  20 |  14 |  06 |  10 |  06 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -38,20 +40,22 @@ Size: *Large*
 | Slam | 1 | 8 | 1 |
 
 
-# 2. - Air Elemental [DM: Monster]
+# 2. - Air Elemental
 
 A flying current of whirling air animated by magical elemental forces.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 20 | 14 | 06 | 10 | 06 |
+|  14 |  20 |  14 |  06 |  10 |  06 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -78,20 +82,22 @@ Size: *Large*
 | Slam | 1 | 8 | 1 |
 
 
-# 3. - Earth Elemental [DM: Monster]
+# 3. - Earth Elemental
 
 A bulky stone creature animated by magical elemental forces.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 08 | 20 | 05 | 10 | 05 |
+|  20 |  08 |  20 |  05 |  10 |  05 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -114,20 +120,22 @@ Size: *Large*
 | Slam | 1 | 8 | 1 |
 
 
-# 4. - Earth Elemental [DM: Monster]
+# 4. - Earth Elemental
 
 A bulky stone creature animated by magical elemental forces.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 08 | 20 | 05 | 10 | 05 |
+|  20 |  08 |  20 |  05 |  10 |  05 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -150,20 +158,22 @@ Size: *Large*
 | Slam | 1 | 8 | 1 |
 
 
-# 5. - Fire Elemental [DM: Monster]
+# 5. - Fire Elemental
 
 A creature of pure fire, animated by magical elemental forces.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 17 | 16 | 06 | 10 | 07 |
+|  10 |  17 |  16 |  06 |  10 |  07 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -191,20 +201,22 @@ Size: *Large*
 | Burning Touch | 1 | 6 | 1 |
 
 
-# 6. - Fire Elemental [DM: Monster]
+# 6. - Fire Elemental
 
 A creature of pure fire, animated by magical elemental forces.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 12D10 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 12 D10 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 17 | 16 | 06 | 10 | 07 |
+|  10 |  17 |  16 |  06 |  10 |  07 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -232,20 +244,22 @@ Size: *Large*
 | Burning Touch | 1 | 6 | 1 |
 
 
-# 7. - Fire Jester [DM: Monster]
+# 7. - Fire Jester
 
 A small fire elemental that likes to burn stuff.
 
 Alignment: *Chaotic Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 5D6 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 05 D6 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 12 | 16 | 08 | 10 | 10 |
+|  08 |  12 |  16 |  08 |  10 |  10 |
 
 *Features:*
 * Condition Affinity Grappled Immunity
@@ -269,20 +283,22 @@ Size: *Small*
 | Burning Touch | 1 | 3 | 1 |
 
 
-# 8. - Fire Osprey [DM: Monster]
+# 8. - Fire Osprey
 
 A bat-shaped fire elemental, only encountered in the depths of the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 7D10 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 07 D10 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 18 | 16 | 06 | 10 | 08 |
+|  10 |  18 |  16 |  06 |  10 |  08 |
 
 *Features:*
 * Combat Affinity Flyby
@@ -308,20 +324,22 @@ Size: *Medium*
 | Burning Touch | 1 | 6 | 1 |
 
 
-# 9. - Fire Spider [DM: Monster]
+# 9. - Fire Spider
 
 A giant spider fused with a small fire elemental by the weird magical influence of the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 9D10 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 09 D10 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 18 | 12 | 02 | 11 | 04 |
+|  14 |  18 |  12 |  02 |  11 |  04 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -347,20 +365,22 @@ Size: *Medium*
 | Fire Spit | 1 | 5 | 1 |
 
 
-# 10. - Gargoyle [DM: None]
+# 10. - Gargoyle
 
 [TEMP] TBD
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 11 | 16 | 06 | 11 | 07 |
+|  15 |  11 |  16 |  06 |  11 |  07 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -379,20 +399,116 @@ Size: *Medium*
 | Claws | 1 | 4 | 1 |
 
 
-# 11. - Invisible Stalker [DM: Monster]
+# 11. - Ice Elemental
+
+A creature of pure ice, animated by magical forces that also sustain its extremely cold temperature.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 12 D10 | 05.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  18 |  16 |  06 |  10 |  06 |
+
+*Features:*
+* Condition Affinity Exhaustion Immunity
+* Condition Affinity Grappled Immunity
+* Condition Affinity Paralyzedmmunity
+* Condition Affinity Petrified Immunity
+* Condition Affinity Poison Immunity
+* Condition Affinity Prone Immunity
+* Condition Affinity Restrainedmmunity
+* Condition Affinity Unconscious Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
+* Damage Affinity Bludgeoning Resistance
+* Damage Affinity Cold Immunity
+* Damage Affinity Fire Vulnerability
+* Damage Affinity Piercing Resistance
+* Damage Affinity Poison Immunity
+* Damage Affinity Slashing Resistance
+* Fly 6
+* Walk 6
+* Heart of Winter
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Slam | 1 | 6 | 1 |
+
+
+# 12. - Ice Elemental
+
+A creature of pure ice, animated by magical forces that also sustain its extremely cold temperature.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 12 D10 | 05.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  16 |  18 |  16 |  06 |  10 |  06 |
+
+*Features:*
+* Condition Affinity Exhaustion Immunity
+* Condition Affinity Grappled Immunity
+* Condition Affinity Paralyzedmmunity
+* Condition Affinity Petrified Immunity
+* Condition Affinity Poison Immunity
+* Condition Affinity Prone Immunity
+* Condition Affinity Restrainedmmunity
+* Condition Affinity Unconscious Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
+* Damage Affinity Bludgeoning Resistance
+* Damage Affinity Cold Immunity
+* Damage Affinity Fire Vulnerability
+* Damage Affinity Piercing Resistance
+* Damage Affinity Poison Immunity
+* Damage Affinity Slashing Resistance
+* Fly 6
+* Walk 6
+* Heart of Winter
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Slam | 1 | 6 | 1 |
+
+
+# 13. - Invisible Stalker
 
 An elemental that can be summoned to serve a master, often in order to kill someone.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 16D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 16 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 19 | 14 | 10 | 15 | 11 |
+|  16 |  19 |  14 |  10 |  15 |  11 |
 
 *Features:*
 * Invisibility
@@ -418,104 +534,22 @@ Size: *Medium*
 | Slam | 1 | 6 | 1 |
 
 
-# 12. - Monster/&IceElemental_Title [DM: None]
-
-Monster/&IceElemental_Description
-
-Alignment: *Neutral* 
-
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 12D10 | 5 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 16 | 18 | 16 | 06 | 10 | 06 |
-
-*Features:*
-* Condition Affinity Exhaustion Immunity
-* Condition Affinity Grappled Immunity
-* Condition Affinity Paralyzedmmunity
-* Condition Affinity Petrified Immunity
-* Condition Affinity Poison Immunity
-* Condition Affinity Prone Immunity
-* Condition Affinity Restrainedmmunity
-* Condition Affinity Unconscious Immunity
-* Damage Affinity Bludgeoning Resistance
-* Damage Affinity Cold Immunity
-* Damage Affinity Fire Vulnerability
-* Damage Affinity Piercing Resistance
-* Damage Affinity Poison Immunity
-* Damage Affinity Slashing Resistance
-* Fly 6
-* Walk 6
-* Heart of Fire
-* Darkvision
-* Normal Vision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Slam | 1 | 6 | 1 |
-
-
-# 13. - Monster/&IceElemental_Title [DM: None]
-
-Monster/&IceElemental_Description
-
-Alignment: *Neutral* 
-
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 12D10 | 5 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 16 | 18 | 16 | 06 | 10 | 06 |
-
-*Features:*
-* Condition Affinity Exhaustion Immunity
-* Condition Affinity Grappled Immunity
-* Condition Affinity Paralyzedmmunity
-* Condition Affinity Petrified Immunity
-* Condition Affinity Poison Immunity
-* Condition Affinity Prone Immunity
-* Condition Affinity Restrainedmmunity
-* Condition Affinity Unconscious Immunity
-* Damage Affinity Bludgeoning Resistance
-* Damage Affinity Cold Immunity
-* Damage Affinity Fire Vulnerability
-* Damage Affinity Piercing Resistance
-* Damage Affinity Poison Immunity
-* Damage Affinity Slashing Resistance
-* Fly 6
-* Walk 6
-* Heart of Fire
-* Darkvision
-* Normal Vision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Slam | 1 | 6 | 1 |
-
-
-# 14. - Skarn Ghoul [DM: Monster]
+# 14. - Skarn Ghoul
 
 A small earth elemental made of skarn rock that can slam your feet until they hurt.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 6D6 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 06 D6 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 16 | 17 | 03 | 10 | 08 |
+|  10 |  16 |  17 |  03 |  10 |  08 |
 
 *Features:*
 * Condition Affinity Grappled Immunity
@@ -538,20 +572,22 @@ Size: *Small*
 | Pebble | 1 | 5 | 1 |
 
 
-# 15. - Wind Snake [DM: Monster]
+# 15. - Wind Snake
 
 A small air elemental that can freeze you to death.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D6 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D6 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 14 | 16 | 06 | 11 | 07 |
+|  12 |  14 |  16 |  06 |  11 |  07 |
 
 *Features:*
 * Pack Tactics

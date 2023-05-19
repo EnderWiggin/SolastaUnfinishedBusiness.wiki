@@ -25,15 +25,6 @@ Select the type of (and associated damage type) of your draconic ancestry.
 
 You can use your action to exhale destructive energy based on your draconic ancestry.
 
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
-
 
 
 # 2. - Dwarf
@@ -63,15 +54,6 @@ Unaffected by heavy armor penalties.
 * Move
 
 5◎
-
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
 
 
 
@@ -103,15 +85,6 @@ Proficient with the Perception skill.
 
 4 hours of meditation are sufficient to rest.
 
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
-
 
 
 # 4. - Gnome
@@ -140,15 +113,6 @@ You have advantage on all Intelligence, Wisdom, and Charisma saving throws again
 * Move
 
 5◎
-
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
 
 
 
@@ -184,15 +148,6 @@ Common, Elvish, and one language of your choice
 
 6◎
 
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
-
 
 
 # 6. - Halfling
@@ -221,15 +176,6 @@ When you roll a 1 on an attack roll, ability check, or saving throw, reroll and 
 * Move
 
 5◎
-
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
 
 
 
@@ -264,15 +210,6 @@ When you are reduced to 0 hit points but not killed outright, you drop to 1 hit 
 
 When you score a critical hit with a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add the result to the extra damage of the critical hit
 
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
-
 
 
 # 8. - High Elf
@@ -304,7 +241,6 @@ Choose one Wizard cantrip, using Intelligence as the spellcasting ability.
 
 
 
-
 # 9. - Hill Dwarf
 
 <#B5D3DE>Hill dwarves</color> are naturally skilled miners and craftsmen, gifted with keen senses, deep intuition, and remarkable resilience. Blocky and sturdy, they are fierce warriors and keepers of their ancestral culture and traditions.
@@ -330,13 +266,16 @@ Common, Dwarvish
 
 
 
-
 # 10. - Human
 
 Originally born on Tirmar and brought to Solasta before the Cataclysm, <#B5D3DE>humans</color> have adapted to their new world thanks to their unique talents. Able to live anywhere and take any job, they are versatile above all else.
 
 
 ## Level 1
+
+* Ability Score Increase
+
++1 to all ability scores
 
 * Languages
 
@@ -345,23 +284,6 @@ Common and one language of your choice.
 * Move
 
 6◎
-
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* 2 Bonus Feats
-
-Select 2 additional feats for your character.
-
-* Ability Score
-
-Increase two ability scores of your choice by 1 point each, or a single score by 2 points.
-
-* Bonus Skill
-
-Choose any skill
-
 
 
 
@@ -383,7 +305,6 @@ Common, Halfling, and one language of your choice
 * Rope Dancing
 
 Advantage on Dexterity checks (Acrobatics)
-
 
 
 
@@ -412,7 +333,6 @@ Areas with marshes and ponds and a humid atmosphere are considered swamp terrain
 
 
 
-
 # 13. - Rock Gnome
 
 Living inside mountains made of rock, gnomes are hardy and inventive. They
@@ -435,7 +355,6 @@ You have proficiency with artisan's tools (smith's tools). Using these tools, yo
 
 
 
-
 # 14. - Shadow Gnome
 
 While rock gnomes chose to settle underground, shadow gnomes used a natural ability to hide in plain sight. As such, they weathered the Cataclysm in improbable places. Seemingly shy and aloof, their talent for stealth makes them feared practical jokers.
@@ -454,7 +373,6 @@ You have stealth proficiency.
 * Illusion Trickster
 
 You know the Annoying Bee cantrip. Intelligence is your spellcasting ability for it.
-
 
 
 
@@ -495,7 +413,6 @@ Immune to the effects of moderately cold weather.
 
 
 
-
 # 16. - Sylvan Elf
 
 Born and raised in the eastern forests of Solasta, <#B5D3DE>sylvan elves</color> are trained to survive in the wilds and are particularly apt to survival. As their high elf cousins, they are trained to fight with swords and bows since childhood.
@@ -523,7 +440,6 @@ Common, Elvish, Dwarvish, and Halfling
 
 Proficient with Survival and Athletics.
 Advantage on Survival when hunting
-
 
 
 
@@ -557,15 +473,6 @@ You have resistance to fire damage.
 * Infernal Legacy
 
 You know the Produce Flame cantrip. When you reach level 3, you can cast the Hellish Rebuke spell as a level 2 spell once with this trait, and regain the ability to do so again when you finish a long rest. When you reach level 5, you can cast the Darkness spell once with this trait, and regain the ability to do so again when you finish a long rest. Charisma is your spellcasting ability for these spells.
-
-* Help
-
-You can aid a friendly creature in attacking a creature within 5 ft of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
-
-* Bonus Feat
-
-Select an additional feat for your character.
-
 
 
 

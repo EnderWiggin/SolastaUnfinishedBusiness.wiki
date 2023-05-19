@@ -1,16 +1,18 @@
-# 1. - Adam the Twelfth [DM: NPC]
+# 1. - Adam the Twelfth
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 6D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 06 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 14 | 16 | 10 | 13 | 15 |
+|  15 |  14 |  16 |  10 |  13 |  15 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -32,20 +34,22 @@ Size: *Medium*
 | Longsword | 1 | 4 | 1 |
 
 
-# 2. - Badlands Ghast [DM: Monster]
+# 2. - Badlands Ghast
 
 A more powerful kind of ghoul, known for its terrible stench.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 8D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 08 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 17 | 10 | 11 | 10 | 08 |
+|  16 |  17 |  10 |  11 |  10 |  08 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -54,7 +58,7 @@ Size: *Medium*
 * Damage Affinity Necrotic Resistance
 * Damage Affinity Poison Immunity
 * Walk 6
-* Aura of Courage
+* Stench
 * Darkvision
 * Normal Vision
 
@@ -65,20 +69,22 @@ Size: *Medium*
 | Claws | 1 | 5 | 1 |
 
 
-# 3. - Badlands Wraith [DM: Monster]
+# 3. - Badlands Wraith
 
 An incorporeal undead that can drain your life and hates light.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 9D8 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 09 D8 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 06 | 16 | 16 | 12 | 14 | 15 |
+|  06 |  16 |  16 |  12 |  14 |  15 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -88,6 +94,8 @@ Size: *Medium*
 * Condition Affinity Poison Immunity
 * Condition Affinity Prone Immunity
 * Condition Affinity Restrainedmmunity
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Acid Resistance
 * Damage Affinity Bludgeoning Resistance Except Silver
 * Damage Affinity Cold Resistance
@@ -109,20 +117,22 @@ Size: *Medium*
 | Life Drain | 1 | 6 | 1 |
 
 
-# 4. - Brood of Blood [DM: Monster]
+# 4. - Brood of Blood
 
 Spawned by a Defiler, this is a bloodthirsty creature.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 11D8 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 11 D8 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 18 | 16 | 14 | 10 | 12 |
+|  14 |  18 |  16 |  14 |  10 |  12 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -144,20 +154,22 @@ Size: *Medium*
 | Spit | 1 | 7 | 1 |
 
 
-# 5. - Brood of Dread [DM: None]
+# 5. - Brood of Dread
 
 Spawned by a Defiler, this is a bloodthirsty creature.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 11D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 14 | 10 | 16 | 12 |
+|  14 |  16 |  14 |  10 |  16 |  12 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -177,20 +189,22 @@ Size: *Medium*
 | Claws | 1 | 5 | 1 |
 
 
-# 6. - Brood of Dread [DM: None]
+# 6. - Brood of Dread
 
 Spawned by a Defiler, this is a bloodthirsty creature.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 11D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 14 | 10 | 16 | 12 |
+|  14 |  16 |  14 |  10 |  16 |  12 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -210,20 +224,22 @@ Size: *Medium*
 | Claws | 1 | 5 | 1 |
 
 
-# 7. - Brood of Dread [DM: Monster]
+# 7. - Brood of Dread
 
 Spawned by a Defiler, this is a bloodthirsty creature.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 11D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 14 | 10 | 16 | 12 |
+|  14 |  16 |  14 |  10 |  16 |  12 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -244,20 +260,22 @@ Size: *Medium*
 | Claws | 1 | 5 | 1 |
 
 
-# 8. - Brood of Flesh [DM: Monster]
+# 8. - Brood of Flesh
 
 Spawned by a Defiler, this is a bloodthirsty creature.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 11D8 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 11 D8 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 14 | 18 | 11 | 10 | 12 |
+|  18 |  14 |  18 |  11 |  10 |  12 |
 
 *Features:*
 * Action Affinity Nimble Escape
@@ -278,20 +296,22 @@ Size: *Medium*
 | Claws | 1 | 7 | 1 |
 
 
-# 9. - Emperor Laethar [DM: None]
+# 9. - Emperor Laethar
 
 A powerful, ethereal undead creature.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 17D8 | 10 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 17 D8 | 10.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 12 | 24 | 20 | 10 | 16 |
+|  10 |  12 |  24 |  20 |  10 |  16 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -299,6 +319,9 @@ Size: *Medium*
 * Condition Affinity Hindered By Frost Immunity
 * Condition Affinity Poison Immunity
 * Condition Affinity Prone Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Acid Resistance
 * Damage Affinity Bludgeoning Resistance
 * Damage Affinity Cold Immunity
@@ -321,20 +344,22 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 10. - Ghost Wolf [DM: Monster]
+# 10. - Ghost Wolf
 
 A dead wolf raised by necromantic power.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 9D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 09 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 18 | 18 | 04 | 08 | 12 |
+|  18 |  18 |  18 |  04 |  08 |  12 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -346,6 +371,9 @@ Size: *Medium*
 * Condition Affinity Paralyzedmmunity
 * Condition Affinity Poison Immunity
 * Condition Affinity Prone Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Bludgeoning Resistance
 * Damage Affinity Cold Immunity
 * Damage Affinity Necrotic Immunity
@@ -363,20 +391,22 @@ Size: *Medium*
 | Bite | 1 | 6 | 1 |
 
 
-# 11. - Ghoul [DM: Monster]
+# 11. - Ghoul
 
 A ravenous undead creature, constantly searching for flesh to eat.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 5D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 05 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 15 | 10 | 07 | 10 | 06 |
+|  13 |  15 |  10 |  07 |  10 |  06 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -394,20 +424,22 @@ Size: *Medium*
 | Claws | 1 | 4 | 1 |
 
 
-# 12. - Hendeolas Anfarel [DM: Monster]
+# 12. - Hendeolas Anfarel
 
-The leader of the Rebellion is actually... a mummy lord!
+The leader of the Rebellion is actually… a mummy lord!
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 13D8 | 15 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 13 D8 | 15.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 10 | 17 | 11 | 18 | 16 |
+|  18 |  10 |  17 |  11 |  18 |  16 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -449,20 +481,22 @@ Size: *Medium*
 | Rotting Fist | 1 | 9 | 1 |
 
 
-# 13. - Mummy [DM: Monster]
+# 13. - Mummy
 
 A powerful undead creature, preserved for the afterlife.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 9D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 09 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 08 | 15 | 06 | 10 | 12 |
+|  16 |  08 |  15 |  06 |  10 |  12 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -489,20 +523,22 @@ Size: *Medium*
 | Rotting Fist | 1 | 5 | 1 |
 
 
-# 14. - Ogre Zombie [DM: Monster]
+# 14. - Ogre Zombie
 
 An ogre that has been raised by necromantic power.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 8 | 9D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  08  | 09 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 19 | 06 | 18 | 03 | 06 | 05 |
+|  19 |  06 |  18 |  03 |  06 |  05 |
 
 *Features:*
 * Condition Affinity Poison Immunity
@@ -517,20 +553,22 @@ Size: *Large*
 | Greatclub | 1 | 6 | 1 |
 
 
-# 15. - Skeletal Enforcer [DM: Monster]
+# 15. - Skeletal Enforcer
 
 A powerful undead creature armed with an axe and a shield.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 5D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 05 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 14 | 15 | 06 | 08 | 05 |
+|  14 |  14 |  15 |  06 |  08 |  05 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -548,20 +586,22 @@ Size: *Medium*
 | Pebble | 1 | 2 | 1 |
 
 
-# 16. - Skeletal Knight [DM: Monster]
+# 16. - Skeletal Knight
 
 A powerful undead creature, created by raising a dead knight.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 7D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 07 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 14 | 17 | 06 | 08 | 10 |
+|  18 |  14 |  17 |  06 |  08 |  10 |
 
 *Features:*
 * Shield Swipe
@@ -588,20 +628,22 @@ Size: *Medium*
 | Longsword | 1 | 6 | 1 |
 
 
-# 17. - Skeletal Marksman [DM: Monster]
+# 17. - Skeletal Marksman
 
 A powerful skeleton archer that shoots magical arrows imbued with necrotic magic.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 7D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 07 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 16 | 16 | 06 | 08 | 10 |
+|  10 |  16 |  16 |  06 |  08 |  10 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -622,20 +664,22 @@ Size: *Medium*
 | Rusty Shortsword | 1 | 5 | 1 |
 
 
-# 18. - Skeletal Sorcerer [DM: Monster]
+# 18. - Skeletal Sorcerer
 
 A powerful undead creature with necromantic powers.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D6 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D6 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 12 | 16 | 15 | 08 | 08 |
+|  10 |  12 |  16 |  15 |  08 |  08 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -673,20 +717,22 @@ Size: *Medium*
 | Quarterstaff | 1 | 2 | 1 |
 
 
-# 19. - Skeletal Sorcerer [DM: None]
+# 19. - Skeletal Sorcerer
 
 A powerful undead creature with necromantic powers.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 5D6 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 05 D6 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 12 | 16 | 15 | 08 | 08 |
+|  10 |  12 |  16 |  15 |  08 |  08 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -726,20 +772,22 @@ Size: *Medium*
 | Quarterstaff | 1 | 2 | 1 |
 
 
-# 20. - Skeleton [DM: None]
+# 20. - Skeleton
 
 Skeletons are animated by dark magic. They used to be living creatures but are now empty shells of hate, arisen from tombs or battlefields and craving for life… to kill.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 14 | 15 | 06 | 08 | 05 |
+|  10 |  14 |  15 |  06 |  08 |  05 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -756,20 +804,22 @@ Size: *Medium*
 | Scimitar | 1 | 4 | 1 |
 
 
-# 21. - Skeleton [DM: Monster]
+# 21. - Skeleton
 
 Skeletons are animated by dark magic. They used to be living creatures but are now empty shells of hate, arisen from tombs or battlefields and craving for life… to kill.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 14 | 15 | 06 | 08 | 05 |
+|  10 |  14 |  15 |  06 |  08 |  05 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -786,20 +836,22 @@ Size: *Medium*
 | Scimitar | 1 | 4 | 1 |
 
 
-# 22. - Skeleton Archer [DM: Monster]
+# 22. - Skeleton Archer
 
 Skeletons are animated by dark magic. They used to be living creatures but are now empty shells of hate, arisen from tombs or battlefields and craving for life… to kill.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 14 | 15 | 06 | 08 | 05 |
+|  10 |  14 |  15 |  06 |  08 |  05 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -817,20 +869,22 @@ Size: *Medium*
 | Shortsword | 1 | 4 | 1 |
 
 
-# 23. - Spectral Avenger [DM: Monster]
+# 23. - Spectral Avenger
 
 A powerful, ethereal undead creature.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -843,6 +897,9 @@ Size: *Medium*
 * Condition Affinity Poison Immunity
 * Condition Affinity Prone Immunity
 * Condition Affinity Restrainedmmunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Acid Resistance
 * Damage Affinity Bludgeoning Resistance
 * Damage Affinity Cold Immunity
@@ -864,20 +921,22 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 24. - Spectral Avenger [DM: None]
+# 24. - Spectral Avenger
 
 A powerful, ethereal undead creature.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 10D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 10 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 14 | 10 | 10 | 16 | 17 |
+|  10 |  14 |  10 |  10 |  16 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -906,20 +965,22 @@ Size: *Medium*
 | Withering Touch | 1 | 5 | 1 |
 
 
-# 25. - Spectral Minotaur [DM: Monster]
+# 25. - Spectral Minotaur
 
 Such dreadful creatures can only be created by twisted necromancers, who wish to prolong a minotaur's slavery indefinitely - in death.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 13D10 | 8 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 13 D10 | 08.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 12 | 18 | 06 | 16 | 12 |
+|  20 |  12 |  18 |  06 |  16 |  12 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -932,6 +993,9 @@ Size: *Large*
 * Condition Affinity Poison Immunity
 * Condition Affinity Prone Immunity
 * Condition Affinity Restrainedmmunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Acid Resistance
 * Damage Affinity Bludgeoning Resistance
 * Damage Affinity Cold Immunity
@@ -957,19 +1021,21 @@ Size: *Large*
 | Necrotic Greataxe | 1 | 8 | 1 |
 
 
-# 26. - Spectral Servant [DM: None]
+# 26. - Spectral Servant
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -1002,19 +1068,21 @@ Size: *Medium*
 | Withering Blade | 1 | 5 | 1 |
 
 
-# 27. - Spectral Servant [DM: None]
+# 27. - Spectral Servant
 
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 10D8 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 10 D8 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 07 | 13 | 10 | 10 | 12 | 17 |
+|  07 |  13 |  10 |  10 |  12 |  17 |
 
 *Features:*
 * Condition Affinity Charm Immunity
@@ -1047,23 +1115,28 @@ Size: *Medium*
 | Withering Blade | 1 | 5 | 1 |
 
 
-# 28. - Spectral Spider [DM: Monster]
+# 28. - Spectral Spider
 
 Dead Badlands spiders somehow transformed into undead.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D6 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D6 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 16 | 13 | 02 | 11 | 04 |
+|  10 |  16 |  13 |  02 |  11 |  04 |
 
 *Features:*
 * Condition Affinity Prone Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Bludgeoning Resistance
 * Damage Affinity Cold Resistance
 * Damage Affinity Cold Resistance
@@ -1084,20 +1157,22 @@ Size: *Medium*
 | Necrotic Bite | 1 | 5 | 1 |
 
 
-# 29. - Wight [DM: Monster]
+# 29. - Wight
 
 A Wight
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 6D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 06 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 14 | 16 | 10 | 13 | 15 |
+|  15 |  14 |  16 |  10 |  13 |  15 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity
@@ -1119,20 +1194,60 @@ Size: *Medium*
 | Longsword | 1 | 4 | 1 |
 
 
-# 30. - Wight Lord [DM: Monster]
+# 30. - Wight Lord
 
 A powerful wight, trained to withstand the light of day.
 
 Alignment: *Lawful Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 18 | 11D10 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 11 D10 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 14 | 16 | 10 | 13 | 15 |
+|  18 |  14 |  16 |  10 |  13 |  15 |
+
+*Features:*
+* Condition Affinity Exhaustion Immunity
+* Condition Affinity Poison Immunity
+* Damage Affinity Bludgeoning Resistance Except Silver
+* Damage Affinity Piercing Resistance Except Silver
+* Damage Affinity Poison Immunity
+* Damage Affinity Slashing Resistance Except Silver
+* Necrotic Aura
+* Walk 6
+* Circle of Death
+* RETALIATE§
+* Advantage on saving throws against spells
+* Darkvision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Necrotic Arrow | 1 | 5 | 1 |
+| Necrotic Blade | 1 | 7 | 1 |
+
+
+# 31. - Wight Lord
+
+A powerful wight, trained to withstand the light of day.
+
+Alignment: *Lawful Evil* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  18  | 11 D10 | 06.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  14 |  16 |  10 |  13 |  15 |
 
 *Features:*
 * Condition Affinity Exhaustion Immunity

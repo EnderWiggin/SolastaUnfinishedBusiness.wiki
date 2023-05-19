@@ -1,17 +1,19 @@
-# 1. - Clay Golem [DM: Monster]
+# 1. - Clay Golem
 
 Golems are constructs created by powerful wizards as guards and servants. They are resistant to magic and to most mundane weapons.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 14D10 | 9 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 14 D10 | 09.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 09 | 18 | 03 | 08 | 01 |
+|  20 |  09 |  18 |  03 |  08 |  01 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -41,20 +43,22 @@ Size: *Large*
 | Slam | 1 | 8 | 1 |
 
 
-# 2. - Cube of Light [DM: Monster]
+# 2. - Cube of Light
 
 A weird creature of light and magic of unknown origin.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 17D10 | 8 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 17 D10 | 08.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 05 | 14 | 16 | 20 | 20 | 18 |
+|  05 |  14 |  16 |  20 |  20 |  18 |
 
 *Features:*
 * Condition Affinity Blindness Immunity
@@ -91,20 +95,70 @@ Size: *Small*
 | ---- | ----- | --------- | -------- |
 
 
-# 3. - Iron Golem [DM: Monster]
+# 3. - Ice Golem
+
+An extremely powerful construct predating the Manacalon Empire, left to roam in the lands of the north.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  21  | 23 D10 | 21.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  26 |  10 |  23 |  04 |  08 |  02 |
+
+*Features:*
+* Condition Affinity Calm Emotion Charmed Immunity
+* Condition Affinity Charm Immunity
+* Condition Affinity Charm Immunity Hypnotic Pattern
+* Condition Affinity Exhaustion Immunity
+* Condition Affinity Frightened Immunity
+* Condition Affinity Paralyzedmmunity
+* Condition Affinity Petrified Immunity
+* Condition Affinity Poison Immunity
+* Condition Affinity Protected From Evil Charm Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
+* Damage Affinity Bludgeoning Immunity _except _magical
+* Damage Affinity Cold Immunity
+* Damage Affinity Piercing Immunity _except _magical
+* Damage Affinity Poison Immunity
+* Damage Affinity Psychic Immunity
+* Damage Affinity Slashing Immunity _except _magical
+* Walk 8
+* Icy Breath
+* Advantage on saving throws against spells
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Slam | 1 | 14 | 1 |
+
+
+# 4. - Iron Golem
 
 Golems are constructs created by powerful wizards as guards and servants. They are resistant to magic and to most mundane weapons.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 20 | 20D10 | 16 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  20  | 20 D10 | 16.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 24 | 09 | 20 | 03 | 11 | 01 |
+|  24 |  09 |  20 |  03 |  11 |  01 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -134,20 +188,51 @@ Size: *Large*
 | Slam | 1 | 13 | 1 |
 
 
-# 4. - Monster/&IceGolem_Title [DM: None]
+# 5. - None
 
-Monster/&IceGolem_Description
 
 Alignment: *Neutral* 
 
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 21 | 23D10 | 21 |
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 26 | 10 | 23 | 04 | 08 | 02 |
+|  15 |  11 |  16 |  06 |  11 |  07 |
+
+*Features:*
+* Condition Affinity Exhaustion Immunity
+* Condition Affinity Petrified Immunity
+* Condition Affinity Poison Immunity
+* Damage Affinity Poison Immunity
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+
+
+# 6. - Stone Golem
+
+Golems are constructs created by powerful wizards as guards and servants. They are resistant to magic and to most mundane weapons.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 17 D10 | 10.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  22 |  09 |  20 |  03 |  11 |  01 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity
@@ -160,13 +245,12 @@ Size: *Large*
 * Condition Affinity Poison Immunity
 * Condition Affinity Protected From Evil Charm Immunity
 * Damage Affinity Bludgeoning Immunity _except _magical
-* Damage Affinity Cold Immunity
 * Damage Affinity Piercing Immunity _except _magical
 * Damage Affinity Poison Immunity
 * Damage Affinity Psychic Immunity
 * Damage Affinity Slashing Immunity _except _magical
-* Walk 8
-* Feature/&PowerIceGolem_Breath_Title
+* Walk 6
+* Slow
 * Advantage on saving throws against spells
 * Darkvision
 * Normal Vision
@@ -174,51 +258,25 @@ Size: *Large*
 *Attacks:*
 | Type | Reach | Hit Bonus | Max Uses |
 | ---- | ----- | --------- | -------- |
-| Slam | 1 | 14 | 1 |
+| Slam | 1 | 10 | 1 |
 
 
-# 5. - Monster/&Magic_MouthTitle [DM: None]
-
-Monster/&Magic_MouthDescription
-
-Alignment: *Neutral* 
-
-Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 15 | 11 | 16 | 06 | 11 | 07 |
-
-*Features:*
-* Condition Affinity Exhaustion Immunity
-* Condition Affinity Petrified Immunity
-* Condition Affinity Poison Immunity
-* Damage Affinity Poison Immunity
-* Darkvision
-* Normal Vision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-
-
-# 6. - Stone Golem [DM: Monster]
+# 7. - Stone Golem
 
 Golems are constructs created by powerful wizards as guards and servants. They are resistant to magic and to most mundane weapons.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 17D10 | 10 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 17 D10 | 10.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 22 | 09 | 20 | 03 | 11 | 01 |
+|  22 |  09 |  20 |  03 |  11 |  01 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity

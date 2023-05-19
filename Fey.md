@@ -1,17 +1,19 @@
-# 1. - Badlands Dryad [DM: Monster]
+# 1. - Badlands Dryad
 
 A strange and powerful dryad, probably modified by the chaotic magic of the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 7D6 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 07 D6 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 16 | 12 | 14 | 14 | 18 |
+|  10 |  16 |  12 |  14 |  14 |  18 |
 
 *Features:*
 * Damage Affinity Cold Resistance
@@ -37,20 +39,63 @@ Size: *Medium*
 | Shillelagh | 1 | 6 | 1 |
 
 
-# 2. - Dryad [DM: Monster]
+# 2. - Badlands Dryad
+
+A strange and powerful dryad, probably modified by the chaotic magic of the Badlands.
+
+Alignment: *Unaligned* 
+
+Dungeon Maker: *NO* 
+
+Size: *Medium* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 07 D6 | 02.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  10 |  16 |  12 |  14 |  14 |  18 |
+
+*Features:*
+* Damage Affinity Cold Resistance
+* Walk 6
+* Advantage on saving throws against spells
+* Darkvision
+* Normal Vision
+
+*Spells:*
+| Level | Spell | Description |
+| ----- | ----- | ----------- |
+| 0 | Venomous Spike | A bone spike that pierces and poisons its target. |
+| 1 | Entangle | Creatures in a four-cell square area are restrained if they fail a STR saving throw |
+| 1 | Color Spray | Spray a luminous cone that briefly blinds your enemies. Roll 6d10: the total is how many hit points of creatures this spell can affect. |
+| 2 | Hold Person | Paralyze a humanoid you can see for a limited time. |
+| 3 | Counterspell | Interrupt an enemy's spellcasting. |
+| 3 | Slow | Slows and impairs the actions of up to 6 creatures. |
+
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Shillelagh | 1 | 6 | 1 |
+
+
+# 3. - Dryad
 
 A fey typical of the forests and jungles of Solasta.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 12 | 11 | 14 | 15 | 18 |
+|  10 |  12 |  11 |  14 |  15 |  18 |
 
 *Features:*
 * Walk 6
@@ -72,20 +117,22 @@ Size: *Medium*
 | Shillelagh | 1 | 6 | 1 |
 
 
-# 3. - Dryad [DM: Monster]
+# 4. - Dryad
 
 A fey typical of the forests and jungles of Solasta.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 12 | 11 | 14 | 15 | 18 |
+|  10 |  12 |  11 |  14 |  15 |  18 |
 
 *Features:*
 * Walk 6
@@ -107,20 +154,22 @@ Size: *Medium*
 | Shillelagh | 1 | 6 | 1 |
 
 
-# 4. - Dryad [DM: None]
+# 5. - Dryad
 
 A fey typical of the forests and jungles of Solasta.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 5D8 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 05 D8 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 12 | 11 | 14 | 15 | 18 |
+|  10 |  12 |  11 |  14 |  15 |  18 |
 
 *Features:*
 * Walk 6
@@ -142,20 +191,22 @@ Size: *Medium*
 | Shillelagh | 1 | 6 | 1 |
 
 
-# 5. - Dryad Queen [DM: Monster]
+# 6. - Dryad Queen
 
 A large and powerful dryad, who seems to lead a pack of lesser dryads.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 13D8 | 7 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 13 D8 | 07.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 14 | 14 | 16 | 18 | 20 |
+|  14 |  14 |  14 |  16 |  18 |  20 |
 
 *Features:*
 * Walk 6
@@ -185,20 +236,22 @@ Size: *Medium*
 | Poisonous Spine | 1 | 5 | 1 |
 
 
-# 6. - Fey Ape [DM: Monster]
+# 7. - Fey Ape
 
 An enormous and powerful ape, found only in the deepest and most ancient forests of Solasta.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 11D10 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D10 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 21 | 14 | 20 | 04 | 10 | 08 |
+|  21 |  14 |  20 |  04 |  10 |  08 |
 
 *Features:*
 * Walk 8
@@ -211,20 +264,22 @@ Size: *Large*
 | Rock | 1 | 8 | 5 |
 
 
-# 7. - Fey Bear [DM: Monster]
+# 8. - Fey Bear
 
 An old and powerful bear, found only in the deepest and most ancient forests of Solasta.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 10D10 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 10 D10 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 22 | 10 | 22 | 02 | 12 | 07 |
+|  22 |  10 |  22 |  02 |  12 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -238,20 +293,22 @@ Size: *Large*
 | Claws | 1 | 8 | 1 |
 
 
-# 8. - Fey Eagle [DM: Monster]
+# 9. - Fey Eagle
 
 An enormous and powerful eagle, found only in the deepest and most ancient forests of Solasta.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 16 | 11D8 | 5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  16  | 11 D8 | 05.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 22 | 12 | 10 | 10 | 10 |
+|  16 |  22 |  12 |  10 |  10 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Sight
@@ -273,20 +330,22 @@ Size: *Medium*
 | Talons | 1 | 9 | 1 |
 
 
-# 9. - Fey Wolf [DM: Monster]
+# 10. - Fey Wolf
 
 An enormous and powerful wolf, found only in the deepest and most ancient forests of Solasta.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 6D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 06 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 14 | 14 | 09 | 13 | 11 |
+|  18 |  14 |  14 |  09 |  13 |  11 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -303,20 +362,22 @@ Size: *Large*
 | Bite | 1 | 6 | 1 |
 
 
-# 10. - Green Hag [DM: Monster]
+# 11. - Green Hag
 
 A fey witch who can change her appearance and vanish into the darkness of the night.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 11D8 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 11 D8 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 10 | 14 | 18 | 12 | 18 |
+|  16 |  10 |  14 |  18 |  12 |  18 |
 
 *Features:*
 * Walk 6
@@ -330,20 +391,22 @@ Size: *Medium*
 | Claws | 1 | 6 | 1 |
 
 
-# 11. - Swamp Hag [DM: Monster]
+# 12. - Swamp Hag
 
 A degenerate fey who learned the arts of arcane magic in the darkness of the swamps.
 
 Alignment: *Chaotic Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 17 | 11D8 | 6 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  17  | 11 D8 | 06.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 12 | 14 | 18 | 12 | 18 |
+|  16 |  12 |  14 |  18 |  12 |  18 |
 
 *Features:*
 * Condition Affinity Calm Emotion Charmed Immunity

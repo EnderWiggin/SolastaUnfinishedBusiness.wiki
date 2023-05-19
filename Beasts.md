@@ -1,17 +1,19 @@
-# 1. - Badlands Ape [DM: Monster]
+# 1. - Badlands Ape
 
 A very large ape, made more dangerous by generations of living in the Badlands.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 4D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 04 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 16 | 14 | 06 | 12 | 07 |
+|  18 |  16 |  14 |  06 |  12 |  07 |
 
 *Features:*
 * Walk 7
@@ -24,20 +26,22 @@ Size: *Large*
 | Rock | 1 | 6 | 5 |
 
 
-# 2. - Badlands Bear [DM: Monster]
+# 2. - Badlands Bear
 
 Another beast that was horribly mutated by the magic of the Badlands over generations, and resulted in a monstrosity.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 8D12 | 4 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 08 D12 | 04.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 22 | 10 | 22 | 02 | 12 | 07 |
+|  22 |  10 |  22 |  02 |  12 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -52,20 +56,52 @@ Size: *Large*
 | Claws | 1 | 8 | 1 |
 
 
-# 3. - Badlands Eagle [DM: Monster]
+# 3. - Badlands Bear
+
+Another beast that was horribly mutated by the magic of the Badlands over generations, and resulted in a monstrosity.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *NO* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 08 D12 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  22 |  10 |  22 |  02 |  12 |  07 |
+
+*Features:*
+* Ability Check Affinity Keen Smell
+* Condition Affinity Frightened Immunity
+* Walk 8
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Bite | 1 | 8 | 1 |
+| Claws | 1 | 8 | 1 |
+
+
+# 4. - Badlands Eagle
 
 A giant eagle, corrupted by the magical fluxes of the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 4D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 04 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 17 | 13 | 08 | 14 | 10 |
+|  16 |  17 |  13 |  08 |  14 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Sight
@@ -83,20 +119,22 @@ Size: *Large*
 | Talons | 1 | 5 | 1 |
 
 
-# 4. - Badlands Eagle [DM: None]
+# 5. - Badlands Eagle
 
 A giant eagle, corrupted by the magical fluxes of the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D6 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D6 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 20 | 13 | 08 | 14 | 10 |
+|  16 |  20 |  13 |  08 |  14 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Sight
@@ -114,20 +152,22 @@ Size: *Medium*
 | Talons | 1 | 7 | 1 |
 
 
-# 5. - Badlands Spider [DM: Monster]
+# 6. - Badlands Spider
 
 Larger than your usual house spider, this creature is quite dangerous.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 3D6 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 03 D6 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 18 | 10 | 02 | 11 | 04 |
+|  08 |  18 |  10 |  02 |  11 |  04 |
 
 *Features:*
 * Condition Affinity Prone Immunity
@@ -143,20 +183,22 @@ Size: *Small*
 | Poisonous Bite | 1 | 5 | 1 |
 
 
-# 6. - Badlands Spider [DM: None]
+# 7. - Badlands Spider
 
 Larger than your usual house spider, this creature is quite dangerous.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *NO* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 08 | 18 | 10 | 02 | 11 | 04 |
+|  08 |  18 |  10 |  02 |  11 |  04 |
 
 *Features:*
 * Condition Affinity Prone Immunity
@@ -172,20 +214,22 @@ Size: *Small*
 | Poisonous Bite | 1 | 6 | 1 |
 
 
-# 7. - Black Bear [DM: Monster]
+# 8. - Black Bear
 
 A dangerous beast, commonly encounted in caves and forests.
 
 Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
 
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 10 | 14 | 02 | 12 | 07 |
+|  15 |  10 |  14 |  02 |  12 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -199,20 +243,22 @@ Size: *Large*
 | Claws | 1 | 4 | 1 |
 
 
-# 8. - Black Bear [DM: None]
+# 9. - Black Bear
 
 A dangerous beast, commonly encounted in caves and forests.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 10 | 14 | 02 | 12 | 07 |
+|  15 |  10 |  14 |  02 |  12 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -226,20 +272,22 @@ Size: *Medium*
 | Claws | 1 | 4 | 1 |
 
 
-# 9. - Brimstone Viper [DM: Monster]
+# 10. - Brimstone Viper
 
 A winged snake found in the Badlands.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Tiny* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 2D4 | 0.125 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 02 D4 | 00.1 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 04 | 18 | 11 | 02 | 12 | 05 |
+|  04 |  18 |  11 |  02 |  12 |  05 |
 
 *Features:*
 * Combat Affinity Flyby
@@ -256,20 +304,22 @@ Size: *Tiny*
 | Poisonous Bite | 1 | 6 | 1 |
 
 
-# 10. - Brown Bear [DM: Monster]
+# 11. - Brown Bear
 
 A savage beast, commonly met everywhere in the known world.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 4D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 04 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 19 | 10 | 16 | 02 | 13 | 07 |
+|  19 |  10 |  16 |  02 |  13 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -283,20 +333,22 @@ Size: *Large*
 | Claws | 1 | 5 | 1 |
 
 
-# 11. - Brown Bear [DM: None]
+# 12. - Brown Bear
 
 A savage beast, commonly met everywhere in the known world.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 4D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 04 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 19 | 10 | 16 | 02 | 13 | 07 |
+|  19 |  10 |  16 |  02 |  13 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -310,20 +362,22 @@ Size: *Medium*
 | Claws | 1 | 6 | 1 |
 
 
-# 12. - Deep Spider [DM: Monster]
+# 13. - Deep Spider
 
 Very large spiders, they live in the depths of the Badlands and are sensitive to light.
 
 Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
 
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 4D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 04 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 12 | 02 | 11 | 04 |
+|  14 |  16 |  12 |  02 |  11 |  04 |
 
 *Features:*
 * Condition Affinity Prone Immunity
@@ -342,20 +396,22 @@ Size: *Large*
 | Poison Web | 1 | 5 | 1 |
 
 
-# 13. - Deep Spider [DM: None]
+# 14. - Deep Spider
 
 Very large spiders, they live in the depths of the Badlands and are sensitive to light.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 4D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 04 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 16 | 12 | 02 | 11 | 04 |
+|  14 |  16 |  12 |  02 |  11 |  04 |
 
 *Features:*
 * Condition Affinity Prone Immunity
@@ -374,20 +430,22 @@ Size: *Medium*
 | Poison Web | 1 | 5 | 1 |
 
 
-# 14. - Dire Bear [DM: None]
+# 15. - Dire Bear
 
 The omnivorous dire bear usually does not bother creatures that try to avoid it, but will aggressively defend a kill or other source of food. It will not hesitate to rip apart anything that might contain something edible.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 10 | 16 | 02 | 13 | 07 |
+|  20 |  10 |  16 |  02 |  13 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -401,20 +459,22 @@ Size: *Medium*
 | Claws | 1 | 7 | 1 |
 
 
-# 15. - Dire Wolf [DM: None]
+# 16. - Dire Wolf
 
 A particularly large wolf.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 17 | 15 | 15 | 03 | 12 | 07 |
+|  17 |  15 |  15 |  03 |  12 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -429,20 +489,22 @@ Size: *Medium*
 | Bite | 1 | 5 | 1 |
 
 
-# 16. - Dire Wolf [DM: Monster]
+# 17. - Dire Wolf
 
 A particularly large wolf.
 
 Alignment: *Neutral Evil* 
 
+Dungeon Maker: *YES* 
+
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 5D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 05 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 17 | 15 | 15 | 03 | 12 | 07 |
+|  17 |  15 |  15 |  03 |  12 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -459,20 +521,22 @@ Size: *Large*
 | Bite | 1 | 5 | 1 |
 
 
-# 17. - Eagle Matriarch [DM: Monster]
+# 18. - Eagle Matriarch
 
 A very large eagle found in the Marches.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 3D6 | 0.125 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 03 D6 | 00.1 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 06 | 15 | 10 | 02 | 14 | 07 |
+|  06 |  15 |  10 |  02 |  14 |  07 |
 
 *Features:*
 * Ability Check Affinity Keen Sight
@@ -489,20 +553,22 @@ Size: *Small*
 | Talons | 1 | 4 | 1 |
 
 
-# 18. - Giant Ape [DM: Monster]
+# 19. - Giant Ape
 
 This monstrous ape is much larger and tougher than a normal one.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Huge* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 15D12 | 7 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 15 D12 | 07.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 14 | 18 | 07 | 12 | 07 |
+|  23 |  14 |  18 |  07 |  12 |  07 |
 
 *Features:*
 * Walk 8
@@ -515,20 +581,22 @@ Size: *Huge*
 | Rock | 1 | 9 | 5 |
 
 
-# 19. - Giant Beetle [DM: Monster]
+# 20. - Giant Beetle
 
 A huge insect from the Badlands. It might have been an ancestor of the dreadful Redeemers.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 6D10 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 06 D10 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 14 | 16 | 06 | 06 | 06 |
+|  14 |  14 |  16 |  06 |  06 |  06 |
 
 *Features:*
 * Condition Affinity Prone Immunity
@@ -547,20 +615,22 @@ Size: *Small*
 | Claws | 1 | 4 | 1 |
 
 
-# 20. - Giant Beetle [DM: None]
+# 21. - Giant Beetle
 
 A huge insect from the Badlands. It might have been an ancestor of the dreadful Redeemers.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *NO* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 4D6 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 04 D6 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 12 | 14 | 06 | 06 | 06 |
+|  12 |  12 |  14 |  06 |  06 |  06 |
 
 *Features:*
 * Condition Affinity Prone Immunity
@@ -579,20 +649,22 @@ Size: *Small*
 | Claws | 1 | 4 | 1 |
 
 
-# 21. - Giant Crow [DM: Monster]
+# 22. - Giant Crow
 
 A huge bird that seems to be aggressive enough to attack human-size threats.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 4D10 | 1 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 04 D10 | 01.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 17 | 13 | 08 | 14 | 10 |
+|  16 |  17 |  13 |  08 |  14 |  10 |
 
 *Features:*
 * Ability Check Affinity Keen Sight
@@ -611,20 +683,22 @@ Size: *Medium*
 | Talons | 1 | 5 | 1 |
 
 
-# 22. - Gorilla [DM: Monster]
+# 23. - Gorilla
 
 A large, powerful ape, typical of the jungles of the Old Empire.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 14 | 14 | 06 | 12 | 07 |
+|  16 |  14 |  14 |  06 |  12 |  07 |
 
 *Features:*
 * Walk 6
@@ -637,20 +711,22 @@ Size: *Medium*
 | Rock | 1 | 5 | 5 |
 
 
-# 23. - Gorilla [DM: Monster]
+# 24. - Gorilla
 
 A large, powerful ape, typical of the jungles of the Old Empire.
 
 Alignment: *Neutral* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 12 | 3D8 | 0.5 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  12  | 03 D8 | 00.5 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 14 | 14 | 06 | 12 | 07 |
+|  16 |  14 |  14 |  06 |  12 |  07 |
 
 *Features:*
 * Walk 6
@@ -663,20 +739,22 @@ Size: *Medium*
 | Rock | 1 | 5 | 5 |
 
 
-# 24. - Gorilla [DM: None]
+# 25. - Gorilla
 
 A large, powerful ape, typical of the jungles of the Old Empire.
 
 Alignment: *Neutral* 
+
+Dungeon Maker: *NO* 
 
 Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 8D12 | 3 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 08 D12 | 03.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 13 | 15 | 05 | 10 | 05 |
+|  18 |  13 |  15 |  05 |  10 |  05 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
@@ -690,26 +768,58 @@ Size: *Large*
 | Rock | 1 | 7 | 1 |
 
 
-# 25. - Monster/&PolarBear_Title [DM: None]
+# 26. - Poisonous Snake
 
-Monster/&PolarBear_Description
+[TEMP] TBD
 
-Alignment: *Neutral* 
+Alignment: *Unaligned* 
 
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 14 | 11D10 | 5 |
+Dungeon Maker: *NO* 
+
+Size: *Tiny* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 01 D4 | 00.1 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 21 | 10 | 22 | 06 | 08 | 08 |
+|  02 |  16 |  11 |  01 |  10 |  03 |
+
+*Features:*
+* Walk 6
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Poisonous Bite | 1 | 5 | 1 |
+
+
+# 27. - Polar Bear
+
+A typical beast of the Snow Alliance, this wild animal ferociously attacks whoever roams in his territory.
+
+Alignment: *Neutral* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  14  | 11 D10 | 05.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  21 |  10 |  22 |  06 |  08 |  08 |
 
 *Features:*
 * Ability Check Affinity Keen Smell
 * Condition Affinity Calm Emotion Charmed Immunity
 * Condition Affinity Calm Emotion Frightened Immunity
 * Condition Affinity Frightened Immunity
+* Resistant to cold weather.
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
 * Damage Affinity Cold Resistance
 * Walk 8
 * Reckless
@@ -723,107 +833,22 @@ Size: *Large*
 | Claws | 1 | 9 | 1 |
 
 
-# 26. - Monster/&TundraTiger [DM: None]
-
-Monster/&TundraTigerDescription
-
-Alignment: *Unaligned* 
-
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 8D12 | 4 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 18 | 16 | 17 | 06 | 10 | 12 |
-
-*Features:*
-* Ability Check Affinity Keen Smell
-* Pack Tactics
-* Damage Affinity Cold Resistance
-* Movement Affinity No Climb
-* Movement Affinity No Vault
-* Walk 8
-* Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Bite | 1 | 7 | 1 |
-| Claws | 2 | 7 | 1 |
-
-
-# 27. - Monster/&TundraTiger [DM: None]
-
-Monster/&TundraTigerDescription
-
-Alignment: *Unaligned* 
-
-Size: *Large* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 8D12 | 4 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 18 | 16 | 17 | 06 | 10 | 12 |
-
-*Features:*
-* Ability Check Affinity Keen Smell
-* Pack Tactics
-* Damage Affinity Cold Resistance
-* Movement Affinity No Climb
-* Movement Affinity No Vault
-* Walk 8
-* Darkvision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Bite | 1 | 7 | 1 |
-| Claws | 2 | 7 | 1 |
-
-
-# 28. - Poisonous Snake [DM: None]
-
-[TEMP] TBD
-
-Alignment: *Unaligned* 
-
-Size: *Tiny* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 1D4 | 0.125 |
-
-| Str | Dex | Con | Int | Wis | Cha |
-| --- | --- | --- | --- | --- | --- |
-| 02 | 16 | 11 | 01 | 10 | 03 |
-
-*Features:*
-* Walk 6
-* Normal Vision
-
-*Attacks:*
-| Type | Reach | Hit Bonus | Max Uses |
-| ---- | ----- | --------- | -------- |
-| Poisonous Bite | 1 | 5 | 1 |
-
-
-# 29. - Starving Wolf [DM: None]
+# 28. - Starving Wolf
 
 A wandering wolf, looking skinny and weak, but famished.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *NO* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 11 | 1D4 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  11  | 01 D4 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 10 | 12 | 03 | 12 | 06 |
+|  10 |  10 |  12 |  03 |  12 |  06 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -844,20 +869,22 @@ Size: *Small*
 | Bite | 1 | 1 | 1 |
 
 
-# 30. - Tiger Drake [DM: Monster]
+# 29. - Tiger Drake
 
 A large flying snake with terrible poison in its fangs.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 18 | 14 | 04 | 12 | 08 |
+|  12 |  18 |  14 |  04 |  12 |  08 |
 
 *Features:*
 * Combat Affinity Flyby
@@ -877,20 +904,22 @@ Size: *Medium*
 | Poisonous Bite | 1 | 6 | 1 |
 
 
-# 31. - Tiger Drake [DM: None]
+# 30. - Tiger Drake
 
 A large flying snake with terrible poison in its fangs.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *NO* 
+
 Size: *Medium* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 15 | 7D8 | 2 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 07 D8 | 02.0 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 18 | 14 | 04 | 12 | 08 |
+|  12 |  18 |  14 |  04 |  12 |  08 |
 
 *Features:*
 * Condition Affinity Poison Immunity
@@ -909,20 +938,92 @@ Size: *Medium*
 | Poisonous Bite | 1 | 6 | 1 |
 
 
-# 32. - Wolf [DM: None]
+# 31. - Tundra Tiger
+
+A large beast accustomed to the harsh conditions of northern Solasta.
+
+Alignment: *Unaligned* 
+
+Dungeon Maker: *YES* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 08 D12 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  16 |  17 |  06 |  10 |  12 |
+
+*Features:*
+* Ability Check Affinity Keen Smell
+* Pack Tactics
+* Resistant to cold weather.
+* Condition Affinity Weather Frozen Immunity
+* Damage Affinity Cold Resistance
+* Movement Affinity No Climb
+* Movement Affinity No Vault
+* Walk 8
+* Darkvision
+* Normal Vision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Bite | 1 | 7 | 1 |
+| Claws | 1 | 7 | 1 |
+| Claws | 1 | 7 | 1 |
+
+
+# 32. - Tundra Tiger
+
+A large beast accustomed to the harsh conditions of northern Solasta.
+
+Alignment: *Unaligned* 
+
+Dungeon Maker: *NO* 
+
+Size: *Large* 
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  15  | 08 D12 | 04.0 |
+
+| Str | Dex | Con | Int | Wis | Cha |
+| --- | --- | --- | --- | --- | --- |
+|  18 |  16 |  17 |  06 |  10 |  12 |
+
+*Features:*
+* Ability Check Affinity Keen Smell
+* Pack Tactics
+* Damage Affinity Cold Resistance
+* Movement Affinity No Climb
+* Movement Affinity No Vault
+* Walk 8
+* Darkvision
+
+*Attacks:*
+| Type | Reach | Hit Bonus | Max Uses |
+| ---- | ----- | --------- | -------- |
+| Bite | 1 | 7 | 1 |
+| Claws | 1 | 7 | 1 |
+
+
+# 33. - Wolf
 
 A typical wild beast from Solasta's grasslands and forests.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *NO* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 15 | 12 | 03 | 12 | 06 |
+|  12 |  15 |  12 |  03 |  12 |  06 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
@@ -937,20 +1038,22 @@ Size: *Small*
 | Bite | 1 | 4 | 1 |
 
 
-# 33. - Wolf [DM: Monster]
+# 34. - Wolf
 
 A typical wild beast from Solasta's grasslands and forests.
 
 Alignment: *Unaligned* 
 
+Dungeon Maker: *YES* 
+
 Size: *Small* 
-| AC | HD | CR |
-| -- | -- | -- |
-| 13 | 2D8 | 0.25 |
+|  AC  |   HD   |  CR  |
+| ---- | ------ | ---- |
+|  13  | 02 D8 | 00.3 |
 
 | Str | Dex | Con | Int | Wis | Cha |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 15 | 12 | 03 | 12 | 06 |
+|  12 |  15 |  12 |  03 |  12 |  06 |
 
 *Features:*
 * Ability Check Affinity Keen Hearing
