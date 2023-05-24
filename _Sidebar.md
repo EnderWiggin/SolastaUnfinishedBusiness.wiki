@@ -17,6 +17,7 @@
 - [[Giants]]
 - [[Humanoids]]
 - [[Monstrosities]]
+- [[Plants]]
 - [[Undead]]
 
 ## Character Options [UB]
