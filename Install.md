@@ -17,7 +17,7 @@
 **STEP 2:** Install Unfinished Business (UB):
 
 
-*  Download UB from the files section and drag and drop the zip over the UMM Mods tab
+*  Download UB from the [releases](https://github.com/SolastaMods/SolastaUnfinishedBusiness/releases) section and drag and drop the zip over the UMM Mods tab
 
 
 ![https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-02.png?raw=true](https://github.com/SolastaMods/SolastaCommunityExpansion/blob/master/Media/UMM-02.png?raw=true)
