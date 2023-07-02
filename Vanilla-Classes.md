@@ -494,7 +494,7 @@ Choose 2 of these skills: Arcana,Animal Handling,Insight,Medicine,Nature,Percept
 
 * Druid Weapon Proficiencies
 
-Club,Dagger,Dart,Javelin,Mace,Quarterstaff,Scimitar,Spear
+Club,Dagger,Dart,Javelin,Mace,Quarterstaff,Scimitar,Spear,Conjured Weapons
 
 * Druidic
 
@@ -1383,7 +1383,7 @@ Choose 2 of these skills: Arcana,Deception,Insight,Intimidation,Persuasion,Relig
 
 * Sorcerer Weapon Proficiencies
 
-Dagger,Dart,Quarterstaff,Light Crossbow
+Dagger,Dart,Quarterstaff,Light Crossbow,Conjured Weapons
 
 * Sorcerous Origin
 
@@ -1600,6 +1600,13 @@ Choose between increasing your ability scores or gaining a bonus feat.
 Choose one spell of the specified level from the warlock spell list as this arcanum. You can cast this arcanum spell once without expending a spell slot. You must finish a long rest before you can do so again.
 
 
+## Level 18
+
+* Eldritch Invocation
+
+Learn an additional Eldritch Invocation
+
+
 ## Level 19
 
 * Ability Score Choice
@@ -1640,7 +1647,7 @@ Choose 2 of these skills: Arcana,History,Insight,Investigation,Medicine,Religion
 
 * Wizard Weapon Proficiencies
 
-Dagger,Dart,Quarterstaff,Light Crossbow
+Dagger,Dart,Quarterstaff,Light Crossbow,Conjured Weapons
 
 * Wizard Spellcasting
 
