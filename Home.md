@@ -16,4 +16,4 @@ We did all possible efforts to ensure this Mod will work under a multiplayer ses
 *  A step-by-step procedure to reproduce it.
 *  The save, character and log files.
 
-**HINT:** Check the folder ***%APPDATA%**\AppData\LocalLow\Tactical Adventures\Solasta* for the info we need.
+**HINT:** Check the folder ***%APPDATA%**\LocalLow\Tactical Adventures\Solasta* for the info we need.
