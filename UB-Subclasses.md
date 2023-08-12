@@ -51,7 +51,76 @@ If an attack roll would have successfully hit you, you may use your reaction to 
 
 
 
-# 2. - Arcane Fighter
+# 2. - Arcane Archer
+
+An Arcane Archer studies a unique elven method of archery that weaves magic into attacks to produce supernatural effects. Arcane Archers are some of their most elite warriors among the elves. They stand watch over the fringes of elven domains, keeping a keen eye out for trespassers and using magic-infused arrows to defeat monsters and invaders before they can reach elven settlements. Over the centuries, the methods of these elf archers have been learned by members of other races who can also balance arcane aptitude with archery.
+
+
+## Level 3
+
+* Arcane Lore
+
+You choose to gain proficiency in either the Arcana or the Nature skill.
+
+* Arcane Shot
+
+You learn to unleash special magical effects with some of your shots. When you gain this feature, you learn two Arcane Shot options of your choice. Once per turn when you fire an arrow from a shortbow or longbow as part of the Attack action, you can apply one of your Arcane Shot options to that arrow. You decide to use the option when the arrow hits a creature, unless the option doesn't involve an attack roll. You have 2 uses of this ability, and you regain all expended uses of it when you finish a short or long rest.
+
+* Arcane Magic
+
+You choose to learn one Wizard cantrip.
+
+
+## Level 7
+
+* Arcane Shot
+
+Select 1 arcane shot of your choice.
+
+* Guided Shot
+
+You infuse your arrows with divination magic, making them more likely to hit their targets. When you make an attack roll with a shortbow or longbow and miss, you can use your reaction to reroll the attack roll against that creature.
+
+* Magic Arrow
+
+You gain the ability to infuse arrows with magic. Whenever you fire a non magical arrow from a shortbow or longbow, you can make it magical for the purpose of overcoming resistance and immunity to non magical attacks and damage. The magic fades from the arrow immediately after it hits or misses its target.
+
+
+## Level 10
+
+* Arcane Shot
+
+Select 1 arcane shot of your choice.
+
+* Arcane Shot Usage
+
+You gain one additional usage of your Arcane Shot technique.
+
+
+## Level 15
+
+* Arcane Shot
+
+Select 1 arcane shot of your choice.
+
+* Ever-Ready Shot
+
+Your magical archery is available whenever battle starts. If you roll initiative and are missing at least one use of Arcane Shot, you regain one use of it.
+
+
+## Level 18
+
+* Arcane Shot
+
+Select 1 arcane shot of your choice.
+
+* Arcane Shot Usage
+
+You gain one additional usage of your Arcane Shot technique.
+
+
+
+# 3. - Arcane Fighter
 
 Arcane Fighters channel magic into their weapons in order to perform devastating attacks. Their adversaries are often surprised at the ferocity and relentlessness from these spell casters.
 
@@ -97,7 +166,7 @@ Once per turn, your weapon attacks deal an extra 1d8 damage.
 
 
 
-# 3. - Arcane Scoundrel
+# 4. - Arcane Scoundrel
 
 With quickness of feet and sharpness of wit, Arcane Scoundrels utilize a series of magical tricks to outsmart and debilitate their opponents.
 
@@ -152,7 +221,7 @@ Starting at 17th level, you gain the following benefits:
 
 
 
-# 4. - Arcanist
+# 5. - Arcanist
 
 The Arcanist melds their Ranger skills with arcane abilities. Their weapons can afflict their opponents with the Arcanist's Mark, and have learned how to cast some Wizard spells as part of their Ranger spell repertoire.
 
@@ -206,12 +275,18 @@ Starting at 7th level, you can cause an eruption of arcane energy at a range of 
 
 
 
-# 5. - Armorer
+# 6. - Armorer
 
 Armorers focus their studies on magical armors and how to use them effectively.
 
 
 ## Level 3
+
+* Armor Mode
+
+Once per short rest you can select one of 2 armor modes:
+• Guardian: Gain Thunder Gauntlet weapon if you have free hand and Defensive Field bonus action to gain temporary HP equal to Inventor level, triggers each round for 1 minute.
+• Infiltrator: Gain Lightning Launcher ranged attack, 5ft movement speed bonus and advantage on Dexterity (Stealth) checks.
 
 * Armored Up
 
@@ -233,12 +308,6 @@ Learn and have always prepared:
 
 
 
-* Armor Mode
-
-Once per short rest you can select one of 2 armor modes:
-• Guardian: Gain Thunder Gauntlet weapon if you have free hand and Defensive Field bonus action to gain temporary HP equal to Inventor level, triggers each round for 1 minute.
-• Infiltrator: Gain Lightning Launcher ranged attack, 5ft movement speed bonus and advantage on Dexterity (Stealth) checks.
-
 
 ## Level 5
 
@@ -259,12 +328,12 @@ You have learned how to use your artificer infusions to specially modify armors 
 * Perfected Armor
 
 You improve your armor modes:
-• Guardian:  Creatures attacked by your Thunder Gauntlet are Slowed until the start of your next turn, unless they succeed CON saving throw against inventor's spellcasting DC.
+• Guardian: Creatures attacked by your Thunder Gauntlet are Slowed until the start of your next turn, unless they succeed CON saving throw against inventor's spellcasting DC.
 • Infiltrator: Creatures attacked by your Lightning Launcher glimmer with magical light until the start of your next turn. The glimmering creature sheds dim light in a 5-foot radius, and it has disadvantage on attack rolls against you, as the light jolts it if it attacks you. In addition, the next attack roll against it has advantage, and if that attack hits, the target takes an extra 1d6 lightning damage.
 
 
 
-# 6. - Artillerist
+# 7. - Artillerist
 
 An Artillerist specializes in using magic to hurl energy, projectiles, and explosions on a battlefield. This destructive power is valued by armies in the wars on many different worlds.
 
@@ -321,7 +390,45 @@ Starting at 15th level, you're a master at forming well-defended emplacements us
 
 
 
-# 7. - Blade Dancer
+# 8. - Blade Caller
+
+Blade Callers are descendants of legendary assassins, or so the urban stories go. Swift and precise, these combatants utilize deadly blade arts to exploit their opponent's weak spots, striking them down with peerless finesse when the opportune moment presents itself.
+
+
+## Level 3
+
+* Blade Bond
+
+Starting at 3rd level, you attune yourself to the blades you wield. Your attacks with daggers are considered magical for purposes of overcoming resistances and immunities to non magical weapons, their short and long throwing range is increased by 20 feet, and they immediately return into your hands if you throw them.
+
+* Blade Mark
+
+Once during your turn, the first creature you hit with a dagger attack receives Blade Mark condition until the end of your next turn, unless the creature is already affected by that condition. When you attack a creature affected by Blade Mark, you consume the mark and roll that attack with advantage. If the attack hits, the creature takes extra damage equal to half your rogue level (rounded up).
+
+
+## Level 9
+
+* Hail of Blades
+
+Starting at 9th level, whenever you attack a creature affected by Blade Mark using a dagger, you can use your reaction to summon a maelstrom of ethereal blades and hurl them at your enemies. Each creature within 15 feet of the target, including the target, must pass a Dexterity saving throw or receive force damage equal to your sneak attack damage and become affected by Blade Mark condition regardless of if they pass the saving throw or not. You can use this feature once per short rest. 
+
+
+## Level 13
+
+* Blade Surge
+
+Starting at 13th level, when you hit a creature affected by Blade Mark with a dagger attack, you gain an extra weapon attack, and an additional 10 feet of movement speed until the end of your turn. This gain can occur only once per round.
+
+
+## Level 17
+
+* Blade Storm
+
+Starting at 17th, level, whenever you reduce a creature to 0 hit points, you regain the usage of your Hail of Blades feature.
+
+
+
+# 9. - Blade Dancer
 
 Blade Dancers use a series of intricate, elegant maneuvers that fend off harm and allow the blade dancer to channel magic into devastating attacks and a cunning defense. Many who have observed a blade dancer at work remember the display as one of the more beautiful experiences in their life, a glorious dance accompanied by a blade.
 
@@ -368,7 +475,7 @@ You add a +5 to the damage of your weapon attacks while your blade dance is acti
 
 
 
-# 8. - Circle of the Ancient Forest
+# 10. - Circle of the Ancient Forest
 
 You have forged a relationship with a powerful nature entity: Ancient Dryads, Archdruids, Manifestations of the Feywild bleeding into the material plane, Forgotten gods from a primal age. It may wish for you to protect the natural world, travel to far off lands that it cannot, or it may have another motive that seems inscrutable to short-lived mortals.
 
@@ -436,7 +543,7 @@ Cast Wall of Thorns a number of times a day equal to your proficiency bonus.
 
 
 
-# 9. - Circle of the Eternal Grove
+# 11. - Circle of the Eternal Grove
 
 The Circle of the Eternal Grove strives to protect and preserve as many living beings as it can. These druids understand the significance of every lifeform in the natural cycle, be it large or small, and that every one of them is worth saving.
 
@@ -460,7 +567,7 @@ The Circle of the Eternal Grove strives to protect and preserve as many living b
 
 * Verdancy
 
-Starting at 2nd level, whenever you heal a creature using a level 1 healing spell or higher, or affect them by Lesser and Greater Restoration spells, that creature also restores a number of hit points equal to the spell casting level, at the start of the Druid's turn, for 3 rounds. If a creature falls unconscious, the healing is removed. This effect stacks.
+Starting at 2nd level, whenever you heal a creature using a level 1 healing spell or higher, or affect them by Lesser and Greater Restoration spells, that creature also restores a number of hit points equal to the spell casting level, at the start of it's turn, for 3 rounds. If a creature falls unconscious, the healing is removed. This effect stacks.
 
 
 ## Level 6
@@ -489,7 +596,7 @@ Starting at 14th level, all healing spells you cast count as being cast at one s
 
 
 
-# 10. - Circle of the Forest Guardian
+# 12. - Circle of the Forest Guardian
 
 Circle of the Forest Guardian Druids are sworn to protect the forests and all that dwell within them. Skilled in the use of Abjuration magic and martial combat, members of this druidic circle are fearsome opponents on the battlefield.
 
@@ -546,7 +653,7 @@ Your Bark Ward ability now reflects 3d8 piercing damage onto melee attackers. Ad
 
 
 
-# 11. - Circle of the Night
+# 13. - Circle of the Night
 
 Druids of the Circle of the Night are fierce guardians of the wilds. Their order gathers under the full moon to share news and trade warnings. They haunt the deepest parts of the wilderness, where they might go for weeks on end before crossing paths with another humanoid creature, let alone another druid.
 
@@ -596,7 +703,7 @@ Your Combat Healing now heals you for 4d8 hit points.
 
 
 
-# 12. - College of Audacity
+# 14. - College of Audacity
 
 Bards of the College of Audacity entertain through daring feats of weapon prowess. They perform stunts such as sword swallowing, knife throwing and juggling, and mock combats. Though they use their weapons to entertain, they are also highly trained and skilled warriors in their own right.
 
@@ -605,7 +712,7 @@ Bards of the College of Audacity entertain through daring feats of weapon prowes
 
 * Audacious Whirl
 
-Whenever you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a weapon attack that you make as part of this action hits a creature, you can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You also choose a particular maneuver:
+Whenever you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a melee weapon attack that you make as part of this action hits a creature, you can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You also choose a particular maneuver:
 • Defensive Whirl: You add the Bardic Inspiration die roll to your AC until the start of your next turn.
 • Slashing Whirl: You deal the extra damage to all other enemy creatures within 5 feet of you.
 • Mobile Whirl: You gain benefits of disengage until the end of your turn.
@@ -638,7 +745,7 @@ Whenever you use an Audacious Whirl option, you can roll a D6 and use it instead
 
 
 
-# 13. - College of Guts
+# 15. - College of Guts
 
 Bards of the College of Guts gather in mead halls or around great bonfires to sing the deeds of the mighty, both past and present. They travel the land to witness great events firsthand and to ensure that the memory of those events doesn't pass from the world. With their songs, they inspire others to reach the same heights of accomplishment as the heroes of old.
 
@@ -673,7 +780,7 @@ You can use your bonus action to attack using the weapon in your main hand after
 
 
 
-# 14. - College of Harlequin
+# 16. - College of Harlequin
 
 College of Harlequins bards see no distinction between art and war. They see it is their duty to keep the legend of the great battle of the Cataclysm alive through their terrific performance, either on stage or on the battle field.
 
@@ -720,7 +827,7 @@ You strike down your enemies in a magnificent way that inspired fear in those wh
 
 
 
-# 15. - College of Life
+# 17. - College of Life
 
 Masters of manipulating both matter and life energy.
 
@@ -759,7 +866,42 @@ You have immunity to necrotic damage, and your hit point maximum can't be reduce
 
 
 
-# 16. - College of War Dancer
+# 18. - College of Valiance
+
+Bards of the College of Valiance use music and unwavering determination to embolden the hearts of their allies, while demoralizing their enemies. Drawing inspiration from the stories of heroes of old, great deeds and extraordinary events, these bards courageously fight to preserve their ideals, leaving a long-lasting impression on those around them.
+
+
+## Level 3
+
+* Captivating Presence
+
+You leave a lasting impression on people around you. When you make a Persuasion or Performance check, you can treat a d20 roll of 9 or lower as a 10.
+
+* Disheartening Performance
+
+Your valiance in battle demoralizes your enemies. As a bonus action, you can expend one use of your Bardic Inspiration and choose one hostile creature you can see within 60 feet of you. Roll the Bardic Inspiration die. The creature must subtract the number rolled from the first saving throw it succeeds on before the start of your next turn.
+
+
+## Level 6
+
+* Recall Language
+
+You picked up knowledge of many different languages through reading foreign written works, and you can magically become fluent in those languages, adding Tongues spell to the list of spells known.
+
+* Steadfast Inspiration
+
+Your inspiring words are so encouraging that others feel driven to succeed. When a friendly creature adds one of your Bardic Inspiration dice to its ability check, attack roll, or saving throw and the roll fails, the creature can keep the Bardic Inspiration die.
+
+
+## Level 14
+
+* Heroic Inspiration
+
+You can use your bonus action to activate Heroic Inspiration. Heroic Inspiration grants all the benefits of Bardic Inspiration without consuming any Bardic Inspiration usages, and can target two friendly creatures within 60 feet instead of only one. You can use this feature 2 times per long rest.
+
+
+
+# 19. - College of War Dancer
 
 College of War Dancer bards are master the art of fighting who considers the battle field is their stage and the weapon in their hand is the finest instrument. Their swift movement and endless attacks are usually the last beautiful memoire of those encountered them.
 
@@ -799,7 +941,7 @@ Starting at 14th level, you can use your Charisma attribute on concentration sav
 
 
 
-# 17. - Deadmaster
+# 20. - Deadmaster
 
 Deadmasters learn to manipulate the energy that animates all living things. As you progress, you learn to sap the life force from a creature as your magic destroys its body, transforming that vital energy into magical power you can manipulate.
 
@@ -858,7 +1000,68 @@ You can use your action a number of times a day equal to your proficiency bonus,
 
 
 
-# 18. - Defiler
+# 21. - Defender
+
+The Defender recognizes their greater strength than their smaller allies. In response, they choose to shove whatever they can, be it their large shield or their own body, between enemies and allies. Martial Defenders use the size of their shields to interfere with enemy attacks and the bulk and weight of such a fighter and their defense can taunt monsters regardless of how the weapon hits.
+
+
+## Level 3
+
+* Protection Fighting Training
+
+When a creature you can see attacks a target other than you that is within one cell of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield.
+
+* Shield Expert Training
+
+You have trained in the use of a shield as a weapon. It becomes a melee weapon that you are proficient with that deals 1d4 bludgeoning damage. You gain advantage on shove attempts while wielding a shield.
+
+* Shield Mastery
+
+Your mastery with the shield grants you +1 AC. This bonus increases to +2 at 10th, and +3 at 18th level.
+
+
+## Level 7
+
+* Aegis Finesse
+
+While wielding a shield, you can shove or push a target as a bonus action.
+
+* Shout of Provocation
+
+As an action you shout and provoke all hostile creatures within 30ft of you. Each creature must succeed on a charisma saving throw (DC is 8 + your proficiency bonus + your Constitution modifier) or it will have disadvantage on all attacks against targets other than you but has advantage on all attacks targeting you until the start of your next turn.
+
+
+## Level 10
+
+* Aegis Assault
+
+When using a shield to attack an enemy, you can push them back or knock them prone.
+
+* Shield Mastery
+
+Your mastery with the shield grants you +1 AC. This bonus increases to +2 at 10th, and +3 at 18th level.
+
+
+## Level 15
+
+* Brutal Aegis
+
+The damage dealt when attacking with your shield is increased from 1d4 to 1d6.
+
+
+## Level 18
+
+* Aegis Paragon  
+
+When you attack an enemy with your shield you can make another bonus action attack with your shield.
+
+* Shield Mastery
+
+Your mastery with the shield grants you +1 AC. This bonus increases to +2 at 10th, and +3 at 18th level.
+
+
+
+# 22. - Defiler
 
 Defilers worship patrons of death, corruption, and blight, seeking power and corruption for their own ends: to please their gods, or for more selfish reasons.
 
@@ -954,7 +1157,7 @@ Unleash a wave of necrotic energy around you. Each non undead creature in a 15' 
 
 
 
-# 19. - Divine Heart
+# 23. - Divine Heart
 
 Your innate magic has been imparted to you by a Deity for a purpose you may or may not understand.
 
@@ -1000,7 +1203,7 @@ As a Bonus Action, you can restore 70 hit points to yourself and remove blindnes
 
 
 
-# 20. - Duelist
+# 24. - Duelist
 
 Duelists possess a swaggering bravado. They are quick-witted, self-sufficient, and dangerous to isolated enemies.
 
@@ -1038,45 +1241,7 @@ Starting at 17th level, your mastery of the blade lets you turn failure into suc
 
 
 
-# 21. - Eldritch Surge
-
-You have made a pact with a mysterious entity that grants you the power to unleash the ferocious arcane energy of Eldritch Blast. This patron is not a specific being, but rather a manifestation of the raw surge of magic itself. Chosen by this being, you are devoted to focus on enhancing your signature spell and destroy your enemies with the devastating force to prove its boundless power. And thus, your patron only grants you Eldritch Blast.
-
-
-## Level 1
-
-* Blast Exclusive
-
-Your patron endows you with more powerful blasts but only if you follow its path all along. You gain Eldritch Blast as a bonus cantrip and it now has a range of 120 ft. The beam number is instead derived by your determination calculated as [Warlock levels] - 2 * [Other Classes levels]. You can cast 2 beams if determination >= 3, 3 if >= 8, 4 if >= 13 and 5 if >= 18.
-
-
-## Level 6
-
-* Blast Pursuit
-
-You overdrive your self with flurries of attacks, especially when Blast Pursuit is your last resort.
-As a bonus action, You can expend a pact slot and for two rounds, you gain an extra main action or bonus action. The range of your Eldritch Blast is also decreased by 30 ft. A kill with Eldritch Blast prolongs Blast Pursuit by one round.
-Starting at 16th level, you gain an extra main action and a bonus action. The range of your Eldritch Blast is again decreased by 30 ft.
-Starting at 20th level, if you have no remaining pact slots, you are in a constant Blast Pursuit status.
-
-
-## Level 10
-
-* Blast Overload
-
-As you further master Eldritch Blast, you can burn your mana to empower your magic.
-As a bonus action, you can expend a pact slot and for 1 minute, you ignore ranged spell disadvantage if enemies are within melee range, you add your proficiency bonus to the Eldritch Blast damage, but the range of your Eldritch Blast is decreased by 30 ft.
-
-
-## Level 14
-
-* Blast Reload
-
-Your excellence in Eldritch Blast allows you cast twice in a row. You can cast cantrips you have cast this turn with your main action as a bonus action.
-
-
-
-# 22. - Field Manipulator
+# 25. - Field Manipulator
 
 Field Manipulators excel at controlling the battlefield and preventing their enemies from being able to attack them.
 
@@ -1127,7 +1292,7 @@ Beginning at 18th level, you can use your bonus action to teleport to a place of
 
 
 
-# 23. - Forceblade
+# 26. - Forceblade
 
 Forceblades combine martial prowess with inborn magical talents to outmatch their enemies.
 
@@ -1190,7 +1355,7 @@ Your armor class increases by 2, and you gain proficiency in Dexterity saving th
 
 
 
-# 24. - Graviturgist
+# 27. - Graviturgist
 
 Understanding and mastering the forces that draw bodies of matter together or drive them apart, the students of the Graviturgy arcane tradition learn to further bend and manipulate the violent energy of gravity to their benefit, and the terrible detriment of their enemies.
 
@@ -1228,20 +1393,20 @@ Starting at 14th level, you can magically emit a powerful field of gravitational
 
 
 
-# 25. - Grenadier
+# 28. - Grenadier
 
 Grenadiers study unstable substances and their use in creating explosions of various types.
 
 
 ## Level 3
 
-* Alchemy Points
-
-You gain 6 Alchemy points at this level, and 1 more point every level.
-
 * Alchemical Bombs
 
 Spend alchemy points to quickly mix and throw a bomb.
+
+* Alchemy Points
+
+You gain 6 Alchemy points at this level, and 1 more point every level.
 
 * Fast Hands
 
@@ -1266,13 +1431,17 @@ Learn and have always prepared:
 
 ## Level 5
 
+* Concentrated Bombs
+
+You can spend additional charge when creating a bomb to make it more potent. Precise bombs allow targeting more enemies. Splash bombs increase explosion radius. Cone bombs increase their damage.
+
 * Elemental Bombs
 
 You've learned how to change damage type of a bomb into Cold, Lightning, Acid or Poison. Those bombs deal slightly less damage than Fire ones, but include additional effects.
 
-* Concentrated Bombs
+* Refund Alchemy Charge
 
-You can spend additional charge when creating a bomb to make it more potent. Precise bombs allow targeting more enemies. Splash bombs increase explosion radius. Cone bombs increase their damage.
+Gain up to 5 alchemy charges by spending spell slots.
 
 
 ## Level 9
@@ -1294,7 +1463,7 @@ You can spend 3 additional charges when creating a bomb to make it more potent. 
 
 
 
-# 26. - Hellwalker
+# 29. - Hellwalker
 
 You are a Hellwalker, a ranger that is cloaked in the magic of the Lower Planes. How you came to be associated with this magic only you yourself know. Perhaps your great ancestor was of demonic origin, or maybe your bloodline carries a demonic curse. Whatever the reason, the magic is now inextricably bound to you, your own presence forever tied to the hellish beings below.
 
@@ -1350,7 +1519,7 @@ Your hellish magic has granted you limited command over the dammed creatures tha
 
 
 
-# 27. - Lightbearer
+# 30. - Lightbearer
 
 The Lightbearer is a ranger that has been blessed by an inhabitant of the Upper Planes. These rangers, known for their good deeds toward nature and pious acts to all races, will have caught the attention of teh deities that live in such realms.
 
@@ -1384,7 +1553,7 @@ You can cast light as an action and gain bonus spells that are considered ranger
 
 * Blessed Glow
 
-You have the ability to conjure holy light. When you cast Light, you can force all creatures within 20 ft of the light source to succeed on a Constitution saving thrown against your spell saving DC or be blinded for 1 minute. An undead or fiend have disadvantage on this saving throw. You can use this power once per long rest.                      
+You have the ability to conjure holy light. When you cast Light, you can force all creatures within 20 ft of the light source to succeed on a Constitution saving thrown against your spell saving DC or be blinded for 1 minute. An undead or fiend have disadvantage on this saving throw. You can use this power once per long rest. 
 
 
 ## Level 11
@@ -1402,7 +1571,7 @@ You can use your holy light to temporarily blind assailants. When a creature wit
 
 
 
-# 28. - Marshal
+# 31. - Marshal
 
 Skilled in studying enemies' weaknesses and coordinating attacks of other party member to exploit them, fighters who trained in this martial part are famous orchestrators of the battle field.
 
@@ -1455,7 +1624,7 @@ Your knowledge and experience with creatures allows you to better defend yoursel
 
 
 
-# 29. - Oath of Altruism
+# 32. - Oath of Altruism
 
 Heroes know their calling, and the Oath of Altruism calls out to those selfless heroes who put protection of the meek above all else. Followers of this Oath, are truly selfless protectors, who risk their own lives and would willfully die to protector those they care for. Paladins of this oath are not looking for glory and often align themselves with those seeking a greater purpose. They lend their shields and swords for the greater good of the goals of the team, before their own.
 
@@ -1517,7 +1686,7 @@ You passively grant the following benefits:
 
 
 
-# 30. - Oath of Ancients
+# 33. - Oath of Ancients
 
 An Oath from a more primitive time which one dedicates themself to utilizing nature for good.
 
@@ -1579,7 +1748,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 
 
-# 31. - Oath of Demon Hunter
+# 34. - Oath of Demon Hunter
 
 Paladins of the Oath of Demon Hunter are dedicated to eradicating the evil creatures that lurk in the darkness, and maintaining peace in the world.
 
@@ -1639,7 +1808,7 @@ Starting at 20th level, you slay evil and purify demons. You gain the following 
 
 
 
-# 32. - Oath of Dread
+# 35. - Oath of Dread
 
 Paladins who swear the Oath of Dread are zealous warriors who channel their divine powers to either terrorize foes into submission, or make them scatter.
 
@@ -1703,7 +1872,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 
 
-# 33. - Oath of Hatred
+# 36. - Oath of Hatred
 
 An Oath of Hatred paladin has dedicated himself to the punishment of evil doers by channeling hate.
 
@@ -1764,7 +1933,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 
 
-# 34. - Oath of Thunder
+# 37. - Oath of Thunder
 
 Paladins of the Thunder were born to end the everlasting war across the planes. Even those, travelling far from home, are still eager to fulfil their duty, striking their enemies with the fury of thunder and power of the ancient gods.
 
@@ -1802,7 +1971,7 @@ In your list and always prepared:
 
 * God of Thunder
 
-You deal an additional 1d4 thunder damage with Battle Axes and War Hammers. This damage increases to 2d4 at 15th.
+Once per turn, you deal an additional 1d4 thunder damage with Battle Axes and War Hammers. This damage increases to 2d4 at 15th.
 
 * Stormbreaker
 
@@ -1824,7 +1993,7 @@ You gain a flying speed of 12 cells, and are immune to Thunder and Lightning dam
 
 
 
-# 35. - Opportunist
+# 38. - Opportunist
 
 Opportunist are those who never let a chance to finish their enemies slide. They stab fast and stab where it matters. Not many facing them can escape unscratched.
 
@@ -1858,7 +2027,7 @@ Starting at 17th level, any attack against a creature that fails the saving thro
 
 
 
-# 36. - Path of the Elements
+# 39. - Path of the Elements
 
 Barbarians who follow the Path of the Elements learned to harness the destructive powers of nature, transforming their rage into a mantle of primal magic that swirls around them. When in a fury, a barbarian of this path taps into nature to create devastating elemental calamities.
 
@@ -1875,8 +2044,8 @@ Starting at 3rd level, choose one elemental calamity. The calamity dictates the 
 * Elemental Blessing
 
 Starting at 6th level, your devotion to the elemental calamity chosen at 3rd level provides both you and your allies with resistance to that damage type.
-• Storm:  While you are raging, you and all allies within 10 feet of you gain lightning resistance.
-• Blizzard:  While you are raging, you and all allies within 10 feet of you gain cold resistance.
+• Storm: While you are raging, you and all allies within 10 feet of you gain lightning resistance.
+• Blizzard: While you are raging, you and all allies within 10 feet of you gain cold resistance.
 • Wildfire: While you are raging, you and all allies within 10 feet of you gain fire resistance.
 
 
@@ -1901,7 +2070,7 @@ Starting at 10th level, you gain additional powers depending on the elemental ca
 
 
 
-# 37. - Path of the Light
+# 40. - Path of the Light
 
 Barbarians who follow the Path of the Light illuminate the darkness and protect their allies from dangers that lurk within it.
 
@@ -1943,7 +2112,7 @@ On the turn that you enter your rage, you can choose to illuminate up to three e
 
 
 
-# 38. - Path of the Reaver
+# 41. - Path of the Reaver
 
 All Reavers undergo a ritual that involves drinking tainted blood of a dragon, permanently infusing their bodies with a sliver of draconic might and voracity, at the cost of gradually increasing corruption. These fearsome warriors revel in death, regaining energy from the suffering of their enemies.
 
@@ -1977,7 +2146,7 @@ Starting at 14th level, your blood becomes permanently corrupted, damaging creat
 
 
 
-# 39. - Path of the Savagery
+# 42. - Path of the Savagery
 
 Barbarians who walk the Path of the Savage are forces of nature, fighting less like men, and more like wild beasts. They strike with explosive speed and power, leveraging twin blades akin to a wild animal fighting with claws and fangs.
 
@@ -2015,7 +2184,7 @@ Starting at 14th level, while you are raging, whenever you roll a Dexterity savi
 
 
 
-# 40. - Path Of the Spirits
+# 43. - Path Of the Spirits
 
 Barbarians who follow the Path of the Spirits accept a spirit animal as guide, protector, and inspiration, that fills them with supernatural might, adding magical fuel to the barbarian rage.
 
@@ -2053,7 +2222,7 @@ Starting at 14th level, choose an animal to hone your spiritual connection to, g
 
 
 
-# 41. - Path of the Yeoman
+# 44. - Path of the Yeoman
 
 Barbarians following the Path of the Yeoman ignore melee weapons to master the longbow. No less strong than barbarians that follow other paths, their arrows fell the mightiest of foes and their single-minded focus increases their already formidable defenses to incredible heights.
 
@@ -2098,7 +2267,7 @@ Increase the damage dice of longbows from d8 to d12. While raging and not wearin
 
 
 
-# 42. - Raven
+# 45. - Raven
 
 Ravens are ranged weapon specialists that are trained to take down enemies quickly and effectively.
 
@@ -2140,7 +2309,7 @@ You reroll any 1s or 2s when rolling for damage. You must keep the second roll.
 
 
 
-# 43. - Royal Knight
+# 46. - Royal Knight
 
 A knight who inspires greatness in others by committing brave deeds in battle. A Royal Knight is a skilled warrior, but one leading a band of allies can transform even the most poorly equipped militia into a ferocious war band.
 
@@ -2181,7 +2350,7 @@ Starting at 18th level, your Inspiring Surge also grants advantage on all attack
 
 
 
-# 44. - Sky Warrior
+# 47. - Sky Warrior
 
 Sky Warriors have been touched by the lingering power of barren windswept landscapes inhabited by nothing but mirages and ghosts. They combine elegant maneuvers of blade and shield with illusion magic to thrive in combat.
 
@@ -2239,7 +2408,7 @@ While wearing a shield, gain a flying speed equal to your walking speed.
 
 
 
-# 45. - Slayer
+# 48. - Slayer
 
 Slayers focus their training on the grim art of death. Those who adhere to this archetype are diverse: hired killers, spies, bounty hunters, and even specially anointed priests trained to exterminate the enemies of their deity. Stealth, poison, and disguise help you eliminate your foes with deadly efficiency.
 
@@ -2273,7 +2442,7 @@ Starting at 17th level, you become a master of instant death. When you attack an
 
 
 
-# 46. - Smith
+# 49. - Smith
 
 Holy smiths who channel their faith through steel and forges. Reinforcing allied armor and heavily armoring themselves.
 
@@ -2371,7 +2540,7 @@ Your blessed affinity with fire and metal becomes more powerful. While wearing a
 
 
 
-# 47. - Sorr-Akkath
+# 50. - Sorr-Akkath
 
 Your innate spellcasting ability comes from Sorr-Akkath magic that was mingled with your blood, or that of your ancestors. As possible origins of these sorcerers, perhaps you have undergone an experiment that involved using blood of a Sorak, an ancestor made a bargain with a Sorak, or you are simply an offspring of a Sorak parent.
 
@@ -2430,7 +2599,7 @@ Starting at 18th level, your gain the ability to corrupt creatures on touch and 
 
 
 
-# 48. - Spell Shield
+# 51. - Spell Shield
 
 Spell Shields are fighters that specialize in defense and protection. They use magic to aid their natural abilities.
 
@@ -2479,7 +2648,7 @@ When an attacker that you can see hits you with a ranged attack or spell, you ca
 
 
 
-# 49. - Spellmaster
+# 52. - Spellmaster
 
 Spellmasters immerse themselves in magic and try to learn every spell they can get their hands on. They are unmatched in their spell knowledge.
 
@@ -2525,7 +2694,7 @@ Your training with magic gives you advantage on saving throws against spells.
 
 
 
-# 50. - Survivalist
+# 53. - Survivalist
 
 Rangers who live far beyond the reaches of civilization understand that the most successful hunts are those where the prey can neither flee nor fight back. Survivalists are capable of analyzing every weakness in potential targets and call upon the natural world to hinder their foes while shredding their defenses with precise attacks.
 
@@ -2583,7 +2752,7 @@ Gain proficiency in Wisdom saving throws.
 
 
 
-# 51. - Tactician
+# 54. - Tactician
 
 The Tactician uses their knowledge and might on the battlefield to perform different gambits as they are needed. They can knock down foes, inspire their allies and get in deadly counter-strikes against their foes.
 
@@ -2667,7 +2836,61 @@ While you are not incapacitated, you gain the following benefits:
 
 
 
-# 52. - The Elementalist
+# 55. - The Eldritch Surge
+
+You have made a pact with a mysterious entity that may be a consciousness that emerged from the intricacy of the Weave, believing that pure arcane power can create any phenomenon. And you are to prove it.
+
+
+## Level 1
+
+* Blast Exclusive
+
+You gain Eldritch Blast as a bonus cantrip. The beam number is instead derived by your determination calculated as [Warlock levels] - 2 * [Other Classes levels]. You can cast 2 beams if determination >= 3, 3 if >= 8, 4 if >= 13 and 5 if >= 18.
+
+* Eldritch Versatility
+
+You gain an Eldritch Pool, which has a maximum of your warlock level. You gain 1 Eldritch Point whenever you hit an enemy with Eldritch Blast. You gain no more points than your pool size in a round. After a long rest, the pool is reset. Additionally, for each Versatility you have, you increase the corresponding ability score by 1, up to a maximum of 20.
+
+* Learn Versatility (2)
+
+You learn two Versatilities.
+
+
+## Level 6
+
+* Blast Pursuit
+
+When you hit an enemy within 30 feet / kills an enemy with Eldritch Blast, you gain 1 / number of beams additional Eldritch Point.
+
+* Learn Versatility (1)
+
+You learn one Versatility.
+
+
+## Level 10
+
+* Blast Reload
+
+You can cast cantrips you have cast this turn with your main action as a bonus action.
+
+* Learn Versatility (1)
+
+You learn one Versatility.
+
+
+## Level 14
+
+* Blast Overload
+
+Once per long rest, you can use a free action to enter Overload. Until the start of your next turn, you gain an extra action, and you can use all your Versatilities without spending points or making any checks.
+
+* Learn Versatility (1)
+
+You learn one Versatility.
+
+
+
+# 56. - The Elementalist
 
 You've been made a pact with and been changed by primordials present in the elemental badlands. The elemental chaos of the patron has suffused your soul, letting you use the power of different elemental types.
 
@@ -2718,7 +2941,7 @@ Your control of elemental energies has increased to the point than you now have 
 
 
 
-# 53. - The Moonlit
+# 57. - The Moonlit
 
 Your patron is a spirit of the moon, an entity that embodies the cyclical nature of light and darkness. These spirits seek to maintain the power of the moon over the night sky while keeping profane powers that stalk the darkness at bay and task their warlocks with the same, granting them command over the powers of the moon and its effects.
 
@@ -2783,7 +3006,64 @@ Your control of moon light has increased to a new level. You can cast the spells
 
 
 
-# 54. - The Riftwalker
+# 58. - The Mountain
+
+You have made a pact with an ancient primal entity that dwells atop the highest mountains of Solasta. Such entities yearn for a simpler epoch when mortals left them to their long slumber above the clouds, raising no cities and delving no mines. Their warlocks disdain the tools of civilization, calling upon the mountain's strength to shield their companions and strike down their foes.
+
+
+## Level 1
+
+* Barrier of Stone
+
+When an ally within 30 ft of you takes damage, you may use your reaction to reduce the damage by an amount equal to twice your warlock level plus your Charisma modifier. You may use this power a number of times equal to your Charisma modifier per long rest.
+
+* Expanded Spells
+
+
+	I	Earth Tremor, Sleep
+
+	II	Heat Metal, Lesser Restoration
+
+	III	Protection from Energy, Sleet Storm
+
+	IV	Freedom of Movement, Ice Storm
+
+	V	Cone of Cold, Greater Restoration
+
+
+
+* Knowledge of Aeons
+
+Gain proficiency in Nature and Survival. Gain Mountain as a favored terrain type.
+
+
+## Level 6
+
+* Clinging Strength
+
+You may use a bonus action on your turn to give yourself or an ally within 5 feet of you the benefits of Longstrider and Spider Climb for 1 hour without any concentration requirement. Once you use this power, you cannot use it again until you finish a short or long rest.
+
+* Eternal Guardian
+
+You may use your Barrier of Stone feature a number of times equal to your Charisma modifier per short rest.
+
+
+## Level 10
+
+* The Mountain Wakes
+
+You may cast Ice Storm as a fourth level spell a number of times equal to your proficiency bonus per long rest.
+
+
+## Level 14
+
+* Icebound Soul
+
+Gain immunity to cold damage. The first time you hit an enemy with an attack on your turn, they must make a Constitution saving throw against your warlock spell DC or become blinded until the end of your next turn.
+
+
+
+# 59. - The Riftwalker
 
 Your patron is one of the rare beings who calls the void between worlds their home. They slip between the planes with ease and the knowledge you have gained from interacting with them allows you to harness lingering rift energies to your benefit within solasta. You might be sometimes filled with a longing for the distant realm of your patron, a desire to wander between dimensions for the rest of your days, or watch for signs of another Rift event, either to prevent or encourage.
 
@@ -2844,7 +3124,7 @@ Your control of rift portals has increased to the point than you can now grant t
 
 
 
-# 55. - The Soulblade
+# 60. - The Soulblade
 
 You have struck a bargain with a sentient weapon that you feed souls to in return for power.
 
@@ -2904,12 +3184,76 @@ You can use Soul Hex twice times per short rest now.
 
 
 
-# 56. - Vivisectionist
+# 61. - Vitriolist
 
-A vivisectionist studies bodies to better understand their function. Unlike a surgeon, a vivisectionist’s goals are not always related to healing, but rather to experimentation and knowledge with body parts.
+All Inventors use various forms of acids and other magical means to break down ingredients, creature parts or even objects into their base components for their experiments, Some Inventors became focused on the deconstruction process, especially when using acid in this function and have experimented with how it could be used in a far greater capacity when it comes to offensive and defensive capabilities.
 
 
 ## Level 3
+
+* Vitriolic Mixtures
+
+Starting at 3rd level, you gain the ability to use a Vitriolic Mixture of your own making:
+• Affliction: On a hit the creature takes 2d4 acid damage and 2d4 poison damage. The creature is also poisoned until the end of their next turn.
+• Corrosion: On a hit the creature takes 2d8 acid damage. The creature also gets the AC reduced by 2 until the end of their next turn.
+• Misery: On a hit the creature takes 2d8 acid damage which lingers on their skin dealing an additional 2d4 acid damage at the end of their next turn.
+• Viscosity: On a hit the creature takes 2d8 acid damage. The creature is also confused until the end of their next turn.
+All damage dice increase at 7th, 14th, and 18th levels.
+
+* Vitriolist Spells
+
+Learn and have always prepared:
+
+	I	Caustic Zap, Shield
+
+	II	Acid Arrow, Blindness
+
+	III	Protection from Energy, Stinking Cloud
+
+	IV	Blight, Stoneskin
+
+	V	Cloudkill, Contagion
+
+
+
+
+## Level 5
+
+* Vitriolic Infusion
+
+Starting at 5th level, your consistent exposure to acid has infused your body with Acid Resistance. Your exposure to acid has also granted you an affinity for it and you now add your proficiency bonus as extra damage to any dealt acid damage.
+
+
+## Level 9
+
+* Vitriolist Arsenal
+
+Starting at 9th level, you have learned how to break down your own magic to create additional Vitriolic Mixtures. As an action you can convert a spell slot into uses of your Vitriolic Mixture feature. You regain one use per spell slot level converted.
+You have learned to make your Vitriolic Mixture's so potent that they are able to bypass acid resistance and deal half damage to creatures with acid immunity. Additionally due to their increased potency each Mixture now also shocks the targets system removing their ability to use reactions until the start of their next turn.
+
+
+## Level 15
+
+* Vitriolist Paragon
+
+Starting at 15th level, you have mastered your Vitriolic Mixtures. Whenever a creature is affected by any of your Vitriolic Mixtures it must now also succeed a Wisdom Saving throw or it will become Paralyzed as your mixture slowly consumes it.
+
+
+
+# 62. - Vivisectionist
+
+A vivisectionist studies bodies to better understand their function. Unlike a surgeon, a vivisectionist's goals are not always related to healing, but rather to experimentation and knowledge with body parts.
+
+
+## Level 3
+
+* Emergency Surgery
+
+You can take an action to heal an ally within 5 feet for an amount equal to your medical accuracy dice + your Intelligence modifier. You may do this a number of times equal to your proficiency bonus. All uses recharge after a long rest.
+
+* Medical Accuracy
+
+Once per turn, you can deal an extra 1d6 damage to one creature you hit with a weapon attack if you have advantage on the attack roll. You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll. The damage increases to 2d6 at 7th level, 3d6 at 11th, 4d6 at 15th, and 5d6 at 19th level.
 
 * Vivisectionist Spells
 
@@ -2927,50 +3271,42 @@ Learn and have always prepared:
 
 
 
-* Medical Accuracy
-
-Once per turn, you can deal an extra 1d6 damage to one creature you hit with a weapon attack if you have advantage on the attack roll. You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll. The damage increases to 2d6 at 7th level, 3d6 at 11th, 4d6 at 15th, and 5d6 at 19th level.
-
-* Emergency Surgery
-
-You can take an action to heal an ally within 5 feet for an amount equal to your medical accuracy dice + your Intelligence modifier. You may do this a number of times equal to your proficiency bonus. All uses recharge after a long rest.
-
 
 ## Level 5
-
-* Extra Attack
-
-You gain an extra attack and can now attack up to 2 times in your turn.
 
 * Emergency Cure
 
 You can take a bonus action to use Lesser Restoration or Remove Curse on an ally within 5 feet. You may do this a number of times equal to your proficiency bonus. All uses recharge after a long rest.
 
+* Extra Attack
+
+You gain an extra attack and can now attack up to 2 times in your turn.
+
 
 ## Level 9
-
-* Stable Surgery
-
-When casting a healing spell your minimum healing dice roll is 2.
 
 * Organ Donation
 
 Regain one use of your Emergency Surgery and your Emergency Cure when you reduce a hostile creature to 0 hit points. You may do this once per short rest.
 
+* Stable Surgery
+
+When casting a healing spell your minimum healing dice roll is 2.
+
 
 ## Level 15
-
-* Master Emergency Surgery
-
-You can take a bonus action to heal an ally within 5 feet for an amount equal to your medical accuracy dice + your Intelligence modifier. You may do this a number of times equal to your proficiency bonus. All uses recharge after a long rest.
 
 * Master Emergency Cure
 
 You can take a free action to use Lesser Restoration or Remove Curse on an ally within 5 feet. You may do this a number of times equal to your proficiency bonus. All uses recharge after a long rest.
 
+* Master Emergency Surgery
+
+You can take a bonus action to heal an ally within 5 feet for an amount equal to your medical accuracy dice + your Intelligence modifier. You may do this a number of times equal to your proficiency bonus. All uses recharge after a long rest.
 
 
-# 57. - Way of Discordance
+
+# 63. - Way of Discordance
 
 While most monks seek enlightenment through contemplation and achieving inner peace, monks of the Way of Discordance on the other hand are focused on harnessing the chaotic energies of the universe. These mystical scholars of disharmony exploit the inner conflicts of their enemies by manipulating their Ki, devastating them with bursts of distorting energy.
 
@@ -3004,7 +3340,7 @@ Starting at 17th level, when a creature receives damage from your Discordance fe
 
 
 
-# 58. - Way of Distant Hand
+# 64. - Way of Distant Hand
 
 Practitioners of the Way of Distant Hand train to make arrows an extension of their hands. They are proficient in using bows and delivering Ki-empowered effects through arrows.
 
@@ -3017,6 +3353,18 @@ You can manipulate your enemy's Ki when you strike it with your arrows. Whenever
 • It must succeed on a Dexterity saving throw or be knocked prone.
 • It must succeed Strength saving throw or be pushed 10 ft away from you.
 • It must succeed on a Wisdom saving throw or have disadvantage on next attack until end of its next turn.
+
+* Distract
+
+Target must succeed Wisdom saving throw or have disadvantage on next attack until end of its next turn.
+
+* Knock Down
+
+Target must succeed Dexterity saving throw or be knocked prone.
+
+* Push Away
+
+Target must succeed Strength saving throw or be pushed 10 ft away from you.
 
 
 ## Level 6
@@ -3032,12 +3380,24 @@ Your bow attacks count as magical for the purpose of overcoming resistance and i
 
 ## Level 11
 
+* Distract
+
+Target must succeed on a Wisdom saving throw or have disadvantage on all attacks until end of its next turn.
+
 * Improved Distant Hand Technique
 
 You improve on your ability to manipulate Ki. All effects of Distant Hand Technique are improved. Whenever you hit a creature with one of your arrows you can spend 1 Ki to impose one of the following effects on that target:
 • It must succeed on a Dexterity saving throw or be knocked prone and have its movement set to zero for a turn.
 • It must succeed Strength saving throw or be pushed 20 ft away from you.
 • It must succeed on a Wisdom saving throw or have disadvantage on all attacks until end of its next turn.
+
+* Knock Down
+
+Target must succeed on a Dexterity saving throw or be knocked prone and have its movement set to zero for a turn.
+
+* Push Away
+
+Target must succeed on a Strength saving throw or be pushed 20 ft away from you.
 
 * Stunning Arrows
 
@@ -3052,7 +3412,7 @@ Your Wisdom score increases by 2, and your Wisdom score maximum becomes 22. Addi
 
 
 
-# 59. - Way of Dragon
+# 65. - Way of Dragon
 
 Practitioners of the Way of Dragon devote themselves to learning the powerful beasts, gaining draconic abilities.
 
@@ -3069,21 +3429,15 @@ You choose one type of dragon as your ancestor. The damage type associated with 
 
 * Reactive Hide
 
-Whenever you are about to receive damage from an enemy creature, you can use your reaction and pay 1 ki to gain resistance to all damage until the end of attacker’s turn. If the attacker uses melee attacks against you, they must also pass a Constitution saving throw each time they hit you, or receive a detrimental condition depending on your Dragon Ancestry feature.
-• Black Dragon: Acidified for 1 round.
-• Blue Dragon: Shocked for 1 round.
-• Gold Dragon: On Fire for 1 round.
-• Green Dragon: Poisoned for 1 round.
-• Silver Dragon: Slowed for 1 round.
-
-A creature affected by one of the detrimental conditions above must still pass a Constitution saving throw each time they hit you with a melee attack, but instead of receiving the same condition, they receive elemental damage equal to maximum values of 2x your martial arts dice. 
+Whenever you are about to receive damage from an enemy creature, you can use your reaction and pay 1 ki to gain resistance to all damage until the end of attacker's turn. If the attacker uses melee attacks against you, they must also pass a Constitution saving throw each time they hit you, or receive a detrimental condition depending on your Dragon Ancestry feature.
+A creature affected by one of the detrimental conditions must still pass a Constitution saving throw each time they hit you with a melee attack, but instead of receiving the same condition, they receive elemental damage equal to maximum values of 2x your martial arts dice. 
 
 
 ## Level 6
 
 * Elemental Breath
 
-You can use your bonus action to exhale elemental energy. The shape and damage type of your breath depend on your Dragon Ancestry feature. Each creature affected by your breath must pass a Dexterity saving throw or receive 3d6 damage (save for half). You can use this feature a number of times per long rest equal to your proficiency bonus.
+You can use your bonus action to exhale elemental energy. The shape and damage type of your breath depend on your Dragon Ancestry feature. Each creature affected by your breath must pass a Dexterity saving throw or receive 3d6 damage (save for half). You can use this feature a number of times per long rest equal to your proficiency bonus, and if you are out of uses, you can pay 2 ki instead. The damage is increased to 4d6 at 11th level, and 5d6 at 17th level.
 
 
 ## Level 11
@@ -3101,7 +3455,7 @@ You can use your bonus action to sprout a pair of wings, gaining flying speed eq
 
 
 
-# 60. - Way of Silhouette
+# 66. - Way of Silhouette
 
 Practitioners of the Way of Silhouette follow a tradition that values stealth and subterfuge. These monks serve as spies and assassins. Sometimes the members of a ninja monastery are family members, forming a clan sworn to secrecy about their arts and missions. Other monasteries are more like thieves' guilds, hiring out their services to nobles, rich merchants, or anyone else who can pay their fees. Regardless of their methods, the heads of these monasteries expect the unquestioning obedience of their students.
 
@@ -3143,7 +3497,7 @@ When a creature is about to hit you with an attack, you can pay 3 Ki and use you
 
 
 
-# 61. - Way of Tempest
+# 67. - Way of Tempest
 
 Monks of the Way of the Tempest push their bodies beyond its physical limitations by utilizing ki-manipulating techniques passed down by their masters and teachers. These martial artists effortlessly maneuver the battlefield, rushing from one enemy to the next and raining countless blows upon them.
 
@@ -3177,7 +3531,7 @@ Starting at 17th level, whenever you hit a creature with a monk weapon or unarme
 
 
 
-# 62. - Way of Weal and Woe
+# 68. - Way of Weal and Woe
 
 Monks of the Way of Weal and Woe focus on both prosperity and adversity to engage their enemies in battle.
 
@@ -3215,7 +3569,7 @@ After you make an attack roll with a monk weapon or a unarmed attack, and critic
 
 
 
-# 63. - Weapon Master
+# 69. - Weapon Master
 
 Weapon Masters are first-rate warriors who devoted all their time and energy into Mastery a single weapon type. They are extraordinarily adept at exploiting weaknesses and can cut through enemy lines with deadly efficiency.
 
@@ -3269,12 +3623,16 @@ Your Focused Strikes also grants you advantage on all damage rolls while attacki
 
 
 
-# 64. - Weaponsmith
+# 70. - Weaponsmith
 
 Weaponsmiths focus their studies on magical weapons and how to use them effectively.
 
 
 ## Level 3
+
+* Defending Blade
+
+Your experiments with weapons has borne you a Defending Blade companion. It is immune to poison, exhaustion, being charmed or surprised. In combat, the blade shares your initiative and takes its turn immediately after you. It can move and use reaction to impose disadvantage on the attack roll of the enemy that attacks ally within 1 cell of the blade, but it takes Dodge action on turn start, unless you use bonus action to command it. If you are incapacitated, the blade can take any action of its choice.
 
 * Inventive Weapon Use
 
@@ -3297,10 +3655,6 @@ Learn and have always prepared:
 	V	Mass Cure Wounds, Wall of Force
 
 
-
-* Defending Blade
-
-Your experiments with weapons has borne you a Defending Blade companion. It is immune to poison, exhaustion, being charmed or surprised. In combat, the blade shares your initiative and takes its turn immediately after you. It can move and use reaction to impose disadvantage on the attack roll of the enemy that attacks ally within 1 cell of the blade, but it takes Dodge action on turn start, unless you use bonus action to command it. If you are incapacitated, the blade can take any action of its choice.
 
 
 ## Level 5
@@ -3327,7 +3681,7 @@ Your Arcane Jolt and steel defender become more powerful:
 
 
 
-# 65. - Wildmaster
+# 71. - Wildmaster
 
 The Wildmaster archetype embodies a friendship between the civilized races and the beasts of the world. United in focus, spirit and ranger work as one to fight the monstrous foes that threaten civilization and the wilderness alike.
 
