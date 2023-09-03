@@ -403,14 +403,14 @@ Starting at 3rd level, you attune yourself to the blades you wield. Your attacks
 
 * Blade Mark
 
-Once during your turn, the first creature you hit with a dagger attack receives Blade Mark condition until the end of your next turn, unless the creature is already affected by that condition. When you attack a creature affected by Blade Mark, you consume the mark and roll that attack with advantage. If the attack hits, the creature takes extra damage equal to half your rogue level (rounded up).
+Once during your turn, the first creature you hit with a dagger attack receives Blade Mark condition until the end of your next turn, unless the creature is already affected by that condition. When you attack a creature affected by Blade Mark, you consume the mark and roll that attack with advantage. If you hit with a dagger attack, the creature takes extra damage equal to half your rogue level (rounded up).
 
 
 ## Level 9
 
 * Hail of Blades
 
-Starting at 9th level, whenever you attack a creature affected by Blade Mark using a dagger, you can use your reaction to summon a maelstrom of ethereal blades and hurl them at your enemies. Each creature within 15 feet of the target, including the target, must pass a Dexterity saving throw or receive force damage equal to your sneak attack damage and become affected by Blade Mark condition regardless of if they pass the saving throw or not. You can use this feature once per short rest. 
+Starting at 9th level, when you hit a creature affected by Blade Mark with a dagger attack, you can use your reaction to summon a maelstrom of ethereal blades and hurl them at your enemies. Each creature within 15 feet of the target, including the target, must pass a Dexterity saving throw or receive force damage equal to your sneak attack damage and become affected by Blade Mark condition regardless of if they pass the saving throw or not. You can use this feature once per short rest. 
 
 
 ## Level 13
@@ -2054,9 +2054,9 @@ Starting at 6th level, your devotion to the elemental calamity chosen at 3rd lev
 * Elemental Burst
 
 Starting at 10th level, you gain additional powers depending on the elemental calamity chosen at 3rd level.
-• Storm: While you are raging, you can target a 3x3 area within 60 feet and use your bonus action to call a bolt of lightning. On a failed Dexterity saving throw, each enemy creature within that area receives 3d10 lightning damage and becomes unable to use reactions for 1 round (save for half damage, save to prevent reaction loss). You can use this feature once per short rest. The damage increases to 4d10 at 15th level, and 5d10 at 20th level.
-• Blizzard: While you are raging, you can target a 3x3 area within 60 feet and use your bonus action to send a gust of freezing wind. On a failed Strength saving throw, each enemy creature within that area receives 3d8 cold damage and becomes prone (save for half damage, save to prevent becoming prone). You can use this feature once per short rest. The damage increases to 4d8 at 15th level, and 5d8 at 20th level.
-• Wildfire: While you are raging, you can target a 3x3 area within 60 feet and use your bonus action to hurl waves of intense heat. On a failed Dexterity saving throw, each enemy creature within that area receives 4d6 fire damage and becomes ignited (save for half damage, save to prevent being on fire). You can use this feature once per short rest. The damage increases to 5d6 at 15th level, and 6d6 at 20th level.
+• Storm: While you are raging, you can target a 3x3 area within 60 feet and use your bonus action to call a bolt of lightning. On a failed Dexterity saving throw, each enemy creature within that area receives 3d10 lightning damage and becomes unable to use reactions for 1 round (save for half damage, save to prevent reaction loss). You can use this feature once per short rest. The damage increases to 4d10 at 13th level, and 5d10 at 17th level.
+• Blizzard: While you are raging, you can target a 3x3 area within 60 feet and use your bonus action to send a gust of freezing wind. On a failed Strength saving throw, each enemy creature within that area receives 3d8 cold damage and becomes prone (save for half damage, save to prevent becoming prone). You can use this feature once per short rest. The damage increases to 4d8 at 13th level, and 5d8 at 17th level.
+• Wildfire: While you are raging, you can target a 3x3 area within 60 feet and use your bonus action to hurl waves of intense heat. On a failed Dexterity saving throw, each enemy creature within that area receives 4d6 fire damage and becomes ignited (save for half damage, save to prevent being on fire). You can use this feature once per short rest. The damage increases to 5d6 at 13th level, and 6d6 at 17th level.
 
 
 ## Level 14
@@ -2164,9 +2164,9 @@ Starting at 3rd level, you can dual-wield non-light melee weapons as well as add
 
 ## Level 6
 
-* Wrath and Fury
+* Furious Defense
 
-Starting at 6th level, while you are dual-wielding melee weapons, increase the damage category of each equipped weapon by 1 (d4 turns to d6, d6 turns to d8, etc).
+Starting at 6th level, while you are raging, whenever you roll a Dexterity saving throw, you can use your Strength saving throw instead. You gain +2 AC while you are raging and dual-wielding two melee weapons.
 
 
 ## Level 10
@@ -2178,9 +2178,9 @@ Starting at 10th level, while you are raging, whenever you hit a creature with a
 
 ## Level 14
 
-* Furious Defense
+* Wrath and Fury
 
-Starting at 14th level, while you are raging, whenever you roll a Dexterity saving throw, you can use your Strength saving throw instead. You gain +2 AC while you are raging and dual-wielding two melee weapons.
+Starting at 14th level, while you are dual-wielding melee weapons, increase the damage category of each equipped weapon by 1 (d4 turns to d6, d6 turns to d8, etc). Whenever you use your Reckless Attack feature, you gain temporary hit points equal to half your barbarian level (rounded up).
 
 
 
@@ -3156,31 +3156,31 @@ Your main weapon single handed attacks count as magical and you use your spell c
 
 * Soul Hex
 
-You can curse one creature you can see within 30 ft. While in effect:
+You can curse one creature you can see within 30 ft of you for one minute. While in effect:
 • You add your proficiency bonus to damage against the cursed creature.
 • Your critical threat range increases by 1 against the cursed creature.
-• You gain hp equal to your warlock level + your Charisma modifier when the cursed creature dies.
+• You regain hit points equal to your warlock level + your Charisma modifier when the cursed creature dies.
 
 
 ## Level 6
 
 * Spiritual Pact Weapon
 
-You can summon forth a spiritual form of a weapon from your pact as a free action. As a bonus action, you can direct the weapon as desired to attack your foes. The weapon moves up to 20ft each time before striking.
+You can summon forth a spiritual form of a weapon, for one minute, from your pact as a free action. As a bonus action, you can direct the weapon as desired to attack your foes. The weapon moves up to 20ft each time before striking. The weapon deals 1d8 + Charisma force damage on hit. This damage increases to 2d8 on level 10, and 3d8 on level 14.
 
 
 ## Level 10
 
 * Soul Shield
 
-You can use the power of souls to defend yourself. As a reaction, you can grant +5 to your armor class until the start of your next turn.
+You can use the power of souls to defend yourself. As a reaction, you can gain +5 to your armor class until the start of your next turn. You can use this feature once per short rest.
 
 
 ## Level 14
 
 * Master Hex
 
-You can use Soul Hex twice times per short rest now.
+You can use Soul Hex twice per short rest now and you can use a bonus action to apply the hex to another creature within 30 feet of you if the original target was slain.
 
 
 
@@ -3481,6 +3481,10 @@ Cloak of Silhouettes now works in dim light and magical darkness in addition to 
 
 You can teleport as a bonus action up to 30 ft to an unoccupied space you can see. You can use this power a number of times per long rest equal to your proficiency bonus.
 
+* Strike the Vitals
+
+Once per turn, you can deal extra damage equal to your martial arts die if you hit a creature with an attack that had advantage on the attack roll. You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll. You must use an unarmed attack or a monk weapon. This damage increases by one additional martial arts die on levels 11 and 17.
+
 
 ## Level 11
 
@@ -3630,15 +3634,15 @@ Weaponsmiths focus their studies on magical weapons and how to use them effectiv
 
 ## Level 3
 
-* Defending Blade
-
-Your experiments with weapons has borne you a Defending Blade companion. It is immune to poison, exhaustion, being charmed or surprised. In combat, the blade shares your initiative and takes its turn immediately after you. It can move and use reaction to impose disadvantage on the attack roll of the enemy that attacks ally within 1 cell of the blade, but it takes Dodge action on turn start, unless you use bonus action to command it. If you are incapacitated, the blade can take any action of its choice.
-
 * Inventive Weapon Use
 
 After experimenting on weapons you learned that you can use your smarts to handle them:
 • You became proficient with all martial weapons
 • You can use Intelligence for attack and damage rolls with magic weapons.
+
+* Steel Defender
+
+Your experiments with weapons has borne you a Steel Defender companion. It is immune to poison, exhaustion, being charmed or surprised. In combat, the blade shares your initiative and takes its turn immediately after you. It can move and use reaction to impose disadvantage on the attack roll of the enemy that attacks ally within 1 cell of the defender, but it takes Dodge action on turn start, unless you use bonus action to command it. If you are incapacitated, the defender can take any action of its choice.
 
 * Weaponsmith Spells
 
