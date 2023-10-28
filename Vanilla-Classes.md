@@ -179,7 +179,7 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 * Primal Champion
 
-At 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4.
+Starting at 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4.
 
 
 
@@ -807,10 +807,6 @@ Starting at the 4th level, you can use your reaction when you fall to reduce any
 * Extra Attack
 
 You can attack twice, rather than once, when you use the attack or shove actions.
-
-* Stunning Strike
-
-Starting at the 5th level, you can interfere with the flow of Ki in an opponent's body. When you hit another creature with a melee weapon attack, you can spend 1 Ki point to attempt a stunning strike. The target must succeed on a constitution saving throw or be stunned until the end of your next turn.
 
 
 ## Level 6
@@ -1687,10 +1683,6 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 
 ## Level 16
-
-* Ability Score Choice
-
-Choose between increasing your ability scores or gaining a bonus feat.
 
 * Ability Score Choice
 
