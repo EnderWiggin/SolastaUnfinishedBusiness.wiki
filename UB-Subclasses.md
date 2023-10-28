@@ -983,7 +983,7 @@ As an action you shout and provoke all hostile creatures within 30ft of you. Eac
 
 * Aegis Assault
 
-When using a shield to attack an enemy, you can push them back or knock them prone.
+When using a shield to attack an enemy, you can knock them prone.
 
 * Shield Mastery
 
@@ -2836,7 +2836,7 @@ During the first round of combat, you roll all attack rolls with advantage. In a
 
 * Seize the Chance
 
-Starting at 9th level, when an enemy fails a saving throw and it is not your turn, you can use you reaction to make an attack against it. A sneak attack can be triggered here even if already used on this turn.
+Starting at 9th level, when an enemy first fails a saving throw and it is not your turn, you can use your reaction to make an attack of opportunity against it.
 
 
 ### Level 13
