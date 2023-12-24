@@ -10,39 +10,39 @@ Fire a blast of focused air at your target.
 
 You extend your hand and trace a sigil of warding in the air. Until the end of your next turn, you have resistance against bludgeoning, piercing, and slashing damage dealt by weapon attacks.
 
-# 4. - Booming Blade (M,S) level 0 Evocation
-
-Make a melee attack with a weapon. On a hit, the target suffers the attack's normal effects, and then becomes sheathed in booming energy until the start of your next turn. If the target willingly moves 5 feet or more before then, the target takes 1d8 thunder damage, and the spell ends.
-At 5th level, the melee attack and the damage the target takes for moving deals extra 1d8 thunder damage. Both damage rolls increase by 1d8 at 11th and 17th levels.
-
-# 5. - Burning Blade (M,S) level 0 Evocation
+# 4. - Burning Blade (M,S) level 0 Evocation
 
 Select one creature within melee range of you and a different creature that you can see within 5 ft of main target. You make a melee attack with current weapon against first creature. On a hit, the target suffers the weapon attack's normal effects, and flames leap to second target, dealing fire damage equal to your spellcasting ability modifier.
 At 5th level, the melee attack deals extra 1d8 fire damage to the target on a hit, and the fire damage to the second creature increases to 1d8 + your spellcasting ability modifier. Both damage rolls increase by 1d8 at 11th and 17th levels.
 
-# 6. - Burst of Radiance (V) level 0 Evocation
+# 5. - Burst of Radiance (V) level 0 Evocation
 
 Create a brilliant flash of shimmering light, damaging all enemies around you.
 
-# 7. - Enduring Sting (V,S) level 0 Necromancy
+# 6. - Enduring Sting (V,S) level 0 Necromancy
 
 You sap the vitality of one creature you can see in range. The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.
 
-# 8. - Ethereal Knell (V,S) level 0 Necromancy
+# 7. - Ethereal Knell (V,S) level 0 Necromancy
 
 You point at one creature you can see within range, and the sound of a dolorous bell fills the air around it for a moment. The target must succeed on a Wisdom saving throw or take 1d8 necrotic damage. If the target is missing any of its hit points, it instead takes 1d12 necrotic damage.
 
-# 9. - Illuminating Sphere (V,S) level 0 Enchantment
+# 8. - Illuminating Sphere (V,S) level 0 Enchantment
 
 Causes light sources such as torches and mana lamps in the area of effect to light up.
 
-# 10. - Mind Spike (S) level 0 Enchantment
+# 9. - Mind Spike (V) level 0 Enchantment
 
 You drive a disorienting spike of psychic energy into the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.
 
-# 11. - Minor Lifesteal (V,S) level 0 Necromancy
+# 10. - Minor Lifesteal (V,S) level 0 Necromancy
 
 You drain life energy from a hostile creature that you can see within 30 feet. Deal 1d8 necrotic damage to target on hit and heal for half the damage dealt. This spell has no effect on undead and constructs. The damage gains an additional die at levels 5th, 11th and 17th.
+
+# 11. - Resonating Blade (M,S) level 0 Evocation
+
+Make a melee attack with a weapon. On a hit, the target suffers the attack's normal effects, and then becomes sheathed in booming energy until the start of your next turn. If the target willingly moves 5 feet or more before then, the target takes 1d8 thunder damage, and the spell ends.
+At 5th level, the melee attack and the damage the target takes for moving deals extra 1d8 thunder damage. Both damage rolls increase by 1d8 at 11th and 17th levels.
 
 # 12. - Sound Burst (V,S) level 0 Evocation
 
@@ -135,7 +135,7 @@ On your next hit your weapon rings with thunder and the attack deals an extra 2d
 
 # 33. - Vile Brew (V,S) level 1 Evocation [Concentration]
 
-A stream of acid emanates from you in a line 30 feet long and 5 feet wide in a direction you choose. Each creature in the line must succeed on a Dexterity saving throw or be covered in acid for the spell’s duration or until a creature uses its action to scrape or wash the acid off itself or another creature. A creature covered in the acid takes 2d4 acid damage at start of each of its turns. When you cast this spell using a spell slot 2nd level or higher, the damage increases by 2d4 for each slot level above 1st.
+A stream of acid emanates from you in a line 30 feet long and 5 feet wide in a direction you choose. Each creature in the line must succeed on a Dexterity saving throw or be covered in acid for the spell's duration or until a creature uses its action to scrape or wash the acid off itself or another creature. A creature covered in the acid takes 2d4 acid damage at start of each of its turns. When you cast this spell using a spell slot 2nd level or higher, the damage increases by 2d4 for each slot level above 1st.
 
 # 34. - Void's Grasp (V,S) level 1 Evocation
 
@@ -209,7 +209,7 @@ You teleport yourself to an unoccupied space you can see within range. Immediate
 
 # 50. - Corrupting Bolt (V,S) level 3 Necromancy
 
-You can fire a pulse of necrotic energy that causes a creature's body to begin to wither and decay. Make a ranged attack against a creature. On a hit, the target takes 4d8 necrotic damage and must succeed a Constitution saving throw. On a failed saving throw, that creature suffers vulnerability to the next damage roll against it until the end of your next turn as its body is corrupted by necrotic magic. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.
+You can fire a pulse of necrotic energy that causes a creature's body to begin to wither and decay. Make a ranged attack against a creature. On a hit, the target takes 4d8 necrotic damage and must succeed a Constitution saving throw. On a failed saving throw, the next time you or an ally of yours hits the corrupted creature with an attack before the end of your next turn, the creature has vulnerability to all of that attack's damage, and then the corruption ends. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.
 
 # 51. - Crusader's Mantle (V) level 3 Evocation [Concentration]
 
