@@ -92,6 +92,10 @@ All Reavers undergo a ritual that involves drinking tainted blood of a dragon, p
 
 ### Level 3
 
+* Draconic Resilience
+
+Your hit point maximum increases by 3, and increases by 1 whenever you gain a level in this class.
+
 * Voracious Fury
 
 Starting at 3rd level, you can channel your inner corruption into your melee weapon strikes. While you're raging, the first creature you hit on each of your turns with a melee weapon attack takes extra necrotic damage equal to your proficiency bonus and you regain an equal amount of hit points. Additionally, both extra damage and healing of this feature are increased by the same amount when you are below half your maximum hit points or when you critically hit a creature. These bonuses stack.
@@ -101,7 +105,7 @@ Starting at 3rd level, you can channel your inner corruption into your melee wea
 
 * Profane Vitality
 
-Starting at 6th level, you gain resistance to necrotic and poison damage. In addition, your maximum hit points are increased by an amount equal to your barbarian level.
+Starting at 6th level, you gain resistance to necrotic and poison damage.
 
 
 ### Level 10
@@ -144,16 +148,16 @@ Starting at 6th level, while you are raging, whenever you roll a Dexterity savin
 
 ### Level 10
 
-* Unbridled Ferocity
+* Wrath and Fury
 
-Starting at 10th level, while you are raging, whenever you hit a creature with a melee weapon attack and don't deal a critical hit, you increase your critical threat range by 1. This effect stacks. Once you deal a critical strike, the bonus resets to 0.
+Starting at 10th level, while you are dual-wielding melee weapons, increase the damage category of each equipped weapon by 1 (d4 turns to d6, d6 turns to d8, etc). Whenever you use your Reckless Attack feature, you gain temporary hit points equal to half your barbarian level (rounded up).
 
 
 ### Level 14
 
-* Wrath and Fury
+* Unbridled Ferocity
 
-Starting at 14th level, while you are dual-wielding melee weapons, increase the damage category of each equipped weapon by 1 (d4 turns to d6, d6 turns to d8, etc). Whenever you use your Reckless Attack feature, you gain temporary hit points equal to half your barbarian level (rounded up).
+Starting at 14th level, while you are raging, whenever you hit a creature with a melee weapon attack and don't deal a critical hit, you increase your critical threat range by 1. This effect stacks. Once you deal a critical strike, the bonus resets to 0.
 
 
 
@@ -483,7 +487,7 @@ Defilers worship patrons of death, corruption, and blight, seeking power and cor
 
 * Bonus Cantrip
 
-Gain the bonus cantrips Ray of Frost and Wrack.
+Learn Wrack cantrip.
 
 * Expanded Spells
 
@@ -492,7 +496,7 @@ Gain the bonus cantrips Ray of Frost and Wrack.
 
 	II	Blindness, Ray of Enfeeblement
 
-	III	Bestow Curse, Fear
+	III	Corrupting Bolt, Fear
 
 	IV	Blight, Phantasmal Killer
 
@@ -502,28 +506,24 @@ Gain the bonus cantrips Ray of Frost and Wrack.
 
 * Insidious Death Magic
 
-Creatures you deal necrotic damage to through spells, abilities, or weapons can not heal for a number of turns equal to half your cleric level (rounded up), or 1 minute if a Divine Strike.
+Creatures you deal necrotic damage to through spells, abilities, or weapons can not receive healing until the end of your next turn.
 
 
 ### Level 2
 
 * Channel Divinity: Defile Life
 
-Unleash a wave of necrotic energy around you. Each non undead creature in a 15' radius must make a Constitution saving throw. Creatures take 2d6 + your class level necrotic damage on a failed saving throw, or half that amount on a successful one.
+Unleash a wave of necrotic energy around you. Each non-undead hostile creature in a 30-foot radius must make a Constitution saving throw. Affected creatures take 2d10 + cleric level necrotic damage on a failed saving throw, or half that amount on a successful one.
 
 
 ### Level 6
 
-* Channel Divinity: Mark for Death
+* Beacon of Corruption
 
-Mark an enemy for death for one minute. They gain vulnerability to necrotic damage and must make a Charisma saving throw to negate it.
+You gain resistance to necrotic damage and necrotic damage dealt by your spells and features ignores resistance to necrotic damage.
 
 
 ### Level 8
-
-* Divine Resistance
-
-You have resistance to Necrotic damage.
 
 * Divine Strike
 
@@ -537,18 +537,11 @@ Once per turn, deal 1d8 necrotic damage on weapon attacks. This damage increases
 You attempt to request the help of your deity, with a success chance of 1% per cleric level.
 
 
-### Level 14
-
-* Divine Immunity
-
-You have immunity to Necrotic damage.
-
-
 ### Level 17
 
 * Dying Light
 
-Learn Circle of Death and Finger of Death spells and add them to the list of spells known. You always have these spells prepared, they do not count towards your prepared spells limit and are treated as cleric spells for you. In addition, necrotic damage dealt by your spells and features ignores resistance to necrotic damage.
+You learn Circle of Death and Finger of Death spells and it is added to the list of spells known. They are always prepared, don't count towards your prepared spells limit, and are treated as cleric spells for you. Whenever you deal necrotic damage, you can deal maximum damage instead of rolling. You can use this feature once per long rest.
 
 
 
@@ -775,26 +768,26 @@ Circle of the Forest Guardian Druids are sworn to protect the forests and all th
 
 * Bark Ward
 
-You gain the ability to impersonate a Bark Ward to protect you. As a bonus action, you can gain 4 temporary hit points for each level you have in this class. You can use this power a number of times a day equal to your proficiency bonus.
+You can use your bonus action and expend an use of your Wild Shape feature to cover yourself with regenerating bark. While the bark is active, you gain 4 temporary hit points at the start of each of your turn, including the turn when you used this feature. The temporary hit points are increased to 6 at 6th level, and the power is improved at 10th. The bark lasts for one minute, or until you become incapacitated. 
 
 * Expanded Spells
 
 
-	I	Shield, Fog Cloud
+	I	Entangling Strike, Shield
 
-	II	Blur, Flame Blade
+	II	Lesser Restoration, Spike Growth
 
 	III	Protection from Energy, Dispel Magic
 
-	IV	Fire Shield, Death Ward
+	IV	Aura of Vivacity, Freedom of Movement
 
-	V	Hold Monster, Greater Restoration
+	V	Greater Restoration, Hold Monster
 
 
 
-* Sylvan Durability
+* Sylvan Magic
 
-Forest Guardians naturally gain the resilience of a mighty oak. At 2nd level, your hit point maximum increases by 2 and increases by 1 whenever you gain a level in this class.
+Your non-two-handed weapon attacks count as magical and you use your spell casting modifier for your attack and damage rolls. If you have the Two Weapon fighting style, these changes also apply to your offhand attack.
 
 
 ### Level 6
@@ -812,14 +805,14 @@ You gain an extra attack and can now attack up to 2 times in your turn.
 
 * Improved Bark Ward
 
-Your Bark Ward now grows thorns, which damages melee attackers. Enemies who successfully hit you with a melee attack suffer 2d8 piercing damage.
+You can use your bonus action and expend an use of your Wild Shape feature to cover yourself with regenerating bark. While the bark is active, you gain 8 temporary hit points at the start of each of your turn, including the turn when you used this feature. The temporary hit points are increased to 10 at 14th level. In addition, you have poison immunity while Bark Ward is active, and whenever a creature damages you with a melee weapon attack while within 5ft of you and while you have any temporary hit points, the creature receives 2d8 piercing damage. The improved bark lasts for one minute, or until you become incapacitated.
 
 
 ### Level 14
 
-* Superior Bark Ward
+* Nature's Guardian
 
-Your Bark Ward ability now reflects 3d8 piercing damage onto melee attackers. Additionally, Bark Ward now grants you immunity to poison while it's active.
+When you activate Bark Ward, and on subsequent start of each of your turns while your Bark Ward is active, all allies that you can see within 15 feet of you also receive the same amount of temporary hit points from it as you do.
 
 
 
@@ -1232,7 +1225,6 @@ Weapon Masters are first-rate warriors who devoted all their time and energy int
 * Focused Strikes
 
 You can use your bonus action to gain advantage on all attacks with your specialized weapon until the end of your turn. You can use this feature three times per long rest.
-Starting at 10th level, when you roll initiative and have no uses of Focused Strikes remaining, you regain one use.
 
 * Improved Critical
 
@@ -1254,7 +1246,7 @@ Once during your turn, you are able to make one additional weapon attack as a pa
 
 * Battle Stance
 
-After a battle starts, gain temporary hit points equal to your weapon master level + proficiency bonus + Constitution modifier if you have your specialized weapon equipped.
+Whenever you roll initiative, you gain temporary hit points equal to your weapon master level + Constitution modifier and regain one usage of your Focused Strikes feature if you have your specialized weapon equipped.
 
 
 ### Level 15
@@ -1672,7 +1664,7 @@ Starting at 6th level, when a creature receives damage from your Discordance fea
 
 * Burst of Disharmony
 
-You can spend 2 Ki and use your bonus action to cause an eruption of accumulated negative energy, dealing 3d6 necrotic damage in a 3x3 cell area to enemy creatures that fail Constitution saving throw (DC 8 + proficiency bonus + Wisdom modifier, save for half) and applying one instance of Discordance condition to each affected creature regardless of if they pass the saving throw or not. For every extra Ki points you expend, you increase the damage by an extra 1d6, up to a total cost equal to half your monk level (rounded up).
+You can spend 2 Ki and use your bonus action to cause an eruption of accumulated negative energy, dealing 3d6 necrotic damage in a 3x3 cell area to enemy creatures that fail Dexterity saving throw (DC 8 + proficiency bonus + Wisdom modifier, save for half) and applying one instance of Discordance condition to each affected creature regardless of if they pass the saving throw or not. For every extra Ki points you expend, you increase the damage by an extra 1d6, up to a total cost equal to half your monk level (rounded up).
 
 * Entropic Strikes
 
@@ -1702,17 +1694,16 @@ You have resistance to the damage type associated with your draconic ancestry.
 
 You choose one type of dragon as your ancestor. The damage type associated with your choice is used by the features you gain later.
 
-* Reactive Skin
+* Elemental Breath
 
-Whenever you are about to receive damage from an enemy creature, you can use your reaction and pay 1 Ki to gain resistance to all damage until the end of attacker's turn. If the attacker uses melee attacks against you, they must also pass a Constitution saving throw each time they hit you, or receive a detrimental condition depending on your Dragon Ancestry feature.
-A creature affected by one of the detrimental conditions must still pass a Constitution saving throw each time they hit you with a melee attack, but instead of receiving the same condition, they receive elemental damage equal to 2x your martial arts die. 
+Once during your turn, you can forgo one of your main action attacks to exhale elemental energy. The shape and damage type of your breath depend on your Dragon Ancestry feature. Each creature affected by your breath must pass a Dexterity saving throw or receive three martial arts dice as damage type of your Dragon Ancestry feature (save for half). You can use this feature a number of times per long rest equal to your proficiency bonus, and you can spend 2 ki instead if you are out of uses.
 
 
 ### Level 6
 
-* Elemental Breath
+* Reactive Skin
 
-You can use your bonus action to exhale elemental energy. The shape and damage type of your breath depend on your Dragon Ancestry feature. Each creature affected by your breath must pass a Dexterity saving throw or receive 3d6 damage (save for half). You can use this feature a number of times per long rest equal to your proficiency bonus, and if you are out of uses, you can pay 2 Ki instead. The damage is increased to 4d6 at 11th level, and 5d6 at 17th level.
+Whenever you are about to receive damage from an enemy creature, you can use your reaction and pay 1 Ki to gain resistance to all damage until the end of attacker's turn. If the attacker uses melee attacks against you, they receive one martial arts die as damage type of your Dragon Ancestry feature each time they hit you.
 
 
 ### Level 11
@@ -1806,7 +1797,7 @@ Starting at 11th level, after using your attack action, you can spend 3 Ki to us
 
 * Eye of the Storm
 
-Starting at 17th level, whenever you hit a creature with a monk weapon or unarmed attack, you mark that creature for 1 minute. You can use your action and pay 3 Ki to consume the mark on each creature and force a Dexterity saving throw on them (DC 8 + proficiency bonus + Wisdom modifier). On a failed saving throw, each creature receives 5d10 lightning damage, half if saved, and becomes staggered, having disadvantage on all attacks and ability checks until the end of your next turn.
+Starting at 17th level, whenever you hit a creature with a monk weapon or unarmed attack, you mark that creature for 1 minute. You can use your action and pay 3 Ki to consume the mark on each creature and force a Dexterity saving throw on them (DC 8 + proficiency bonus + Wisdom modifier). On a failed saving throw, each creature receives 4d10 lightning damage, half if saved, and becomes staggered, having disadvantage on all attacks and ability checks until the end of your next turn.
 
 
 
@@ -2668,7 +2659,7 @@ Starting at 9th level, whenever you deal sneak attack damage to a creature, that
 
 * Arcane Backlash
 
-Starting at 13th level, learn Counterspell if you haven't done so already. Whenever you successfully interrupt a spell using it, deal your sneak attack as force damage to that creature. Additionally, once per short rest, you cast Counterspell at it highest level without expending a spell slot.
+Starting at 13th level, learn Counterspell if you haven't done so already. Whenever you successfully interrupt a spell using it, deal your sneak attack as force damage to that creature. Additionally, once per long rest, you cast Counterspell at it highest level without expending a spell slot.
 
 * Counterspell
 
@@ -2686,9 +2677,7 @@ Interrupt an enemy's spellcasting.
 
 * Essence Thief
 
-Starting at 17th level, you gain the following benefits:
-• You can steal essence from one creature and use it to harm another. During your turn, when you deal sneak attack damage to a creature, you can target any other creature within 30 feet of you as a free action, dealing half your sneak attack dice (rounded down) as force damage and applying Distracting Ambush condition to that creature.
-• You gain one additional slot of your highest caster level.
+Starting at 17th level, you can steal essence from one creature and use it to harm another. During your turn, when you deal sneak attack damage to a creature, you can target any other creature within 30 feet of you as a free action, dealing half your sneak attack dice (rounded down) as force damage and applying Distracting Ambush condition to that creature.
 
 
 
@@ -2828,10 +2817,6 @@ Once per turn, when you hit a creature with a ranged weapon attack, that creatur
 
 As a free action, you can make your next ranged weapon attack result in a guaranteed critical hit if it hits a creature. You can use this feature once per short rest. 
 
-* Killing Spree
-
-Once during your turn, when you reduce a creature to 0 hit points, you gain an extra attack as a part of your main action and reset the usage of your Sniper's Aim feature.
-
 
 ### Level 13
 
@@ -2842,9 +2827,9 @@ If you miss with a ranged weapon attack roll, you can roll it again with advanta
 
 ### Level 17
 
-* Perfect Shot
+* Killing Spree
 
-You reroll any 1s or 2s when rolling for damage. You must keep the second roll.
+Once during your turn, when you reduce a creature to 0 hit points, you gain an extra attack as a part of your main action and reset the usage of your Sniper's Aim feature.
 
 
 
@@ -2871,7 +2856,7 @@ Starting at 9th level, whenever you reduce a creature to 0 hit points, or whenev
 
 * Cloak of Shadows
 
-Starting at 13th level, you can use your bonus action to become invisible for 1 minute. You can use this feature once per short rest.
+Starting at 13th level, you can use your bonus action to become invisible for 1 minute.  You can use this feature a number of times per long rest equal to your Dexterity modifier.
 
 
 ### Level 17
@@ -3009,13 +2994,16 @@ Your non two-handed weapon attacks count as magical and you use your spell casti
 
 
 
-* Mana Shield
-
-You can use your bonus action to gain temporary hit points equal to your sorcerer level + Charisma modifier for one minute, a number of times per long rest equal to your proficiency bonus. Starting from 2nd level, if you are out of uses, you can spend two sorcery points instead.
-
 * Martial Training
 
 You gain proficiency with light armor, medium armor, and martial weapons.
+
+
+### Level 2
+
+* Mana Shield
+
+You can use your bonus action to gain temporary hit points equal to your sorcerer level + Charisma modifier for one minute, a number of times per long rest equal to your proficiency bonus. If you are out of uses, you can spend two sorcery points instead.
 
 
 ### Level 6
