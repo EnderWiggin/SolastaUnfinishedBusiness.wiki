@@ -720,6 +720,13 @@ On a failed WIS saving throw, restrains a creature and inflicts force damage eac
   At level 14 or above, can be used twice per short rest and the damage is increased by an additional +2d6.
 
 
+### Level 17
+
+* Final Word
+
+Whenever you break the spellcasting concentration of an enemy, that enemy becomes silenced until the end of your next turn.
+
+
 ### Level 20
 
 * Improved Divine Intervention
@@ -859,6 +866,13 @@ Once, on each of your turns when you hit a creature with a weapon attack, you ca
 * Divine Intervention
 
 You attempt to request the help of your deity, with a success chance of 1% per cleric level.
+
+
+### Level 17
+
+* Fortune Favors The Bold
+
+Whenever you use your Channel Divinity: Strike of Chaos feature, you randomly gain one of the following effects for 1 minute: nothing, disadvantage on next attack roll, advantage on the next attack roll, temporary hit points equal to cleric level, +4d8 psychic damage on the next attack roll that hits, effects of Mirror Image spell.
 
 
 ### Level 20
@@ -1027,175 +1041,6 @@ You have resistance to fire and radiant damage, and you bypass fire and radiant 
 * Improved Divine Intervention
 
 You attempt to request the help of your deity, with a 100% chance of success.
-
-
-
-## 11. Defiler
-
-Defilers worship patrons of death, corruption, and blight, seeking power and corruption for their own ends: to please their gods, or for more selfish reasons.
-
-
-### Level 1
-
-* Bonus Cantrip
-
-Gain the bonus cantrips Ray of Frost and Wrack.
-
-* Expanded Spells
-
-
-	I	False Life, Inflict Wounds
-
-	II	Blindness, Ray of Enfeeblement
-
-	III	Bestow Curse, Fear
-
-	IV	Blight, Phantasmal Killer
-
-	V	Cloudkill, Contagion
-
-
-
-* Insidious Death Magic
-
-Creatures you deal necrotic damage to through spells, abilities, or weapons can not heal for a number of turns equal to half your cleric level (rounded up), or 1 minute if a Divine Strike.
-
-
-### Level 2
-
-* Channel Divinity: Defile Life
-
-Unleash a wave of necrotic energy around you. Each non undead creature in a 15' radius must make a Constitution saving throw. Creatures take 2d6 + your class level necrotic damage on a failed saving throw, or half that amount on a successful one.
-
-
-### Level 6
-
-* Channel Divinity: Mark for Death
-
-Mark an enemy for death for one minute. They gain vulnerability to necrotic damage and must make a Charisma saving throw to negate it.
-
-
-### Level 8
-
-* Divine Resistance
-
-You have resistance to Necrotic damage.
-
-* Divine Strike
-
-Once per turn, deal 1d8 necrotic damage on weapon attacks. This damage increases to 2d8 at 14th level.
-
-
-### Level 10
-
-* Divine Intervention
-
-You attempt to request the help of your deity, with a success chance of 1% per cleric level.
-
-
-### Level 14
-
-* Divine Immunity
-
-You have immunity to Necrotic damage.
-
-
-### Level 17
-
-* Dying Light
-
-Learn Circle of Death and Finger of Death spells and add them to the list of spells known. You always have these spells prepared, they do not count towards your prepared spells limit and are treated as cleric spells for you. In addition, necrotic damage dealt by your spells and features ignores resistance to necrotic damage.
-
-
-
-## 12. Smith
-
-Holy smiths who channel their faith through steel and forges. Reinforcing allied armor and heavily armoring themselves.
-
-
-### Level 1
-
-* Expanded Spells
-
-
-	I	Identify, Searing Smite
-
-	II	Heat Metal, Magic Weapon
-
-	III	Protection from Energy, Elemental Weapon
-
-	IV	Wall of Fire, Stoneskin
-
-	V	Flame Strike, Hold Monster
-
-
-
-* Heavy Armor Proficient
-
-Gain proficiency in heavy armor.
-
-* Reinforce Armor
-
-Once per short rest, you may reinforce a non magical piece of armor or shield. The reinforced object gains an additional +1 AC.
-
-* Smithing Tools Proficient
-
-Gain proficiency in smith tools.
-
-
-### Level 2
-
-* Channel Divinity: Adamant Benediction
-
-Using an action, bolster the armor of allies in a 30ft radius. Their armor gains the Strength of adamantine armor, gaining immunity to critical for 1 minute.
-
-
-### Level 6
-
-* Forge Mastery
-
-Gain fire resistance and while wearing armor gain +1 AC.
-
-* Reinforce Armor
-
-Once per short rest, you may reinforce a non magical piece of armor or shield. The reinforced object gains an additional +2 AC.
-
-
-### Level 8
-
-* Divine Strike
-
-Once per turn, deal +1d8 fire damage on weapon attacks. This damage increases to 2d8 at 14th level.
-
-
-### Level 10
-
-* Divine Intervention
-
-You attempt to request the help of your deity, with a success chance of 1% per cleric level.
-
-
-### Level 11
-
-* Reinforce Armor
-
-Once per short rest, you may reinforce a non magical piece of armor or shield. The reinforced object gains an additional +3 AC.
-
-
-### Level 16
-
-* Reinforce Armor
-
-Once per short rest, you may reinforce a non magical piece of armor or shield. The reinforced object gains an additional +4 AC.
-
-
-### Level 17
-
-* Blessed Metal
-
-Your blessed affinity with fire and metal becomes more powerful. While wearing armor, you gain the following benefits:
-• You gain immunity to fire damage.
-• You have resistance to bludgeoning, piercing, and slashing damage from non magical attacks.
 
 
 
