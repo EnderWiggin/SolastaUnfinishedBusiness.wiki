@@ -2,17 +2,17 @@
 
 You have blind sight with a range of 10 ft. Within that range, you can effectively see anything that isn't behind total cover, even if you're blinded or in darkness. Moreover, you can see an invisible creature within that range, unless the creature successfully hides from you.
 
-# 2. - Crippling
+# 2. - Classical Swordplay
+
+While wielding a melee one-handed or versatile weapon and no other weapon or shield, you gain a +1 bonus to your attack rolls with the weapon and a +1 to your Armor Class.
+
+# 3. - Crippling
 
 Upon hitting with a melee attack, you can reduce the speed of your opponents by 10 ft and reduce their armor class by 1 for 2 turns.
 
-# 3. - Executioner
+# 4. - Executioner
 
 You add your proficiency bonus to damage against creatures that are blinded, frightened, restrained, incapacitated, paralyzed, prone or stunned.
-
-# 4. - Hand-and-a-Half
-
-You gain +1 to AC, +1 to hit, and +1 to damage rolls when you use a versatile weapon in two hands.
 
 # 5. - Lunger
 
@@ -58,9 +58,5 @@ You are skilled in the use of a torch in battle. Once per turn, as a bonus actio
 # 14. - Warden
 
 When a creature you can see hits a target, other than you, within 5 feet of you with an attack, you can use your reaction to reduce the damage the target takes by 1d10 + your proficiency bonus. You must wield a shield or a simple or martial weapon to use this reaction.
-
-# 15. - Zen Archer
-
-Your intuition guides your hand when using a Longbow, Shortbow or Hand Crossbow. You can use your Wisdom modifier instead of your Dexterity modifer for the attack and damage rolls with these weapons.
 
 
