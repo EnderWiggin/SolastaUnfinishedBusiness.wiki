@@ -2,7 +2,6 @@
 
 ## Introduction
 - [[Home]]
-- [[Credits]]
 - [[Install]]
 
 ## Monsters
