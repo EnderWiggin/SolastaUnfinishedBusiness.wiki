@@ -9,9 +9,8 @@ We did all possible efforts to ensure this Mod will work under a multiplayer ses
 ## How to report issues
 
 *  The versions of Solasta and this mod.
-*  A list of other mods you have installed [you shouldn't have any].
 *  A short description of the bug.
 *  A step-by-step procedure to reproduce it.
 *  The save, character and log files.
 
-**HINT:** Check the folder ***%APPDATA%**\LocalLow\Tactical Adventures\Solasta* for the info we need.
+**HINT:** Check the folder ***%APPDATA%**\..\LocalLow\Tactical Adventures\Solasta* for the info we need.
