@@ -26,7 +26,7 @@
 - [[UB Feats]]
 - [[UB Fighting Styles]]
 - [[UB Arcane Shots]]
-- [[UB Gambits]]
+- [[UB Maneuvers]]
 - [[UB Infusions]]
 - [[UB Invocations]]
 - [[UB Metamagic]]
