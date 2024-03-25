@@ -1,3 +1,5 @@
+# ATTENTION: only use UMM versions between 0.24.0 and 0.27.10. You will break your heroes and saves if you try anything else.
+
 ## **How to Install - Windows**
 
 **STEP 1:** Install Unity Mod Manager (UMM):
