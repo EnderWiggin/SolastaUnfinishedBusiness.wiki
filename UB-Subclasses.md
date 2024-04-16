@@ -252,12 +252,12 @@ All Artificers use various forms of acids and other magical means to break down 
 
 * Vitriolic Mixtures
 
-Starting at 3rd level, you gain the ability to use a Vitriolic Mixture of your own making:
+You gain the ability to use a Vitriolic Mixture of your own making:
 • Affliction: On a hit the creature takes 2d4 acid damage and 2d4 poison damage. The creature is also poisoned until the end of their next turn.
 • Corrosion: On a hit the creature takes 2d8 acid damage. The creature also gets the AC reduced by 2 until the end of their next turn.
 • Misery: On a hit the creature takes 2d8 acid damage which lingers on their skin dealing an additional 2d4 acid damage at the end of their next turn.
-• Viscosity: On a hit the creature takes 2d8 acid damage. The creature is also confused until the end of their next turn.
-All damage dice increase at 7th, 14th, and 18th levels.
+• Viscosity: On a hit the creature takes 2d8 acid damage. The creature is also hindered until the end of their next turn.
+All damage dice increase at 7th, 14th, and 18th levels. You can use this feature a number of times per long rest equal to your proficiency bonus + Intelligence modifier.
 
 * Vitriolist Spells
 
@@ -280,14 +280,14 @@ Learn and have always prepared:
 
 * Vitriolic Infusion
 
-Starting at 5th level, your consistent exposure to acid has infused your body with Acid Resistance. Your exposure to acid has also granted you an affinity for it and you now add your proficiency bonus as extra damage to any dealt acid damage.
+Your consistent exposure to acid has infused your body with Acid Resistance. Your exposure to acid has also granted you an affinity for it and you now add your proficiency bonus as extra damage to any dealt acid damage.
 
 
 ### Level 9
 
 * Vitriolist Arsenal
 
-Starting at 9th level, you have learned how to break down your own magic to create additional Vitriolic Mixtures. As an action you can convert a spell slot into uses of your Vitriolic Mixture feature. You regain one use per spell slot level converted.
+You have learned how to break down your own magic to create additional Vitriolic Mixtures. As an action you can convert a spell slot into uses of your Vitriolic Mixture feature. You regain one use per spell slot level converted.
 You have learned to make your Vitriolic Mixture's so potent that they are able to bypass acid resistance and deal half damage to creatures with acid immunity. Additionally due to their increased potency each Mixture now also shocks the targets system removing their ability to use reactions until the start of their next turn.
 
 
@@ -295,7 +295,7 @@ You have learned to make your Vitriolic Mixture's so potent that they are able t
 
 * Vitriolist Paragon
 
-Starting at 15th level, you have mastered your Vitriolic Mixtures. Whenever a creature is affected by any of your Vitriolic Mixtures it must now also succeed a Wisdom Saving throw or it will become Paralyzed as your mixture slowly consumes it.
+You have mastered your Vitriolic Mixtures. Whenever a creature is affected by any of your Vitriolic Mixtures it must now also succeed a Constitution Saving throw or it will become Incapacitated as your mixture slowly consumes it.
 
 
 
@@ -456,7 +456,41 @@ On the turn that you enter your rage, you can choose to illuminate up to three e
 
 
 
-## 3. Path of the Reaver
+## 3. Path of the Ravager
+
+The Path of the Ravager is a path of untrammeled fury, slick with blood. As you enter the ravager's rage, you thrill in the chaos of battle, heedless of your own health or well-being.
+
+
+### Level 3
+
+* Frenzy
+
+Once during your turn, if you use your Reckless Attack while you are raging, the first Strength-based weapon attack that you hit an enemy with deals 2d6 extra damage to the same type as your weapon. This damage is increased to 3d6 at 9th level, and 4d6 at 16th level. 
+
+
+### Level 6
+
+* Mindless Rage
+
+You can't be charmed or frightened while raging.
+
+
+### Level 10
+
+* Retaliation
+
+Whenever an opponent attacks you from a nearby cell, you are granted an immediate melee attack against that opponent.
+
+
+### Level 14
+
+* Intimidating Presence
+
+Whenever you start raging as a free action, and while you are raging on subsequent turns as a bonus action, you can strike terror into others with your intimidating presence. Each enemy creature within 30 feet of you must make a Wisdom saving throw (DC equal to 8 + your proficiency bonus + your Strength modifier). On a failed save, a creature has the Frightened condition for 1 minute. At the end of each of the Frightened creature's turns, the creature repeats the saving throw, ending the effect on itself on a success. Once you use this feature, you can't use it again until you finish a Long Rest. If you've run out of uses of this feature, you can expend a use of your Rage to use it again. 
+
+
+
+## 4. Path of the Reaver
 
 All Reavers undergo a ritual that involves drinking tainted blood of a dragon, permanently infusing their bodies with a sliver of draconic might and voracity, at the cost of gradually increasing corruption. These fearsome warriors revel in death, regaining energy from the suffering of their enemies.
 
@@ -494,7 +528,7 @@ Starting at 14th level, your blood becomes permanently corrupted, damaging creat
 
 
 
-## 4. Path of the Savagery
+## 5. Path of the Savagery
 
 Barbarians who walk the Path of the Savage are forces of nature, fighting less like men, and more like wild beasts. They strike with explosive speed and power, leveraging twin blades akin to a wild animal fighting with claws and fangs.
 
@@ -532,7 +566,7 @@ Starting at 14th level, while you are raging, whenever you hit a creature with a
 
 
 
-## 5. Path of the Totem Warrior
+## 6. Path of the Totem Warrior
 
 Barbarians who follow the Path of the Totem Warrior accept a spirit animal as guide, protector, and inspiration, that fills them with supernatural might, adding magical fuel to the barbarian rage.
 
@@ -570,7 +604,7 @@ Starting at 14th level, choose an animal to hone your spiritual connection to, g
 
 
 
-## 6. Path of the Yeoman
+## 7. Path of the Yeoman
 
 Barbarians following the Path of the Yeoman ignore melee weapons to master the longbow. No less strong than barbarians that follow other paths, their arrows fell the mightiest of foes and their single-minded focus increases their already formidable defenses to incredible heights.
 
@@ -756,7 +790,7 @@ You strike down your enemies in a terrifying way that instills fear in those who
 
 * Two-Weapon Fighting Style
 
-When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack.
+When you engage in two-weapon fighting, you can add your ability modifier to the damage to the second attack.
 
 
 ### Level 6
@@ -1803,7 +1837,7 @@ Once during your turn, you can forgo one of your main action attacks to exhale e
 
 * Reactive Skin
 
-Whenever you are about to receive damage from an enemy creature, you can use your reaction and pay 1 Ki to gain resistance to all damage until the end of attacker's turn. If the attacker uses melee attacks against you, they receive one martial arts die as damage type of your Dragon Ancestry feature each time they hit you.
+When you are attacked, you can use your reaction and pay 1 Ki to gain resistance to all damage until the end of attacker's turn. If the attacker uses melee attacks against you, they receive one martial arts die as damage type of your Dragon Ancestry feature each time they hit you.
 
 
 ### Level 11
@@ -2378,7 +2412,7 @@ You gain bonus spells that are considered Ranger spells for you, they are always
 
 * Arcane Pulse
 
-Starting at 7th level, you can cause an eruption of arcane energy at a range of 30 ft. Hostile creatures within 15 ft of the point of impact take 4d8 damage and gain an Arcanist's Mark. You may use this ability a number of times equal to your Wisdom modifier per long rest. At 15th level, the damage of your Arcane Pulse increases to 8d8.
+Starting at 7th level, you can cause an eruption of arcane energy at a range of 30 ft. Hostile creatures within 15 ft of the point of impact take 4d8 damage and gain an Arcanist's Mark. You may use this ability a number of times equal to your Wisdom modifier per long rest. At 15th level, the damage to your Arcane Pulse increases to 8d8.
 
 
 ### Level 11
@@ -2392,7 +2426,7 @@ Starting at 11th level, the damage from your Arcane Detonation increases to 2d6.
 
 * Arcane Pulse
 
-Starting at 7th level, you can cause an eruption of arcane energy at a range of 30 ft. Hostile creatures within 15 ft of the point of impact take 4d8 damage and gain an Arcanist's Mark. You may use this ability a number of times equal to your Wisdom modifier per long rest. At 15th level, the damage of your Arcane Pulse increases to 8d8.
+Starting at 7th level, you can cause an eruption of arcane energy at a range of 30 ft. Hostile creatures within 15 ft of the point of impact take 4d8 damage and gain an Arcanist's Mark. You may use this ability a number of times equal to your Wisdom modifier per long rest. At 15th level, the damage to your Arcane Pulse increases to 8d8.
 
 
 
@@ -2405,7 +2439,7 @@ Gloom stalkers are at home in the darkest places: deep under the earth, in gloom
 
 * Dread Ambusher
 
-You can give yourself a bonus to your initiative rolls equal to your Wisdom modifier. At the start of your first turn of each combat, your walking speed increases by 10 feet, which lasts until the end of that turn. If you take the Attack action on that turn, you can make one additional weapon attack. On the next attack that hits, the target takes an extra 1d8 damage of the weapon's damage type.
+You can give yourself a bonus to your initiative rolls equal to your Wisdom modifier. At the start of your first turn of each combat, your walking speed increases by 10 feet, which lasts until the end of that turn. If you take the Attack action on that turn, you can make one additional weapon attack. On the next attack that hits, the target takes an extra 1d8 damage to the weapon's damage type.
 
 * Gloom Stalker Bonus Spells
 
@@ -2939,7 +2973,7 @@ You are proficient with all two-handed ranged weapons and gain Archery fighting 
 
 * Sniper's Aim
 
-Once per turn, when you hit a creature with a ranged weapon attack, that creature takes extra damage of the same type equal to your rogue level.
+Once per turn, when you hit a creature with a ranged weapon attack, that creature takes extra damage to the same type equal to your rogue level.
 
 
 ### Level 9
@@ -2980,7 +3014,7 @@ Starting at 3rd level, you are at your deadliest when you get the drop on your e
 
 * Chain of Execution
 
-Starting at 9th level, whenever you reduce a creature to 0 hit points, or whenever a creature damaged by your sneak attack dies before the start of your next turn, increase the damage of your next sneak attack by half your total sneak dice (rounded up), until the end of your next turn.
+Starting at 9th level, whenever you reduce a creature to 0 hit points, or whenever a creature damaged by your sneak attack dies before the start of your next turn, increase the damage to your next sneak attack by half your total sneak dice (rounded up), until the end of your next turn.
 
 
 ### Level 13
@@ -2994,7 +3028,7 @@ Starting at 13th level, you can use your bonus action to become invisible for 1 
 
 * Fatal Strike
 
-Starting at 17th level, you become a master of instant death. When you attack and hit a creature that is surprised, it must make a Constitution saving throw (DC 8 + your proficiency bonus + your Dexterity modifier). On a failed save, double the damage of your attack against the creature.
+Starting at 17th level, you become a master of instant death. When you attack and hit a creature that is surprised, it must make a Constitution saving throw (DC 8 + your proficiency bonus + your Dexterity modifier). On a failed save, double the damage to your attack against the creature.
 
 
 
@@ -3172,7 +3206,7 @@ You gain proficiency with light armor, medium armor, and martial weapons.
 
 * Mana Shield
 
-You can use your bonus action to gain temporary hit points equal to your sorcerer level + Charisma modifier for one minute, a number of times per long rest equal to your proficiency bonus. If you are out of uses, you can spend two sorcery points instead.
+You can use your bonus action to gain temporary hit points equal to your sorcerer level + Charisma modifier, a number of times per long rest equal to your proficiency bonus. If you are out of uses, you can spend two sorcery points instead.
 
 
 ### Level 6
@@ -3389,7 +3423,7 @@ You learn two Versatilities.
 
 * Versatility Switch
 
-Each turn, you can switch between Strength, Intelligence, Wisdom or Versatile. When using versatilities, treat the chosen ability score as 10 + 2 * Proficiency Bonus. If you choose versatile, your Strength, Intelligence or Wisdom gain a bonus equal to the amount of versatilities you have learnt.
+Each turn, you can switch among Strength, Intelligence, Wisdom or Versatile. If you choose an ability score, treat the chosen ability score as 10 + 2 * [Proficiency Bonus] when using versatilities. If you choose Versatile, your Strength, Intelligence and Wisdom gain a bonus equal to the amount of versatilities you have learnt.
 
 
 ### Level 6
@@ -3435,7 +3469,7 @@ You've been made a pact with and been changed by primordials present in the elem
 
 * Elemental Forms
 
-You can switch between elemental forms a number of times equal to your proficiency bonus per long rest by channeling elemental energy. You gain resistance to the relevant damage and once per turn, apply your proficiency bonus as damage of the same type to first spell damage done that turn. The forms last for 1 minute.
+You can switch between elemental forms a number of times equal to your proficiency bonus per long rest by channeling elemental energy. You gain resistance to the relevant damage and once per turn, apply your proficiency bonus as damage to the same type to first spell damage done that turn. The forms last for 1 minute.
 
 * Expanded Spells
 
@@ -3466,7 +3500,7 @@ You knowledge of elementals has increased to the point that you now gain advanta
 
 * Enhanced Elemental Forms
 
-You can switch between enhanced elemental forms a number of times equal to your proficiency bonus per day by channeling elemental energy. You gain immunity to the relevant damage and apply proficiency bonus as damage of the same type to first spell damage each round. The forms last for 1 minute.
+You can switch between enhanced elemental forms a number of times equal to your proficiency bonus per day by channeling elemental energy. You gain immunity to the relevant damage and apply proficiency bonus as damage to the same type to first spell damage each round. The forms last for 1 minute.
 
 
 ### Level 14
@@ -3570,14 +3604,14 @@ New Moon: You are obscured in non-magical darkness. If you move to a tile that i
 
 * Midnight Blessing
 
-You are resistant to radiant damage while Full Moon cloak is active and you are resistant to cold damage while New Moon cloak is active. You also learn Moon Beam spell if you haven't already done so. You can cast it once per long rest without expanding a spell slot at your highest slot level. When you cast Moon Beam this way, you gain temporary hit points equal to your warlock level for one minute and taking damage cannot break your concentration for this spell.
+You are resistant to radiant damage while Full Moon cloak is active and you are resistant to cold damage while New Moon cloak is active. You also learn Moon Beam spell if you haven't already done so. You can cast it once per long rest without expanding a spell slot at your highest slot level. When you cast Moon Beam this way, you gain temporary hit points equal to your warlock level and taking damage cannot break your concentration for this spell.
 
 
 ### Level 10
 
 * Lunar Embrace
 
-The damage of your Lunar Cloak increases to 2d8. In addition, whenever you conjure a cloak, you gain flying speed equal to your walking speed for the duration of the cloak.
+The damage to your Lunar Cloak increases to 2d8. In addition, whenever you conjure a cloak, you gain flying speed equal to your walking speed for the duration of the cloak.
 
 
 ### Level 14
@@ -3597,7 +3631,7 @@ You have made a pact with an ancient primal entity that dwells atop the highest 
 
 * Barrier of Stone
 
-When an ally within 30 ft of you takes damage, you may use your reaction to reduce the damage by an amount equal to twice your warlock level plus your Charisma modifier. You may use this power a number of times equal to your Charisma modifier per long rest.
+When an ally within 30 ft of you is attacked, you may use your reaction to reduce the damage by an amount equal to twice your warlock level plus your Charisma modifier. You may use this power a number of times equal to your Charisma modifier per long rest.
 
 * Expanded Spells
 
@@ -3797,7 +3831,7 @@ You can direct your magic to absorb damage while your blade dance is active. Whe
 
 * Dance of Victory
 
-You add a +5 to the damage of your weapon attacks while your blade dance is active.
+You add a +5 to the damage to your weapon attacks while your blade dance is active.
 
 
 
