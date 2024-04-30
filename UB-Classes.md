@@ -35,7 +35,7 @@ Constitution,Intelligence
 
 * Artificer Spellcasting
 
-Can cast spells from the Artificer Spells list. You can use item that bears your infusion or any universal focus as a focus for your spells. You can cast a spell as a ritual if the spell has the ritual tag and you have it prepared.
+Can cast spells from the Artificer Spells list. You can use item that bears your infusion or any universal focus as a focus for your spells. You can cast a spell as a ritual if the spell has the ritual tag, and you have it prepared.
 
 
 ## Level 2
@@ -81,7 +81,7 @@ Select 2 new infusions to learn.
 
 ## Level 7
 
-* Quick Wit
+* Flash of Genius
 
 When ally in 30ft fails saving throw by less than your Intelligence modifier, you can use your reaction to improvise help that would give that roll a bonus equal to your Intelligence modifier. You can use this ability Intelligence modifier times per long rest.
 
