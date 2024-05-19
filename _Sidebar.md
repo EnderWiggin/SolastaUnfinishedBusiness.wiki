@@ -21,6 +21,7 @@
 
 ## Character Options [UB] and [SOL]
 - [[Races]]
+- [[Subraces]]
 - [[Classes]]
 - [[Subclasses]]
 - [[Feats]]
