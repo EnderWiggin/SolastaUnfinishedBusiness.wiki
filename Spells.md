@@ -56,157 +56,159 @@ Fire a blast of focused air at your target.
 
 Causes light sources such as torches and mana lamps in the area of effect to light up.
 
-# 15. - Light (V) level 0 Evocation [SOL]
+# 15. - *Infestation* © (V,S) level 0 Conjuration [UB]
 
-An object you can touch emits a powerful light for a limited time.
+You cause a cloud of mites, fleas, and other parasites to appear momentarily on one creature you can see within range. The target must succeed on a Constitution saving throw, or it takes 1d6 poison damage and moves 5 feet in a random direction.
+This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 # 16. - Light (V) level 0 Evocation [SOL]
 
 An object you can touch emits a powerful light for a limited time.
 
-# 17. - *Lightning Lure* © (V) level 0 Evocation [UB]
+# 17. - Light (V) level 0 Evocation [SOL]
+
+An object you can touch emits a powerful light for a limited time.
+
+# 18. - *Lightning Lure* © (V) level 0 Evocation [UB]
 
 You create a lash of lightning energy that strikes at one creature of your choice that you can see within 15 feet of you. The target must succeed on a Strength saving throw or be pulled up to 10 feet in a straight line toward you and then take 1d8 lightning damage.
 This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
-# 18. - *Mind Sliver* © (V) level 0 Enchantment [UB]
+# 19. - *Mind Sliver* © (V) level 0 Enchantment [UB]
 
 You drive a disorienting spike of psychic energy into the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.
 
-# 19. - Minor Lifesteal (V,S) level 0 Necromancy [UB]
+# 20. - Minor Lifesteal (V,S) level 0 Necromancy [UB]
 
 You drain vital energy from a nearby enemy creature. Make a melee spell attack against a creature within 5 feet of you. On a hit, the creature takes 1d6 necrotic damage, and you heal for half the damage dealt (rounded down). This spell has no effect on undead and constructs. The spell's damage increases by an additional die at 5th, 11th and 17th level.
 
-# 20. - Poison Spray (V,S) level 0 Conjuration [SOL]
+# 21. - Poison Spray (V,S) level 0 Conjuration [SOL]
 
 Fire a poison spray at an enemy you can see, within range.
 
-# 21. - Produce Flame (V,S) level 0 Conjuration [SOL]
+# 22. - *Primal Savagery* © (S) level 0 Transmutation [UB]
+
+You channel primal magic to cause your teeth or fingernails to sharpen, ready to deliver a corrosive attack. Make a melee spell attack against one creature within 5 feet of you. On a hit, the target takes 1d10 acid damage. 
+This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
+
+# 23. - Produce Flame (V,S) level 0 Conjuration [SOL]
 
 Conjures a flickering flame in your hand, which generates light or can be hurled to inflict fire damage.
 
-# 22. - Ray of Frost (V,S) level 0 Evocation [SOL]
+# 24. - Ray of Frost (V,S) level 0 Evocation [SOL]
 
 Launch a freezing ray at an enemy to damage and slow them.
 
-# 23. - Resistance (V,S) level 0 Abjuration [Concentration] [SOL]
+# 25. - Resistance (V,S) level 0 Abjuration [Concentration] [SOL]
 
 Grant an ally a one-time bonus to saving throws.
 
-# 24. - Sacred Flame (V,S) level 0 Evocation [SOL]
+# 26. - Sacred Flame (V,S) level 0 Evocation [SOL]
 
 Strike an enemy with radiant damage.
 
-# 25. - Sacred Flame* (V,S) level 0 Evocation [SOL]
-
-Strike an enemy with radiant damage.
-
-# 26. - *Sapping Sting* © (V,S) level 0 Necromancy [UB]
+# 27. - *Sapping Sting* © (V,S) level 0 Necromancy [UB]
 
 You sap the vitality of one creature you can see in range. The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.
 
-# 27. - Shadow Armor (V,S) level 0 Abjuration [SOL]
+# 28. - Shadow Armor (V,S) level 0 Abjuration [SOL]
 
 Grants 3 temporary hit points for one minute.
 
-# 28. - Shadow Dagger (V,S) level 0 Illusion [SOL]
+# 29. - Shadow Dagger (V,S) level 0 Illusion [SOL]
 
 Launches an illusionary dagger that causes psychic damage.
 
-# 29. - Shillelagh (V,S) level 0 Transmutation [SOL]
+# 30. - Shillelagh (V,S) level 0 Transmutation [SOL]
 
 Conjures a magical club whose attacks are magical and use your spellcasting ability instead of strength.
 
-# 30. - Shine (V,S) level 0 Conjuration [SOL]
+# 31. - Shine (V,S) level 0 Conjuration [SOL]
 
 An enemy you can see becomes luminous for a while.
 
-# 31. - Shocking Grasp (V,S) level 0 Evocation [SOL]
+# 32. - Shocking Grasp (V,S) level 0 Evocation [SOL]
 
 Damage and daze an enemy on a successful touch.
 
-# 32. - Spare the Dying (S) level 0 Necromancy [SOL]
+# 33. - Spare the Dying (S) level 0 Necromancy [SOL]
 
 Touch a dying ally to stabilize them.
 
-# 33. - Sparkle (V,S) level 0 Enchantment [SOL]
+# 34. - Sparkle (V,S) level 0 Enchantment [SOL]
 
 Target up to three objects that can be illuminated and light them up immediately.
 
-# 34. - *Starry Wisp* © (V,S) level 0 Evocation [UB]
+# 35. - *Starry Wisp* © (V,S) level 0 Evocation [UB]
 
 You launch a mote of light at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 Radiant damage, and until the end of your next turn, it emits Dim Light in a 10-foot radius and can't benefit from the Invisible condition.
 This spell's damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
 
-# 35. - Sunlit Blade (M,S) level 0 Evocation [UB]
+# 36. - Sunlit Blade (M,S) level 0 Evocation [UB]
 
 Make a melee attack with a weapon. On a hit, the target suffers the attack's normal effects, and is enveloped in glowing radiant energy, shedding dim light for the turn. Next attack against this creature while it is highlighted is done with advantage.
 At 5th level, the melee attack deals an extra 1d8 radiant damage to the target. The damage increases by another 1d8 at 11th level and 17th level.
 
-# 36. - *Sword Burst* © (V,S) level 0 Enchantment [UB]
+# 37. - *Sword Burst* © (V,S) level 0 Enchantment [UB]
 
 You create a momentary circle of spectral blades that sweep around you. All other creatures within 5 ft of you must each succeed on a Dexterity saving throw or take 1d6 force damage.
 
-# 37. - *Thorn Whip* © (V,S) level 0 Transmutation [UB]
+# 38. - *Thorn Whip* © (V,S) level 0 Transmutation [UB]
 
 You create a long, whip-like vine covered in thorns that lashes out at your command toward a creature in range. Make a ranged spell attack against the target. If the attack hits, the creature takes 1d6 piercing damage, and you pull the creature up to 10 ft closer to you.
 
-# 38. - *Thunderclap* © (V,S) level 0 Evocation [UB]
+# 39. - *Thunderclap* © (V,S) level 0 Evocation [UB]
 
 Create a burst of thundering sound, forcing creatures adjacent to you to make a Constitution saving throw or take 1d6 thunder damage.
 This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
-# 39. - *Toll the Dead* © (V,S) level 0 Necromancy [UB]
+# 40. - *Toll the Dead* © (V,S) level 0 Necromancy [UB]
 
 You point at one creature you can see within range, and the sound of a dolorous bell fills the air around it for a moment. The target must succeed on a Wisdom saving throw or take 1d8 necrotic damage. If the target is missing any of its hit points, it instead takes 1d12 necrotic damage.
 
-# 40. - True Strike (S) level 0 Divination [Concentration] [SOL]
+# 41. - True Strike (S) level 0 Divination [Concentration] [SOL]
 
 Increases your chance to hit a target you can see, one time.
 
-# 41. - Venomous Spike (V,S) level 0 Enchantment [SOL]
+# 42. - Venomous Spike (V,S) level 0 Enchantment [SOL]
 
 A bone spike that pierces and poisons its target.
 
-# 42. - Vicious Mockery (V) level 0 Enchantment [SOL]
+# 43. - Vicious Mockery (V) level 0 Enchantment [SOL]
 
 Unleash a torrent of magically-enhanced insults on a creature you can see. It must make a successful wisdom saving throw, or take psychic damage and have disadvantage on its next attack roll. The effect lasts until the end of its next turn.
 
-# 43. - *Word of Radiance* © (V) level 0 Evocation [UB]
+# 44. - *Word of Radiance* © (V) level 0 Evocation [UB]
 
 Create a brilliant flash of shimmering light, damaging all enemies around you.
 
-# 44. - Wrack (V,S) level 0 Necromancy [UB]
+# 45. - Wrack (V,S) level 0 Necromancy [UB]
 
 Unleash a wave of crippling pain at a creature within range. The target must make a Constitution saving throw or take 1d8 necrotic damage, and preventing them from dashing or disengaging.
 
-# 45. - *Absorb Elements* © (S) level 1 Abjuration [UB]
+# 46. - *Absorb Elements* © (S) level 1 Abjuration [UB]
 
 The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type, and the spell ends. When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st.
 
-# 46. - Animal Friendship (V,S) level 1 Enchantment [SOL]
+# 47. - Animal Friendship (V,S) level 1 Enchantment [SOL]
 
 Choose a beast that you can see within the spell's range. The beast must make a Wisdom saving throw or be charmed for the spell's duration.
 
-# 47. - *Armor of Agathys* © (V,S) level 1 Abjuration [UB]
+# 48. - *Armor of Agathys* © (V,S) level 1 Abjuration [UB]
 
 A protective elemental skin envelops you, covering you and your gear. You gain 5 temporary hit points per spell level for the duration. In addition, if a creature hits you with a melee attack while you have these temporary hit points, the creature takes 5 cold damage per spell level.
 
-# 48. - *Arms of Hadar* © (V,S) level 1 Evocation [UB]
+# 49. - *Arms of Hadar* © (V,S) level 1 Evocation [UB]
 
 You invoke the power of malevolent forces. Tendrils of dark energy erupt from you and batter all creatures within 10 feet of you. Each creature in that area must make a Strength saving throw. On a failed save, a target takes 2d6 necrotic damage and can't take reactions until the start of your next turn. On a successful save, the creature takes half damage, but suffers no other effect. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
-# 49. - Bane (V,S) level 1 Enchantment [Concentration] [SOL]
+# 50. - Bane (V,S) level 1 Enchantment [Concentration] [SOL]
 
 Reduce your enemies' attack and saving throws for a limited time.
 
-# 50. - Bless (V,S) level 1 Enchantment [Concentration] [SOL]
+# 51. - Bless (V,S) level 1 Enchantment [Concentration] [SOL]
 
 Increase your allies' saving throws and attack rolls for a limited time.
-
-# 51. - Burning Hands (V,S) level 1 Evocation [SOL]
-
-Spray a cone of fire in front of you.
 
 # 52. - Burning Hands (V,S) level 1 Evocation [SOL]
 
@@ -369,108 +371,108 @@ Increases an ally's speed by two cells per turn.
 
 Provide magical armor to an ally who doesn't wear armor.
 
-# 90. - Mage Armor (V,S) level 1 Abjuration [SOL]
-
-Provide magical armor to an ally who doesn't wear armor.
-
-# 91. - Magic Missile (V,S) level 1 Evocation [SOL]
+# 90. - Magic Missile (V,S) level 1 Evocation [SOL]
 
 Strike one or more enemies with projectiles that can't miss.
 
-# 92. - *Magnify Gravity* © (V,S) level 1 Transmutation [UB]
+# 91. - *Magnify Gravity* © (V,S) level 1 Transmutation [UB]
 
 Sharply increase gravity in a 10-foot-radius sphere to crush and slow targets.
 
-# 93. - Malediction (V,S) level 1 Enchantment [Concentration] [SOL]
+# 92. - Malediction (V,S) level 1 Enchantment [Concentration] [SOL]
 
 Until the spell ends, whenever you hit a target with an attack you deal an extra 1d6 magical damage of the same type as the attack's damage.
 
-# 94. - Mule (V,S) level 1 Transmutation [UB]
+# 93. - Mule (V,S) level 1 Transmutation [UB]
 
 The recipient of this spell is able to ignore the effects of heavy loads or armor on movement speed. They can also carry slightly more weight.
 
-# 95. - Protect vs Evil & Good (V,S) level 1 Abjuration [Concentration] [SOL]
+# 94. - Protect vs Evil & Good (V,S) level 1 Abjuration [Concentration] [SOL]
 
 Touch an ally to give them protection from evil or good creatures for a limited time.
 
-# 96. - Radiant Motes (V,S) level 1 Evocation [UB]
+# 95. - Radiant Motes (V,S) level 1 Evocation [UB]
 
 Unleashes a swarm of 4 radiant projectiles that deal 1d4 radiant damage each.
 When you cast this spell using a spell slot of 2nd level or higher, the spell creates 1 more projectile for each slot above 1st.
 
-# 97. - *Sanctuary* © (V,S) level 1 Abjuration [UB]
+# 96. - *Sanctuary* © (V,S) level 1 Abjuration [UB]
 
 You ward a creature within range against attack. Until the spell ends, any creature who targets the warded creature with an attack or a harmful spell must first make a Wisdom saving throw. On a failed save, the creature loses the attack or spell. This spell doesn't protect the warded creature from area effects. If the warded creature makes an attack or casts a spell, this spell ends.
 
-# 98. - *Searing Smite* © (V) level 1 Evocation [Concentration] [UB]
+# 97. - *Searing Smite* © (V) level 1 Evocation [Concentration] [UB]
 
 On your next hit your weapon flares with white-hot intensity, and the attack deals an extra 1d6 fire damage to the target and causes the target to ignite in flames.
 At the start of each of its turns the target must make a successful Constitution saving throw to stop burning, or take 1d6 fire damage.
 Higher Levels: for each slot level above 1st, the initial extra damage dealt by the attack increases by 1d6.
 
-# 99. - Shield (V,S) level 1 Abjuration [SOL]
+# 98. - Shield (V,S) level 1 Abjuration [SOL]
 
 Increase your AC by 5 just before you would take a hit.
 
-# 100. - Shield of Faith (V,S) level 1 Abjuration [Concentration] [SOL]
+# 99. - Shield of Faith (V,S) level 1 Abjuration [Concentration] [SOL]
 
 Increase an ally's AC by 2 for a limited time.
 
-# 101. - Sleep (V,S) level 1 Enchantment [SOL]
+# 100. - Sleep (V,S) level 1 Enchantment [SOL]
 
 Put a number of creatures to sleep for a limited time. Roll 5d8: the total is how many hit points of creatures this spell can affect.
 
-# 102. - *Tasha's Caustic Brew* © (V,S) level 1 Evocation [Concentration] [UB]
+# 101. - *Tasha's Caustic Brew* © (V,S) level 1 Evocation [Concentration] [UB]
 
 A stream of acid emanates from you in a line 30 feet long and 5 feet wide in a direction you choose. Each creature in the line must succeed on a Dexterity saving throw or be covered in acid for the spell's duration or until a creature uses its action to scrape or wash the acid off itself or another creature. A creature covered in the acid takes 2d4 acid damage at start of each of its turns. When you cast this spell using a spell slot 2nd level or higher, the damage increases by 2d4 for each slot level above 1st.
 
-# 103. - *Thunderous Smite* © (V) level 1 Evocation [Concentration] [UB]
+# 102. - *Thunderous Smite* © (V) level 1 Evocation [Concentration] [UB]
 
 On your next hit your weapon rings with thunder and the attack deals an extra 2d6 thunder damage to the target. Additionally, if the target is a creature, it must succeed on a Strength saving throw or be pushed 10 ft away from you and knocked prone.
 
-# 104. - Thunderwave (V,S) level 1 Evocation [SOL]
+# 103. - Thunderwave (V,S) level 1 Evocation [SOL]
 
 Emit a wave of force that causes damage and pushes creatures and objects away.
 
-# 105. - Tiefling's Hellish Rebuke (V,S) level 1 Evocation [SOL]
+# 104. - Tiefling's Hellish Rebuke (V,S) level 1 Evocation [SOL]
 
 When you are damaged by a creature withing range, you can use your reaction to inflict fire damage back at them. This tiefling version of the spell is more powerful than the common one but cannot use a higher level Spell Slot to increase damage.
 
-# 106. - *Witch Bolt* © (V,S) level 1 Evocation [Concentration] [UB]
+# 105. - *Witch Bolt* © (V,S) level 1 Evocation [Concentration] [UB]
 
 A beam of crackling, blue energy lances out toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against that creature. On a hit, the target takes 1d12 lightning damage, and on each of your turns for the duration, you can use your action to deal 1d12 lightning damage to the target automatically. The spell ends if you use your action to do anything else. The spell also ends if the target is ever outside the spell's range. When you cast this spell using a spell slot of 2nd level or higher, the initial damage increases by 1d12 for each slot level above 1st.
 
-# 107. - *Wrathful Smite* © (V) level 1 Evocation [Concentration] [UB]
+# 106. - *Wrathful Smite* © (V) level 1 Evocation [Concentration] [UB]
 
 Your next hit deals additional 1d6 psychic damage. If target fails WIS saving throw its mind explodes in pain, and it becomes frightened.
 
-# 108. - *Zephyr Strike* © (V) level 1 Transmutation [Concentration] [UB]
+# 107. - *Zephyr Strike* © (V) level 1 Transmutation [Concentration] [UB]
 
 You move like the wind. For the duration, your movement doesn't provoke opportunity attacks. Once before the spell ends, you can give yourself advantage on one weapon attack roll on your turn. That attack deals an extra 1d8 force damage on a hit. Whether you hit or miss, your walking speed increases by 30 feet until the end of that turn.
 
-# 109. - Acid Arrow (V,S) level 2 Evocation [SOL]
+# 108. - Acid Arrow (V,S) level 2 Evocation [SOL]
 
 Launch an acid arrow that deals some damage even if you miss your shot.
 
-# 110. - *Aganazzar's Scorcher* © (V,S) level 2 Evocation [UB]
+# 109. - *Aganazzar's Scorcher* © (V,S) level 2 Evocation [UB]
 
 A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d10 fire damage on a failed save, or half as much damage on a successful one. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d10 for each slot level above 2nd.
 
-# 111. - Aid (V,S) level 2 Abjuration [SOL]
+# 110. - Aid (V,S) level 2 Abjuration [SOL]
 
 Temporarily increases hit points for up to three allies.
 
-# 112. - Barkskin (V,S) level 2 Transmutation [Concentration] [SOL]
+# 111. - Barkskin (V,S) level 2 Transmutation [Concentration] [SOL]
 
 Gives you or an ally you can touch an AC of at least 16.
 
-# 113. - Blindness (V) level 2 Necromancy [SOL]
+# 112. - Blindness (V) level 2 Necromancy [SOL]
 
 Blind an enemy for one minute.
 
-# 114. - Blur (V) level 2 Illusion [Concentration] [SOL]
+# 113. - Blur (V) level 2 Illusion [Concentration] [SOL]
 
 Makes you blurry and harder to hit for up to one minute.
+
+# 114. - *Borrowed Knowledge* © (V,S) level 2 Divination [UB]
+
+You draw on knowledge from spirits of the past. Choose one skill in which you lack proficiency. For 1 hour, you have proficiency in the chosen skill. The spell ends early if you cast it again.
 
 # 115. - Branding Smite (V) level 2 Evocation [Concentration] [SOL]
 
@@ -528,460 +530,464 @@ Paralyze a humanoid you can see for a limited time.
 
 Make an ally invisible for a limited time.
 
-# 129. - Knock (V) level 2 Transmutation [SOL]
+# 129. - Kinetic Jaunt (S) level 2 Evocation [Concentration] [UB]
+
+You magically empower your movement with dance like steps, giving yourself the following benefits for the duration:
+• Your walking speed increases by 10 feet.
+• You don't provoke opportunity attacks.
+• Moving through difficult terrain does not cost extra movement.
+• You can move through the space of any creature that is of a larger size than you.
+
+# 130. - Knock (V) level 2 Transmutation [SOL]
 
 Magically open locked doors, chests, and the like.
 
-# 130. - Lesser Restoration (V,S) level 2 Abjuration [SOL]
+# 131. - Lesser Restoration (V,S) level 2 Abjuration [SOL]
 
 Remove a detrimental condition from an ally.
-
-# 131. - Levitate (V,S) level 2 Transmutation [Concentration] [SOL]
-
-Allow a creature to levitate and gain control of its aerial movement for a limited time. Can affect enemies if their size is medium or smaller.
 
 # 132. - Levitate (V,S) level 2 Transmutation [Concentration] [SOL]
 
 Allow a creature to levitate and gain control of its aerial movement for a limited time. Can affect enemies if their size is medium or smaller.
 
-# 133. - Magic Weapon (V,S) level 2 Transmutation [Concentration] [SOL]
+# 133. - Levitate (V,S) level 2 Transmutation [Concentration] [SOL]
+
+Allow a creature to levitate and gain control of its aerial movement for a limited time. Can affect enemies if their size is medium or smaller.
+
+# 134. - Magic Weapon (V,S) level 2 Transmutation [Concentration] [SOL]
 
 A nonmagical weapon becomes a +1 weapon for up to one hour.
 
-# 134. - *Mirror Image* © (V,S) level 2 Illusion [UB]
+# 135. - *Mirror Image* © (V,S) level 2 Illusion [UB]
 
 Three illusory duplicates of yourself appear in your space. Until the spell ends, each time a creature targets you with an attack, roll a d20 to determine whether the attack instead targets one of your duplicates.
 If you have 3 duplicates, you must roll a 6 or higher to change the attack's target to a duplicate. With 2 duplicates, you must roll an 8 or higher. With 1 duplicate, you must roll an 11 or higher.
 A duplicate's armor class is equal to 10 + your Dexterity modifier. If an attack hits a duplicate, the duplicate is destroyed. A duplicate can be destroyed only by an attack that hits it. It ignores all other damage and effects. The spell ends when all three duplicates are destroyed.
 A creature is unaffected by this spell if it is Blinded, or has Blindsight, Truesight or Tremorsense (doesn't apply if you don't touch ground).
 
-# 135. - Misty Step (V) level 2 Conjuration [SOL]
+# 136. - Misty Step (V) level 2 Conjuration [SOL]
 
 Teleports you to a free cell you can see, no more than 6 cells away.
 
-# 136. - Moon Beam (V,S) level 2 Evocation [Concentration] [SOL]
+# 137. - Moon Beam (V,S) level 2 Evocation [Concentration] [SOL]
 
 Conjures a vertical column of moonlight which causes radiant damage. Shapechangers have disadvantage on the save.
 
-# 137. - Noxious Spray (V,S) level 2 Evocation [UB]
+# 138. - Noxious Spray (V,S) level 2 Evocation [UB]
 
 You unleash a spray of noxious gases on a target within range. Make a ranged spell attack. On a hit, the target takes 4d6 poison damage and must succeed on a Constitution saving throw or spend all its next turn retching and heaving, unable to move or take actions. Constructs, elementals and undead are unaffected by this spell. When you cast this spell using a slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
 
-# 138. - Pass Without Trace (V,S) level 2 Abjuration [Concentration] [SOL]
+# 139. - Pass Without Trace (V,S) level 2 Abjuration [Concentration] [SOL]
 
 Make yourself and up to 5 allies stealthier for one hour.
 
-# 139. - Petal Storm (V,S) level 2 Conjuration [Concentration] [UB]
+# 140. - Petal Storm (V,S) level 2 Conjuration [Concentration] [UB]
 
 Choose an unoccupied 15-foot cube of air that you can see within range. An elemental force of swirling winds appears in the cube and lasts for the spell's duration. The cloud heavily obscures its area. Any creature that enters the storm for the first time on a turn or starts its turn there must make a Strength saving throw. On a failed save, the creature takes 3d4 slashing damage. As a bonus action, you can move the storm up to 30 ft in any direction.
 
-# 140. - Prayer of Healing (V) level 2 Evocation [SOL]
+# 141. - Prayer of Healing (V) level 2 Evocation [SOL]
 
 Heal multiple allies at the same time.
 
-# 141. - Protect Threshold (V,S) level 2 Abjuration [UB]
+# 142. - Protect Threshold (V,S) level 2 Abjuration [UB]
 
 Tracing arcane sigils along its boundary, you can ward a doorway, window, or other portal from entry. For the duration, an invisible eldritch creature stalks the warded portal. Any creature that attempts to pass through the portal must make a Wisdom saving throw or take 4d6 psychic damage, or half as much on a successful save.
 
-# 142. - Protection from Poison (V,S) level 2 Abjuration [SOL]
+# 143. - Protection from Poison (V,S) level 2 Abjuration [SOL]
 
 Cures and protects against poison.
 
-# 143. - Ray of Enfeeblement (V,S) level 2 Necromancy [Concentration] [SOL]
+# 144. - Ray of Enfeeblement (V,S) level 2 Necromancy [Concentration] [SOL]
 
 Weaken an enemy so they deal less damage for one minute.
 
-# 144. - *Rime's Binding Ice* © (S) level 2 Evocation [UB]
+# 145. - *Rime's Binding Ice* © (S) level 2 Evocation [UB]
 
 A burst of cold energy emanates from you in a 30-foot cone. Each creature in that area must make a Constitution saving throw. On a failed save, a creature takes 3d8 cold damage and is hindered by ice formations for 1 minute, or until it uses an action to break away the ice. A creature hindered by ice has its speed reduced to 0. On a successful save, a creature takes half as much damage and isn't hindered by ice.
 
-# 145. - Scorching Ray (V,S) level 2 Evocation [SOL]
+# 146. - Scorching Ray (V,S) level 2 Evocation [SOL]
 
 Fling rays of fire at one or more enemies.
 
-# 146. - See Invisibility (V,S) level 2 Divination [SOL]
+# 147. - See Invisibility (V,S) level 2 Divination [SOL]
 
 You can see invisible creatures.
 
-# 147. - *Shadow Blade* © (V,S) level 2 Illusion [Concentration] [UB]
+# 148. - *Shadow Blade* © (V,S) level 2 Illusion [Concentration] [UB]
 
 You weave together threads of shadow to create a sword of solidified gloom in your hand.
 
-# 148. - Shatter (V,S) level 2 Evocation [SOL]
+# 149. - Shatter (V,S) level 2 Evocation [SOL]
 
 Triggers a sudden noise that causes Thunder Damage in a 2-cell radius.
 
-# 149. - Silence (V,S) level 2 Illusion [Concentration] [SOL]
+# 150. - Silence (V,S) level 2 Illusion [Concentration] [SOL]
 
 Creates a sphere four cells in radius, inside which sound cannot exist. Stops thunder damage and prevents spellcasting using verbal components.
 
-# 150. - *Snilloc's Snowball Storm* © (V,S) level 2 Evocation [UB]
+# 151. - *Snilloc's Snowball Storm* © (V,S) level 2 Evocation [UB]
 
 A flurry of magic snowballs erupts from a point you choose within range. Each creature in a 3x3 cube centered on that point must make a Dexterity saving throw. A creature takes 3d8 cold damage on a failed save, or half as much damage on a successful one. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
 
-# 151. - Spider Climb (V,S) level 2 Transmutation [Concentration] [SOL]
+# 152. - Spider Climb (V,S) level 2 Transmutation [Concentration] [SOL]
 
 Touch an ally to allow them to climb walls like a spider for a limited time.
 
-# 152. - Spike Growth (V,S) level 2 Transmutation [Concentration] [SOL]
+# 153. - Spike Growth (V,S) level 2 Transmutation [Concentration] [SOL]
 
 Grows spikes and thorns in the area, making the terrain difficult and causing damage for every cell of movement.
 
-# 153. - Spiritual Weapon (V,S) level 2 Evocation [SOL]
+# 154. - Spiritual Weapon (V,S) level 2 Evocation [SOL]
 
 Summon a weapon that fights for you.
 
-# 154. - *Tasha's Mind Whip* © (V) level 2 Enchantment [UB]
+# 155. - *Tasha's Mind Whip* © (V) level 2 Enchantment [UB]
 
 You psychically lash out at one creature you can see within range. The target must make an Intelligence saving throw. On a failed save, the target takes 3d6 psychic damage, and it can't take a reaction until the end of its next turn. Moreover, on its next turn, it must choose whether it gets a move, an action, or a bonus action; it gets only one of the three. On a successful save, the target takes half as much damage and suffers none of the spell's other effects. When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
 
-# 155. - *Warding Bond* © (V,S) level 2 Abjuration [SOL]
+# 156. - *Warding Bond* © (V,S) level 2 Abjuration [SOL]
 
 Creates a bond with the target, who gains +1 AC, +1 to saving throws and resistance to all damage, but you share all damage it receives. Lasts for one hour.
 
-# 156. - *Web* © (V,S) level 2 Conjuration [Concentration] [UB]
+# 157. - *Web* © (V,S) level 2 Conjuration [Concentration] [UB]
 
 You conjure a mass of thick, sticky webbing at a point of your choice within range. The webs fill a 20-foot cube from that point for the duration. The webs are difficult terrain and lightly obscure their area. Each creature that enters them during its turn must make a Dexterity saving throw. On a failed save, the creature is restrained as long as it remains in the webs or until it breaks free. A creature restrained by the webs can use its actions to make a Strength check against your spell save DC. If it succeeds, it is no longer restrained.
 
-# 157. - *Wither and Bloom* © (V,S) level 2 Necromancy [UB]
+# 158. - *Wither and Bloom* © (V,S) level 2 Necromancy [UB]
 
 You invoke both death and life upon a 10-foot-radius sphere centered on an ally. Each enemy in that area must make a Constitution saving throw, taking 2d6 necrotic damage on a failed save, or half as much damage on a successful one. In addition, the target spends and rolls one of its unspent Hit Dice and regain a number of hit points equal to the roll plus your spellcasting ability modifier. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot above 2nd, and the number of Hit Dice that can be spent and added to the healing roll increases by one for each slot above 2nd.
 
-# 158. - Adder's Fangs (V,S) level 3 Conjuration [UB]
+# 159. - Adder's Fangs (V,S) level 3 Conjuration [UB]
 
 You create the visage of a massive green snake that appears for an instant before bearing down on your foe. Choose a creature  you can see within range. The target must make a constitution saving throw, taking 4d10 poison damage on a failure, or half as much damage on a successful one. A creature that fails its saving throw is also poisoned, and its speed is halved while poisoned by this spell. At the end of each of its turns, a target may make a constitution saving throw, ending the poison on a success. Otherwise, the poison lasts for 1 minute. When you cast this spell using a spell slot of 4th level or higher, you may target an additional creature within range for each slot level above 3rd.
 
-# 159. - *Aura of Vitality* © (V) level 3 Evocation [Concentration] [UB]
+# 160. - *Aura of Vitality* © (V) level 3 Evocation [Concentration] [UB]
 
 Healing energy radiates from you in an aura with a 30-foot radius. Until the spell ends, the aura moves with you, centered on you. You can use a bonus action to cause one creature in the aura (including you) to regain 2d6 hit points.
 
-# 160. - Beacon of Hope (V,S) level 3 Abjuration [Concentration] [SOL]
+# 161. - Beacon of Hope (V,S) level 3 Abjuration [Concentration] [SOL]
 
 Raise hope and vitality.
 
-# 161. - Bestow Curse (V,S) level 3 Necromancy [Concentration] [SOL]
+# 162. - Bestow Curse (V,S) level 3 Necromancy [Concentration] [SOL]
 
 Curses a creature you can touch.
 
-# 162. - *Blinding Smite* © (V) level 3 Evocation [Concentration] [UB]
+# 163. - *Blinding Smite* © (V) level 3 Evocation [Concentration] [UB]
 
 On your next hit your weapon flares with a bright light, and the attack deals an extra 3d8 radiant damage to the target. Additionally, the target must succeed on a Constitution saving throw or be blinded until the spell ends.
 A creature blinded by this spell makes another Constitution saving throw at the end of each of its turns. On a successful save, it is no longer blinded.
 
-# 163. - Call Lightning (V,S) level 3 Conjuration [Concentration] [SOL]
+# 164. - Call Lightning (V,S) level 3 Conjuration [Concentration] [SOL]
 
 Conjures a storm cloud from which you can call a vertical bolt of lightning to strike targets, dealing 3D10 lightning damage. Another bolt can be repeated every turn by using an action.
 
-# 164. - Conjure Animal (V,S) level 3 Conjuration [Concentration] [SOL]
+# 165. - Conjure Animal (V,S) level 3 Conjuration [Concentration] [SOL]
 
 Summon spirits in the form of beasts to help you in battle
 
-# 165. - Corrupting Bolt (V,S) level 3 Necromancy [UB]
+# 166. - Corrupting Bolt (V,S) level 3 Necromancy [UB]
 
 You can fire a pulse of necrotic energy that causes a creature's body to begin to wither and decay. Make a ranged attack against a creature. On a hit, the target takes 4d8 necrotic damage and must succeed a Constitution saving throw. On a failed saving throw, the next time you or an ally of yours hits the corrupted creature with an attack before the end of your next turn, the creature has vulnerability to all of that attack's damage, and then the corruption ends. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.
 
-# 166. - Counterspell (S) level 3 Abjuration [SOL]
+# 167. - Counterspell (S) level 3 Abjuration [SOL]
 
 Interrupt an enemy's spellcasting.
 
-# 167. - Create Food (S) level 3 Conjuration [SOL]
+# 168. - Create Food (S) level 3 Conjuration [SOL]
 
 Conjure 15 units of food.
 
-# 168. - *Crusader's Mantle* © (V) level 3 Evocation [Concentration] [UB]
+# 169. - *Crusader's Mantle* © (V) level 3 Evocation [Concentration] [UB]
 
 Surround yourself with a magical aura. Allies within the aura gain a bonus 1d4 radiant damage on their attacks.
 
-# 169. - Daylight (V,S) level 3 Evocation [SOL]
+# 170. - Daylight (V,S) level 3 Evocation [SOL]
 
 Summon a globe of bright light.
 
-# 170. - Dispel Magic (V,S) level 3 Abjuration [SOL]
+# 171. - Dispel Magic (V,S) level 3 Abjuration [SOL]
 
 End active spells on a creature or object.
 
-# 171. - *Elemental Weapon* © (V,S) level 3 Transmutation [Concentration] [UB]
+# 172. - *Elemental Weapon* © (V,S) level 3 Transmutation [Concentration] [UB]
 
 Imbue a non-magical weapon with elemental magic. It gains a +1 to attack and damage rolls, and it gains 1d4 of the corresponding element's damage. When casting with a 5 or 6 spell slots, the effects increased by one die while casting at a spell slot 7 or higher increases the effects by 2.
 
-# 172. - Fear (V,S) level 3 Illusion [Concentration] [SOL]
+# 173. - Fear (V,S) level 3 Illusion [Concentration] [SOL]
 
 Frighten creatures and force them to flee.
 
-# 173. - Fireball (V,S) level 3 Evocation [SOL]
+# 174. - Fireball (V,S) level 3 Evocation [SOL]
 
 Launch a fireball that explodes from a point of your choosing.
 
-# 174. - *Flame Arrows* © (M,V,S) level 3 Transmutation [Concentration] [UB]
+# 175. - *Flame Arrows* © (M,V,S) level 3 Transmutation [Concentration] [UB]
 
 You must be wielding a ranged weapon. When a target is hit by it, the target takes an extra 1d6 fire damage. The spell ends when twelve pieces of ammunition have been drawn from the quiver. When you cast this spell using a spell slot of 4th level or higher, the number of pieces of ammunition you can affect with this spell increases by two for each slot level above 3rd.
 
-# 175. - Fly (V,S) level 3 Transmutation [Concentration] [SOL]
+# 176. - Fly (V,S) level 3 Transmutation [Concentration] [SOL]
 
 An ally you touch gains the ability to fly for a limited time.
 
-# 176. - Haste (V,S) level 3 Transmutation [Concentration] [SOL]
+# 177. - Haste (V,S) level 3 Transmutation [Concentration] [SOL]
 
 Make an ally faster and more agile, and grant them an additional action for a limited time.
 
-# 177. - *Hunger of Hadar* © (V,S) level 3 Transmutation [Concentration] [UB]
+# 178. - *Hunger of Hadar* © (V,S) level 3 Transmutation [Concentration] [UB]
 
 You open a gateway to the dark between the stars, a region infested with unknown horrors. A 20-foot-radius sphere of blackness and bitter cold appears, centered on a point with range and lasting for the duration. The area extinguishes light, and creatures within it are blinded. Any creature that starts its turn in the area takes 2d6 cold damage. Any creature that ends its turn in the area must succeed on a Dexterity saving throw or take 2d6 acid damage as milky, otherworldly tentacles rub against it.
 
-# 178. - Hypnotic Pattern (S) level 3 Illusion [Concentration] [SOL]
+# 179. - Hypnotic Pattern (S) level 3 Illusion [Concentration] [SOL]
 
 Charms enemies to make them harmless until attacked, but also affects allies in range.
 
-# 179. - *Life Transference* © (V,S) level 3 Necromancy [UB]
+# 180. - *Life Transference* © (V,S) level 3 Necromancy [UB]
 
 You sacrifice some of your health to mend another creature's injuries. You take 4d8 necrotic damage, and one creature of your choice that you can see within range regains a number of hit points equal to twice the necrotic damage you take. When you cast this spell using a spell s lot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.
 
-# 180. - *Lightning Arrow* © (V,S) level 3 Transmutation [Concentration] [UB]
+# 181. - *Lightning Arrow* © (V,S) level 3 Transmutation [Concentration] [UB]
 
 The next time you make a ranged weapon attack during the spell's duration, the weapon's ammunition, or the weapon itself if it's a thrown weapon, transforms into a bolt of lightning. Make the attack roll as normal. The target takes 3d8 lightning damage on a hit, or half as much damage on a miss. Whether you hit or miss, each creature within 10 feet of the target must make a Dexterity saving throw. Each of these creatures takes 2d8 lightning damage on a failed save, or half as much damage on a successful one.  When you cast this spell using a spell slot of 4th level or higher, the damage for both effects of the spell increases by 1d8 for each slot level above 3rd.
 
-# 181. - Lightning Bolt (V,S) level 3 Evocation [SOL]
+# 182. - Lightning Bolt (V,S) level 3 Evocation [SOL]
 
 Unleash a stroke of lightning in a direction of your choice, damaging everyone it touches.
 
-# 182. - Mass Healing Word (V) level 3 Evocation [SOL]
+# 183. - Mass Healing Word (V) level 3 Evocation [SOL]
 
 Instantly heals up to six allies you can see.
 
-# 183. - Protection from Energy (V,S) level 3 Abjuration [Concentration] [SOL]
+# 184. - Protection from Energy (V,S) level 3 Abjuration [Concentration] [SOL]
 
 Touch one willing creature to give them resistance to this damage type.
 
-# 184. - *Pulse Wave* © (V,S) level 3 Evocation [UB]
+# 185. - *Pulse Wave* © (V,S) level 3 Evocation [UB]
 
 Hurl enemies away with intense gravitational pressure.
 
-# 185. - Remove Curse (V,S) level 3 Abjuration [SOL]
+# 186. - Remove Curse (V,S) level 3 Abjuration [SOL]
 
 Removes all curses affecting the target.
 
-# 186. - Revivify (M,V,S) level 3 Necromancy [SOL]
+# 187. - Revivify (M,V,S) level 3 Necromancy [SOL]
 
 Brings one creature back to life, up to 1 minute after death.
 
-# 187. - Sleet Storm (V,S) level 3 Conjuration [Concentration] [SOL]
+# 188. - Sleet Storm (V,S) level 3 Conjuration [Concentration] [SOL]
 
 Creates an area where the ground is slippery, vision is obscured, and concentration is harder.
 
-# 188. - Slow (V,S) level 3 Transmutation [Concentration] [SOL]
+# 189. - Slow (V,S) level 3 Transmutation [Concentration] [SOL]
 
 Slows and impairs the actions of up to 6 creatures.
 
-# 189. - Spirit Guardians (V,S) level 3 Conjuration [Concentration] [SOL]
+# 190. - Spirit Guardians (V,S) level 3 Conjuration [Concentration] [SOL]
 
 Call forth spirits to protect you.
 
-# 190. - *Spirit Shroud* © (V,S) level 3 Necromancy [Concentration] [UB]
+# 191. - *Spirit Shroud* © (V,S) level 3 Necromancy [Concentration] [UB]
 
 You call forth spirits of the dead, which flit around you for the spell's duration. The spirits are intangible and invulnerable.
 Until the spell ends, any attack you make deals 1d8 extra damage when you hit a creature within 10 ft of you. This damage is radiant, necrotic, or cold (your choice when you cast the spell). Any creature that takes this damage can't regain hit points until the start of your next turn.
 In addition, any enemy creature within 10ft of you when you cast, or that enters or starts its turn in that range has its movement speed lowered by 10ft until start of its next turn.
 When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for every two slot levels above 3rd.
 
-# 191. - Stinking Cloud (V,S) level 3 Conjuration [Concentration] [SOL]
+# 192. - Stinking Cloud (V,S) level 3 Conjuration [Concentration] [SOL]
 
 Create a cloud of incapacitating, noxious gas.
 
-# 192. - *Thunder Step* © (V) level 3 Conjuration [UB]
+# 193. - *Thunder Step* © (V) level 3 Conjuration [UB]
 
 You teleport yourself to an unoccupied space you can see within range. Immediately after you disappear, a thunderous boom sounds, and each creature within 10 feet of the space you left must make a Constitution saving throw, taking 3d10 thunder damage on a failed save, or half as much damage on a successful one. You can also teleport one willing ally. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d10 for each slot level above 3rd.
 
-# 193. - Tongues (V) level 3 Divination [SOL]
+# 194. - Tongues (V) level 3 Divination [SOL]
 
 Grants knowledge of all languages for one hour.
 
-# 194. - Vampiric Touch (V,S) level 3 Necromancy [Concentration] [SOL]
+# 195. - Vampiric Touch (V,S) level 3 Necromancy [Concentration] [SOL]
 
 Grants you a life-draining melee attack for one minute.
 
-# 195. - Wind Wall (V,S) level 3 Evocation [Concentration] [SOL]
+# 196. - Wind Wall (V,S) level 3 Evocation [Concentration] [SOL]
 
 Create a wall of wind that causes damage, pushes creatures and objects away, and disperses fogs and gases.
 
-# 196. - Winter's Breath (V,S) level 3 Conjuration [UB]
+# 197. - Winter's Breath (V,S) level 3 Conjuration [UB]
 
 Create a blast of cold wind to chill your enemies and knock them prone.
 
-# 197. - *Aura of Life* © (V) level 4 Abjuration [Concentration] [UB]
+# 198. - *Aura of Life* © (V) level 4 Abjuration [Concentration] [UB]
 
 Life-preserving energy radiates from you in an aura with a 30-foot radius. Until the spell ends, the aura moves with you, centered on you. Each non-hostile creature in the aura, including you, has resistance to necrotic damage, and its hit point maximum can't be reduced. In addition, a non-hostile, living creature regains 1 hit point when it starts its turn in the aura with 0 hit points.
 
-# 198. - *Aura of Purity* © (V) level 4 Abjuration [Concentration] [UB]
+# 199. - *Aura of Purity* © (V) level 4 Abjuration [Concentration] [UB]
 
 Purifying energy radiates from you in an aura with a 30-foot radius. Until the spell ends, the aura moves with you, centered on you. Each non-hostile creature in the aura, including you, can't become diseased, has resistance to poison damage, and has advantage on saving throws against effects that cause any of the following conditions: blinded, charmed, deafened, frightened, paralyzed, poisoned, and stunned.
 
-# 199. - Banishment (V,S) level 4 Abjuration [Concentration] [SOL]
+# 200. - Banishment (V,S) level 4 Abjuration [Concentration] [SOL]
 
 Banishes a creature as long as you concentrate. The creature can be permanently banished if it is extraplanar.
 
-# 200. - Black Tentacles (V,S) level 4 Conjuration [Concentration] [SOL]
+# 201. - Black Tentacles (V,S) level 4 Conjuration [Concentration] [SOL]
 
 Conjures black tentacles that restrain and damage creatures within the area of effect.
 
-# 201. - Blessing of Rime (V,S) level 4 Evocation [UB]
+# 202. - Blessing of Rime (V,S) level 4 Evocation [UB]
 
 You summon a chill wind that numbs the pain of your allies. Choose up to three creatures within range. Each creature gains 3d8 temporary hit points for the duration. While a creature has these hit points, if it would make a Constitution saving throw, it gains advantage on the roll. When you cast this spell using a spell slot of 5th level or higher, the temporary hit points increase by 1d8 for each slot level above 4th.
 
-# 202. - Blight (V,S) level 4 Necromancy [SOL]
+# 203. - Blight (V,S) level 4 Necromancy [SOL]
 
 Drains life from a creature, causing massive necrotic damage.
 
-# 203. - Brain Bulwark (V) level 4 Abjuration [UB]
+# 204. - Brain Bulwark (V) level 4 Abjuration [UB]
 
 For the duration, you or one willing creature you can see within range has resistance to psychic damage, as well as Immunity to the Charmed, Frightened, Fear, Mind dominated and Mind controlled conditions.
 
-# 204. - Confusion (V,S) level 4 Enchantment [Concentration] [SOL]
+# 205. - Confusion (V,S) level 4 Enchantment [Concentration] [SOL]
 
 Creates confusion and erratic behavior in a creature, possibly leading it to attack its allies.
 
-# 205. - Conjure 4 Elementals (V,S) level 4 Conjuration [Concentration] [SOL]
+# 206. - Conjure 4 Elementals (V,S) level 4 Conjuration [Concentration] [SOL]
 
 4 elementals are conjured (CR 1/2).
 
-# 206. - Conjure Minor Elementals (V,S) level 4 Conjuration [Concentration] [SOL]
+# 207. - Conjure Minor Elementals (V,S) level 4 Conjuration [Concentration] [SOL]
 
 Conjure elemental creatures under your command, which are dismissed when the spell ends or is broken.
 
-# 207. - Death Ward (V,S) level 4 Abjuration [SOL]
+# 208. - Death Ward (V,S) level 4 Abjuration [SOL]
 
 Protects the creature once against instant death or being reduced to 0 hit points.
 
-# 208. - Dimension Door (V) level 4 Conjuration [SOL]
+# 209. - Dimension Door (V) level 4 Conjuration [SOL]
 
 Transfers the caster and a friendly creature to a specified destination.
 
-# 209. - Dominate Beast (V,S) level 4 Enchantment [Concentration] [SOL]
+# 210. - Dominate Beast (V,S) level 4 Enchantment [Concentration] [SOL]
 
 Grants you control over an enemy beast.
 
-# 210. - Dreadful Omen (V,S) level 4 Enchantment [SOL]
+# 211. - Dreadful Omen (V,S) level 4 Enchantment [SOL]
 
 You whisper dreadful words that cause immense mental anguish in your enemies. On a failed wisdom saving throw, they take psychic damage and become frightened until the end of their next turn, moving away from you as much as possible. On a successful save, they take half as much damage and are not frightened.
 
-# 211. - Fire Shield (V,S) level 4 Evocation [SOL]
+# 212. - Fire Shield (V,S) level 4 Evocation [SOL]
 
 Grants resistance to fire or cold, and damages creatures attacking the caster with melee attacks.
 
-# 212. - Freedom of Movement (V,S) level 4 Abjuration [SOL]
+# 213. - Freedom of Movement (V,S) level 4 Abjuration [SOL]
 
 Grants immunity to movement restrictions, as well as being paralyzed or restrained.
 
-# 213. - Giant Insect (V,S) level 4 Transmutation [Concentration] [SOL]
+# 214. - Giant Insect (V,S) level 4 Transmutation [Concentration] [SOL]
 
 Conjures a giant version of a natural insect or arthropod.
 
-# 214. - *Gravity Sinkhole* © (V,S) level 4 Evocation [UB]
+# 215. - *Gravity Sinkhole* © (V,S) level 4 Evocation [UB]
 
 A 20-foot-radius sphere of crushing force forms at a point you can see within range and tugs at the creatures there. Each creature in the sphere must make a Constitution saving throw. On a failed save, the creature takes 5d10 force damage, and is pulled in a straight line toward the center of the sphere, ending in an unoccupied space as close to the center as possible. On a successful save, the creature takes half as much damage and isn't pulled. When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d10 for each slot level above 4th.
 
-# 215. - Greater Invisibility (V,S) level 4 Illusion [Concentration] [SOL]
+# 216. - Greater Invisibility (V,S) level 4 Illusion [Concentration] [SOL]
 
 Target becomes invisible for the duration, even when attacking or casting spells.
 
-# 216. - Guardian of Faith (V) level 4 Conjuration [SOL]
+# 217. - Guardian of Faith (V) level 4 Conjuration [SOL]
 
 Conjures a large spectral guardian that damages approaching enemies.
 
-# 217. - *Guardian of Nature* © (V) level 4 Transmutation [Concentration] [UB]
+# 218. - *Guardian of Nature* © (V) level 4 Transmutation [Concentration] [UB]
 
 A nature spirit answers your call and transforms you into a powerful guardian. The transformation lasts until the spell ends. You choose between a Beast or a Tree form.
 
-# 218. - Ice Storm (V,S) level 4 Evocation [SOL]
+# 219. - Ice Storm (V,S) level 4 Evocation [SOL]
 
 Causes bludgeoning and cold damage in the area, and turns the ground into difficult terrain.
 
-# 219. - Identify Creatures (V,S) level 4 Divination [SOL]
+# 220. - Identify Creatures (V,S) level 4 Divination [SOL]
 
 Reveals full bestiary knowledge for the affected creatures.
 
-# 220. - Irresistible Performance (V) level 4 Enchantment [UB]
+# 221. - Irresistible Performance (V) level 4 Enchantment [UB]
 
 You weave a song into the air, causing those who hear it to applaud its magnificence. All creatures of your choice inside a 30-foot-cube within range must make a Charisma saving throw or be forced to clap and shout until the start of your next turn. A creature that is charmed by you always fails this saving throw. A clapping creature cannot perform any actions that require their hands or mouth but can otherwise act normally. This spell has no effect on creatures that are immune to charm.
 
-# 221. - *Mordenkainen's Faithful Hound* © (V,S) level 4 Conjuration [UB]
+# 222. - *Mordenkainen's Faithful Hound* © (V,S) level 4 Conjuration [UB]
 
 You conjure a phantom watchdog in an unoccupied space that you can see within range, where it remains for the duration. The hound has Darkvision up to 60 ft, Truesight up to 80 ft, is invisible to all creatures except you and can't be harmed. During each of your turns, the hound can attempt to bite one creature within 5 feet of it that is hostile to you as a free action. The hound's attack bonus is equal to your spellcasting ability modifier + your proficiency bonus. On a hit, it deals 4d8 piercing damage.
 
-# 222. - Phantasmal Killer (V,S) level 4 Illusion [Concentration] [SOL]
+# 223. - Phantasmal Killer (V,S) level 4 Illusion [Concentration] [SOL]
 
 Causes psychic damage to the target creature with each turn, unless a saving throw is successful or the effect ends.
 
-# 223. - *Raulothim's Psychic Lance* © (V) level 4 Enchantment [UB]
+# 224. - *Raulothim's Psychic Lance* © (V) level 4 Enchantment [UB]
 
 You unleash a shimmering lance of psychic power from your forehead at a creature that you can see within range. It must succeed on an Intelligence saving throw or take 7d6 psychic damage and be incapacitated until the end of your next turn. On a successful save, the creature takes half damage and isn't incapacitated. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 4th.
 
-# 224. - *Staggering Smite* © (V) level 4 Evocation [Concentration] [UB]
+# 225. - *Staggering Smite* © (V) level 4 Evocation [Concentration] [UB]
 
 The next time you hit a creature with a weapon attack during this spell's duration, your weapon pierces both body and mind, and the attack deals an extra 4d6 psychic damage to the target. The target must make a Wisdom saving throw. On a failed save, it has disadvantage on attack rolls and ability checks, and can't take reactions, until the end of its next turn.
 
-# 225. - Stoneskin (M,V,S) level 4 Abjuration [Concentration] [SOL]
+# 226. - Stoneskin (M,V,S) level 4 Abjuration [Concentration] [SOL]
 
 Grants resistance to non-magical bludgeoning, slashing, and piercing damage.
 
-# 226. - Wall of Fire (V,S) level 4 Evocation [Concentration] [SOL]
+# 227. - Wall of Fire (V,S) level 4 Evocation [Concentration] [SOL]
 
 Create a burning wall that injures creatures in or next to it.
 
-# 227. - *Banishing Smite* © (V) level 5 Abjuration [Concentration] [UB]
+# 228. - *Banishing Smite* © (V) level 5 Abjuration [Concentration] [UB]
 
 Your next hit deals additional 5d10 force damage with your weapon. Additionally, if this attack reduces the target to 50 hit points of fewer, you banish it for 1 min.
 
-# 228. - *Circle of Power* © (V) level 5 Abjuration [Concentration] [UB]
+# 229. - *Circle of Power* © (V) level 5 Abjuration [Concentration] [UB]
 
 Divine energy radiates from you, distorting and diffusing magical energy within 30 feet of you. Until the spell ends, the sphere moves with you, centered on you. For the duration, each friendly creature in the area, including you, has advantage on saving throws against spells and other magical effects. Additionally, when an affected creature succeeds on a saving throw made against a spell or magical effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throws.
 
-# 229. - Cloudkill (V,S) level 5 Conjuration [Concentration] [SOL]
+# 230. - Cloudkill (V,S) level 5 Conjuration [Concentration] [SOL]
 
 Creates an obscuring and poisonous cloud. The cloud moves every round.
 
-# 230. - Cone of Cold (V,S) level 5 Evocation [SOL]
+# 231. - Cone of Cold (V,S) level 5 Evocation [SOL]
 
 Inflicts massive cold damage in the cone of effect.
 
-# 231. - Conjure Elemental (V,S) level 5 Conjuration [Concentration] [SOL]
+# 232. - Conjure Elemental (V,S) level 5 Conjuration [Concentration] [SOL]
 
 Conjures an elemental of the chosen element that fights alongside you. If you lose concentration, the elemental remains and becomes hostile.
 
-# 232. - Contagion (V,S) level 5 Necromancy [SOL]
+# 233. - Contagion (V,S) level 5 Necromancy [SOL]
 
 Hit a creature to inflict a disease from the options.
 
-# 233. - *Dawn* © (V,S) level 5 Evocation [Concentration] [UB]
+# 234. - *Dawn* © (V,S) level 5 Evocation [Concentration] [UB]
 
 The light of dawn shines down on a location you specify within range. Until the spell ends, a 30-foot-radius, 40-foot-high cylinder of bright light glimmers there. This light is sunlight. When the cylinder appears, each creature in it must make a Constitution saving throw, taking 4d10 radiant damage on a failed save, or half as much damage on a successful one. A creature must also make this saving throw whenever it ends its turn in the cylinder. If you're within 60 feet of the cylinder, you can move it up to 60 feet as a bonus action on your turn.
 
-# 234. - *Destructive Wave* © (V) level 5 Evocation [UB]
+# 235. - *Destructive Wave* © (V) level 5 Evocation [UB]
 
 You strike the ground, creating a burst of divine energy that ripples outward from you. Each creature you choose within 30 feet of you must succeed on a Constitution saving throw or take 5d6 thunder damage, as well as 5d6 radiant or necrotic damage, and be knocked prone. A creature that succeeds on its saving throw takes half as much damage and isn't knocked prone.
 
-# 235. - Dispel Evil and Good (V,S) level 5 Abjuration [Concentration] [SOL]
+# 236. - Dispel Evil and Good (V,S) level 5 Abjuration [Concentration] [SOL]
 
 Celestial, elementals, feys, fiends, and undead have disadvantage on attacks against you. This spell also allows you to cancel hostile enchantments or dismiss extraplanar creatures hit by your attacks once.
 
-# 236. - Dominate Person (V,S) level 5 Enchantment [Concentration] [SOL]
+# 237. - Dominate Person (V,S) level 5 Enchantment [Concentration] [SOL]
 
 Grants you control over an enemy creature.
 
-# 237. - *Far Step* © (V) level 5 Conjuration [Concentration] [UB]
+# 238. - *Far Step* © (V) level 5 Conjuration [Concentration] [UB]
 
 You teleport up to 60 ft to an unoccupied space you can see. On each of your turns before the spell ends, you can use a bonus action to teleport in this way again.
 
-# 238. - Flame Strike (V,S) level 5 Evocation [SOL]
+# 239. - Flame Strike (V,S) level 5 Evocation [SOL]
 
 Conjures a burning column of fire and radiance affecting all creatures inside.
 
-# 239. - Greater Restoration (V,S) level 5 Abjuration [SOL]
+# 240. - Greater Restoration (V,S) level 5 Abjuration [SOL]
 
 Removes one detrimental condition, such as a charm or curse, or an effect that reduces an ability score or hit points.
-
-# 240. - Hold Monster (V,S) level 5 Enchantment [Concentration] [SOL]
-
-Paralyzes a creature unless it succeeds a WIS saving throw. No effect on undead.
 
 # 241. - Hold Monster (V,S) level 5 Enchantment [Concentration] [SOL]
 
