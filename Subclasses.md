@@ -269,7 +269,7 @@ Learn and have always prepared:
 
 	III	Protection from Energy, Stinking Cloud
 
-	IV	Blight, Stoneskin
+	IV	Blight, Vitriolic Sphere
 
 	V	Cloudkill, Contagion
 
@@ -447,6 +447,8 @@ Once per rest as a free action, you can choose one benefit which will last until
 * Infectious Fury
 
 When you hit a creature with your natural weapons while you are raging, the beast within you can curse your target with rabid fury. The target must succeed on a Wisdom saving throw (DC equal to 8 + your Constitution modifier + your proficiency bonus) or suffer one of the following effects (your choice).
+
+You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
 
 * Infectious Fury: Compelled Strike
 
@@ -1164,12 +1166,12 @@ Bards of the College of Swords entertain through daring feats of weapon prowess.
 
 ### Level 3
 
-* Audacious Whirl
+* Blade Flourish
 
 Whenever you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a melee weapon attack that you make as part of this action hits a creature, you can expend one use of your Bardic Inspiration to cause the weapon to deal extra damage to the target you hit. The damage equals the number you roll on the Bardic Inspiration die. You also choose a particular maneuver:
-• Defensive Whirl: You add the Bardic Inspiration die roll to your AC until the start of your next turn.
-• Slashing Whirl: You deal the extra damage to all other enemy creatures within 5 feet of you.
-• Mobile Whirl: You gain benefits of disengage until the end of your turn.
+• Defensive Flourish: You add the Bardic Inspiration die roll to your AC until the start of your next turn.
+• Slashing Flourish: You deal the extra damage to all other enemy creatures within 5 feet of you.
+• Mobile Flourish: You gain benefits of disengage until the end of your turn.
 
 * Bonus Proficiencies
 
@@ -1193,9 +1195,9 @@ You gain an extra attack and can now attack up to 2 times in your turn.
 
 ### Level 14
 
-* Masterful Whirl
+* Master's Flourish
 
-Whenever you use an Audacious Whirl option, you can roll a D6 and use it instead of expending a Bardic Inspiration die.
+Whenever you use a Blade Flourish option, you can roll a D6 and use it instead of expending a Bardic Inspiration die.
 
 
 
@@ -2783,7 +2785,56 @@ While in your Starry Form, you become partially incorporeal, giving you resistan
 
 
 
-## 9. Circle of Winds [SOL]
+## 9. Circle of the Wildfire [UB]
+
+Druids within the Circle of Wildfire understand that destruction is sometimes the precursor of creation, such as when a forest fire promotes later growth. These druids bond with a primal spirit that harbors both destructive and creative power, allowing the druids to create controlled flames that burn away one thing but give life to another.
+
+
+### Level 2
+
+* Expanded Spells
+
+
+	I	Burning Hands, Cure Wounds
+
+	II	Flaming Sphere, Scorching Ray
+
+	III	Ashardalon's Stride, Revivify
+
+	IV	Aura of Life, Fire Shield
+
+	V	Flame Strike, Mass Cure Wounds
+
+
+
+* Summon Wildfire Spirit
+
+You can summon the primal spirit bound to your soul. As an action, you can expend one use of your Wild Shape feature to summon your wildfire spirit, rather than assuming a beast form. The spirit appears in an unoccupied space of your choice that you can see within 30 feet of you. Each creature within 10 feet of the spirit (other than you) when it appears must succeed on a Dexterity saving throw against your spell save DC or take 2d6 fire damage.
+
+
+### Level 6
+
+* Enhanced Bond
+
+The bond with your wildfire spirit enhances your destructive and restorative spells. Whenever you cast a spell that deals fire damage or restores hit points while your wildfire spirit is summoned, roll a d8, and you gain a bonus equal to the number rolled to one damage or healing roll of the spell.
+
+
+### Level 10
+
+* Cauterizing Flames
+
+You gain the ability to turn death into magical light that can heal or incinerate. When a Small or larger creature dies within 30 feet of you or your wildfire spirit, a harmless spectral light springs forth in the dead creature's space and flickers there for 1 minute. When a creature you can see enters that space, you can use your reaction to extinguish the spectral flame there and either heal the creature or deal fire damage to it. The healing or damage equals 2d10 + your Wisdom modifier. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+
+
+### Level 14
+
+* Blazing Revival
+
+When you are reduced to 0 hit points and thereby fall unconscious, you can regain half your hit points and immediately rise to your feet. Once you use this feature, you can't use it again until you finish a long rest.
+
+
+
+## 10. Circle of Winds [SOL]
 
 Druids from this circle draw their strength from the winds. As the Cataclysm raged, the connection druids felt to nature frayed. But not so for the Circle of the Winds. They felt the mana currents carried by the winds and through them a connection to nature. Through this, they were able to protect nature from the worst of the cataclysm-born depredations.
 
@@ -2936,6 +2987,10 @@ For battle masters, a battle is a test of wit as much as a test of might. They e
 
 ### Level 3
 
+* Additional Superiority Die
+
+You gain an additional superiority die.
+
 * Maneuvers
 
 You learn three special techniques called maneuvers. Using a maneuver costs one superiority die. Most maneuvers enhance your attacks in a way and add the superiority die's roll to the attack's damage. You can only have one maneuver active at a time. Some of your maneuvers require your target to make a saving throw to avoid its detrimental effects. The Maneuver DC of these maneuvers is 8 + proficiency bonus + Strength or Dexterity modifier, whichever is higher.
@@ -3004,6 +3059,10 @@ You can replace one maneuver you know with a new one.
 
 ### Level 18
 
+* Master of Warfare
+
+During combat, you regain a superiority die at the start of each of your turns.
+
 * Replace Maneuver
 
 You can replace one maneuver you know with a new one.
@@ -3011,13 +3070,6 @@ You can replace one maneuver you know with a new one.
 * Superiority Die Size (d12)
 
 Your superiority die is upgraded to D12.
-
-* Tactical Awareness
-
-While you are not incapacitated, you gain the following benefits:
-• Once per turn, your weapon attack deals extra damage equal to your proficiency bonus.
-• Attacks of Opportunity you make are done with advantage.
-• Attacks of Opportunity against you are done with disadvantage.
 
 
 
@@ -3349,16 +3401,16 @@ Whether they are loved, respected or feared, warlords are primarily known for on
 
 ### Level 3
 
-* Battlefield Experience
-
-You gain a bonus to initiative rolls equal to your Wisdom modifier (minimum +1).
-
 * Press the Advantage
 
 As you strike, you call out sharp commands to your allies, spurring them to action and allowing them to take advantage of the opening. Once during your turn when you hit a creature with a melee weapon attack, you can immediately initiate one of the following maneuvers:
 • Exploit Opening - The next attack roll made by an attacker other than yourself against this creature is made with advantage. The attack must be made before the start of your next turn.
 • Predict Attack - The creature has disadvantage on the next attack roll it makes before the start of your next turn.
 • Covering Strike - All allies other than yourself don't provoke opportunity attacks from this creature. This effect lasts until the start of your next turn.
+
+* Relentlessness
+
+You gain a bonus to initiative rolls equal to your Strength modifier (minimum +1).
 
 
 ### Level 7
@@ -3372,14 +3424,14 @@ You can use your bonus action to order an ally other than yourself that you can 
 
 * Coordinated Assault
 
-Once during your turn when you hit a creature with a melee weapon attack, you can issue an order to assault the creature, allowing all allies to use their reaction to make an attack of opportunity against it. You can use this feature three times per long rest.
+Once during your turn when you hit a creature with a melee weapon attack, you can issue an order to assault the creature, allowing all allies to use their reaction to make an attack of opportunity against it. You can use this feature a number of times per long rest equal to your proficiency bonus.
 
 
 ### Level 15
 
-* Battle Plan
+* Commanding Presence
 
-Your Battlefield Experience now extends to all allied creatures within 30 feet of you.
+You add half your Strength modifier (rounded up, minimum +1) as initiative bonus to all allied creatures (other than you) within 30 feet of you. In addition, you and all allied creatures within 30 feet of you roll all saving throws against charm and frightened effects with advantage.
 
 
 ### Level 18
@@ -3505,13 +3557,6 @@ You choose one type of dragon as your ancestor. The damage type associated with 
 * Elemental Breath
 
 Once during your turn, you can forgo one of your main action attacks to exhale elemental energy. The shape and damage type of your breath depend on your Dragon Ancestry feature. Each creature affected by your breath must pass a Dexterity saving throw or receive three martial arts dice as damage type of your Dragon Ancestry feature (save for half). You can use this feature a number of times per long rest equal to your proficiency bonus, and you can spend 2 ki instead if you are out of uses. At 17th level, the damage of your breath increases to four martial arts dice.
-
-
-### Level 6
-
-* Reactive Skin
-
-When you are attacked, you can use your reaction and pay 1 Ki to gain resistance to all damage until the end of attacker's turn. If the attacker uses melee attacks against you, they receive one martial arts die as damage type of your Dragon Ancestry feature each time they hit you.
 
 
 ### Level 11
@@ -3767,20 +3812,6 @@ After you make an attack roll with a monk weapon or an unarmed attack, and criti
 * Propelled Weal
 
 After you make an attack roll with a monk weapon or an unarmed attack, and critically hit, you refund 1 Ki point.
-
-
-### Level 11
-
-* Brutal Weal
-
-After you make an attack roll with a monk weapon or an unarmed attack, and critically hit, you deal additional damage equal to one roll of your martial arts die.
-
-
-### Level 17
-
-* Their Woe
-
-After you make an attack roll with a monk weapon or an unarmed attack, and critically miss, you instead deal the Woe damage to the target instead of yourself.
 
 
 
@@ -5210,30 +5241,30 @@ Duelists possess a swaggering bravado. They are quick-witted, self-sufficient, a
 
 You don't need advantage on the attack roll to use your Sneak Attack against a creature if you are within 5 ft of it, no other creatures are within 5 ft of you, and you don't have disadvantage on the attack roll. All the other Sneak Attack rules still apply.
 
-* Sure Footed
+* Swirling Dance
 
-While unarmored or wearing light armor with no shield, gain additional +2 AC and advantage on initiative rolls.
+When a creature misses you with a melee attack roll while you are wielding a melee weapon, you can use your reaction to make an immediate attack of opportunity against that creature.
 
 
 ### Level 9
 
-* Swirling Dance
+* Bravado
 
-Starting at 9th level, when a creature misses you with a melee attack roll, you can use your reaction to make an immediate attack of opportunity against that creature.
+Whenever you Sneak Attack a creature with a melee weapon, you gain non-stacking 1d6 bonus to your AC until the start of your next turn.
 
 
 ### Level 13
 
 * Reflexive Parry
 
-Starting at 13th level, once per turn while you aren't dazzled, incapacitated, shocked or slowed and get hit by a melee weapon attack, you immediately use your Uncanny Dodge feature without needing or consuming your reaction.
+Once per turn while you aren't dazzled, incapacitated, shocked or slowed and get hit by a melee weapon attack, you immediately use your Uncanny Dodge feature without needing or consuming your reaction.
 
 
 ### Level 17
 
 * Master Duelist
 
-Starting at 17th level, immediately after you use your Sneak Attack, you make another attack against the same target using your main hand weapon, provided you are within 5 ft of it and no other creatures are within 5 ft of you.
+Immediately after you use your Sneak Attack, you make another attack against the same target using your main hand weapon, provided you are within 5 ft of it and no other creatures are within 5 ft of you.
 
 
 
@@ -5695,8 +5726,6 @@ Starting at 1st level, you can use your action to teleport a creature within 60 
 
 	V	Hold Monster
 
-	VI	Globe Of Invulnerability
-
 
 
 
@@ -5745,8 +5774,6 @@ Your non-two-handed weapon attacks count as magical, and you use your spell cast
 	IV	Fire Shield
 
 	V	Mind Twist
-
-	VI	Globe Of Invulnerability
 
 
 
@@ -5974,8 +6001,6 @@ You become proficient in Stealth and Deception skills, learn Venomous Spike cant
 
 	V	Dominate Person
 
-	VI	Globe Of Invulnerability
-
 
 
 * Spell Sneak Attack
@@ -6006,6 +6031,44 @@ Starting at 14th level, while you are in dim light or darkness, you gain the fol
 * Touch of Darkness
 
 Starting at 18th level, your gain the ability to corrupt creatures on touch and siphon their health. Using your action as a spell attack with touch range, deal 8d8 necrotic damage to a creature on successful hit and heal for the half the damage dealt. You can use this feature three times per long rest, and you can pay 4 Sorcery Points instead if you are out of uses.
+
+
+
+## 10. Wild Magic [ALPHA] [UB]
+
+Your innate magic comes from the wild forces of chaos that underlie the order of creation. You might have endured exposure to some form of raw magic, perhaps through a planar portal leading to Limbo, the Elemental Planes, or the mysterious Far Realm. Perhaps you were blessed by a powerful fey creature or marked by a demon. Or your magic could be a fluke of your birth, with no apparent cause or reason. However, it came to be, this chaotic magic churns within you, waiting for any outlet.
+
+
+### Level 1
+
+* Tides of Chaos
+
+You can manipulate the forces of chance and chaos to gain advantage on one attack roll, ability check, or saving throw. Once you do so, you must finish a long rest before you can use this feature again.
+
+* Wild Magic Surge
+
+Your spellcasting can unleash surges of untamed magic. Once per turn, you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll a 1, roll on the Wild Magic Surge table to create a magical effect. If that effect is a spell, it is too wild to be affected by your Metamagic, and if it normally requires concentration, it doesn't require concentration in this case; the spell lasts for its full duration.
+
+
+### Level 6
+
+* Bend Luck
+
+Starting at 6th level, you have the ability to twist fate using your wild magic. When another creature you can see makes an attack roll, an ability check, or a saving throw, you can use your reaction and spend 2 sorcery points to roll 1d4 and apply the number rolled as a bonus or penalty to the creature's roll.
+
+
+### Level 14
+
+* Controlled Chaos
+
+You gain a modicum of control over the surges of your wild magic. Whenever you roll on the Wild Magic Surge table, you can roll twice and use either number.
+
+
+### Level 18
+
+* Spell Bombardment
+
+He harmful energy of your spells intensifies. When you roll damage for a spell and roll the highest number possible on any of the dice, you add one additional dice roll to the damage. You can use the feature only once per turn.
 
 
 
