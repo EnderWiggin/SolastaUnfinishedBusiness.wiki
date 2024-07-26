@@ -33,3 +33,4 @@
 - [[Metamagic]]
 - [[Spells]]
 - [[Armors and Weapons]]
+- [[Wild Magic Surge Effects]]
