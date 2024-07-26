@@ -15,6 +15,6 @@
 15. **Mass Invisibility** - Each creature within 30 feet of you becomes invisible for the next minute. The invisibility ends on a creature when it attacks or casts a spell.
 16. **Action Surge** - You can take one additional action immediately.
 17. **Piercing Vulnerability** - You and all creatures within 30 feet of you gain vulnerability to piercing damage for the next minute.
-18. **Resistances **- You gain resistance to all damage for the next minute.
+18. **Resistances** - You gain resistance to all damage for the next minute.
 19. **Lightning Strike** - Up to three creatures you choose within 30 feet of you take 4d10 lightning damage as a free action before your turn ends.
 20. **Refill Sorcery** - You regain all expended sorcery points.
