@@ -9,7 +9,7 @@
 9. **Spell Slot** - You regain your lowest-level expended spell slot.
 10. **Maximize Spell** - Maximize the damage of the next damaging spell you cast within the next minute.
 11. **Random Flight** - A random creature within 60 feet of you can fly for a minute.
-12. **Grease **- You cast Grease centered on self.
+12. **Grease** - You cast Grease centered on self.
 13. **Mirror Image** - You cast Mirror Image.
 14. **Wild Healing** - Each creature within 30 feet of you (other than you) takes 1d10 necrotic damage. You regain hit points equal to the sum of the necrotic damage dealt.
 15. **Mass Invisibility** - Each creature within 30 feet of you becomes invisible for the next minute. The invisibility ends on a creature when it attacks or casts a spell.
