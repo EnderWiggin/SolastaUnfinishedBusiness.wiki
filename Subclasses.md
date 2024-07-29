@@ -167,9 +167,9 @@ When you hit an enemy with your attack you can channel magical energy through th
 
 * Improved Defender
 
-Your Arcane Jolt and steel defender become more powerful:
-• The extra damage and the healing of your Arcane Jolt both increase to 4d6.
-• Your steel defender gains a +2 bonus to Armor Class.
+Your Force Jolt and Steel Defender become more powerful:
+• The extra damage of your Force Jolt increase to 4d6.
+• Your Steel Defender gains a +2 bonus to Armor Class.
 
 
 
@@ -2006,7 +2006,7 @@ The Mischief domain is followed by those who pursue joy, pleasure, and wealth th
 
 * Borrowed Luck
 
-When you fail a saving throw where you did not have disadvantage, you can use your reaction to roll again. If you succeed, you will have disadvantage on your next saving throw.​​​​​​​
+When you fail a saving throw where you did not have disadvantage, you can use your reaction to roll again. If you succeed, you will have disadvantage on your next saving throw.
 
 * Mischief Domain Spells
 
@@ -2040,7 +2040,7 @@ When you hit a creature with a melee or ranged weapon attack, you can Channel Di
 
 * Elusive Target
 
-Starting at level 6, you are extremely hard to corner in close combat. When a melee attack hits you, you can use your reaction to gain the benefits of Dodging and Disengaging until the end of your next turn.​​​​​​
+Starting at level 6, you are extremely hard to corner in close combat. When a melee attack hits you, you can use your reaction to gain the benefits of Dodging and Disengaging until the end of your next turn.
 
 
 ### Level 8
@@ -3132,14 +3132,14 @@ You can use a bonus action to give all allies within 3 cells of you (including y
 
 ### Level 7
 
-* Coordinated Defense​​​​​​​
+* Coordinated Defense
 
 When you use the attack action, you can forego one of your attacks to grant an ally within 3 cells of you (including yourself) Dodge until the start of your next turn.
 
 
 ### Level 10
 
-* Invigorating Shout​​​​​​​
+* Invigorating Shout
 
 Rousing Shout's range increases from 3 to 6 cells. Allies affected by Rousing Shout now also gain temporary hit points equal to your level for 1 minute.
 
@@ -6043,11 +6043,11 @@ Your innate magic comes from the wild forces of chaos that underlie the order of
 
 * Tides of Chaos
 
-You can manipulate the forces of chance and chaos and reroll attack rolls or saving throws, with advantage, whenever you fail on your first attempt. Whenever you do so, you automatically roll on the Wild Magic Surge table the next time you cast a levelled spell. You can use this feature a number of times equal to your proficiency bonus per long rest.
+You can manipulate the forces of chance and chaos to reroll with advantage a failed attack roll or saving throw. You can use this feature once per long rest. You can also, once during your turn as a free action, roll on the Wild Magic Surge table and regain one use of it.
 
 * Wild Magic Surge
 
-Your spellcasting can unleash surges of untamed magic. Once per turn, you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll a 1 or a 2, roll on the Wild Magic Surge table if you haven't rolled before during your turn to create a magical effect. If that effect is a spell, it is too wild to be affected by your Metamagic. The spell lasts for its full duration.
+Your spellcasting can unleash surges of untamed magic. Once per turn, you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll less or equal 2, roll on the Wild Magic Surge table. If that effect is a spell, it is too wild to be affected by your Metamagic, and it doesn't require concentration.
 
 
 ### Level 6
@@ -6068,7 +6068,7 @@ You gain a modicum of control over the surges of your wild magic. Whenever you r
 
 * Spell Bombardment
 
-The harmful energy of your spells intensifies. When you roll damage for a spell and roll the highest number possible on any of the dice, you add one additional dice roll to the damage. You can use the feature only once per turn.
+The harmful energy of your spells intensifies. When you roll damage for a spell and roll the highest number possible on any of the dice, choose one of these dice and add it as the highest number possible to the total damage dealt. 
 
 
 
