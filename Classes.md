@@ -198,7 +198,7 @@ Simple Weapons,Martial Weapons
 * Rage
 
 In battle, you fight with primal ferocity. On your turn, you can enter a rage as a bonus action. This grants you advantage on strength saves and checks, an initial +2 bonus to melee attack damage, and resistance to slashing, bludgeoning, and piercing damage. You gain these benefits only if you are not wearing heavy armor. Lasts for 1 minute or ends if you have not attacked or suffered damage since your last turn.
- You start with 2 rages, renewed after a long rest. At level 7, you regain one rage point after a short rest.
+  You start with 2 rages, renewed after a long rest.
 
 * Saving Throw Proficiencies
 
@@ -214,10 +214,6 @@ When you are not wearing armor, your Armor Class equals 10 + your Dexterity modi
 * Danger Sense
 
 You have advantage on Dexterity saving throws for effects and spells, as long as you are not blinded or incapacitated.
-
-* Fighting Style
-
-Choose a fighting style as a specialty.
 
 * Reckless Attack
 
@@ -280,11 +276,9 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 Increase your rage damage by +1
 
-* Brutal Strike
+* Brutal Critical
 
-When you use Reckless Attack, one of your Strength-based attack rolls you make before your turn ends deals an extra 1d10 damage of the same type dealt by the weapon or Unarmed Strike, and you can also choose one of the following effects if it hits:
-• Forceful Blow. The target is pushed 15 feet straight away from you.
-• Hamstring Blow. The target's Speed is reduced by 15 feet until the start of your next turn.
+You can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack.
 
 
 ## Level 11
@@ -307,11 +301,9 @@ You can rage one additional time per long rest.
 
 ## Level 13
 
-* Brutal Strike Improvement
+* Brutal Critical (Advanced)
 
-You have honed new ways to attack furiously. The following effects are now among your Brutal Strike options:
-• Staggering Blow. The target has Disadvantage on the next saving throw it makes, and it can't make Opportunity Attacks until the start of your next turn.
-• Sundering Blow. Your blow leaves an opening in the creature's defense for an ally until the start of your next turn. The next attack roll made by a creature other than you against the target gains a 1d10 bonus to attack and damage roll.
+Add another damage die to critical hits.
 
 
 ## Level 15
@@ -338,9 +330,9 @@ Increase your rage damage by +1
 
 You can rage one additional time per long rest.
 
-* Brutal Strike Improvement
+* Brutal Critical (Advanced)
 
-The extra damage your Brutal Strike deals increases to 2d10.
+Add another damage die to critical hits.
 
 
 ## Level 18
@@ -668,6 +660,7 @@ Druids are part of an ancient order dedicated to nature. Their powers and spells
 * Druid Armor Proficiencies
 
 Light Armor,Medium Armor,Shield
+You cannot wear any armor made of: Metal
 
 * Druid Skills
 
@@ -912,6 +905,10 @@ Despite their name, not all monks live a contemplative, religious life. However,
 
 You can roll a d4 in place of the normal damage of your unarmed strike or monk weapon while not wearing any armor or shield. This die changes as you gain monk levels (d6 at the 5th level, d8 at the 11th level). You can use dexterity instead of strength for the attack and damage rolls of your unarmed strikes and monk weapons.
 
+* Martial Arts - Bonus Unarmed Strike
+
+When you use the Attack action with an unarmed strike or a monk weapon on your turn, you can make one unarmed strike as a bonus action. For example, if you take the Attack action and attack with a quarterstaff, you can also make an unarmed strike as a bonus action, assuming you haven't already taken a bonus action this turn.
+
 * Monk Skills
 
 Choose 2 of these skills: Acrobatics,Athletics,History,Insight,Religion,Stealth
@@ -935,13 +932,9 @@ When you are not wearing armor, your armor class equals 10 + your dexterity modi
 
 ## Level 2
 
-* Abundant Ki
-
-Add half your proficiency bonus (rounded down) to your Ki Points pool.
-
 * Flurry of Blows
 
-You can spend 1 Ki point to make two unarmed strikes as a bonus action.
+After the Attack action has been used on your turn, you can spend 1 Ki point to make two unarmed strikes as a bonus action.
 
 * Ki Points
 
@@ -1023,25 +1016,14 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 * Unarmored Movement - Improved
 
-Starting at the 9th level, you gain the ability to move along vertical surfaces without falling.
+Starting at the 9th level, climbing becomes second nature to you. Climbing no longer costs you extra movement.
 
 
 ## Level 10
 
-* Heightened Metabolism
-
-Your training has pushed your body and mind to new levels. Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits:
-• Flurry of Blows: When you use Flurry of Blows, you make three Unarmed Strikes with it instead of two.
-• Patient Defense: When you use Patient Defense, you gain a number of temporary hit points equal to two rolls of your Martial Arts die.
-• Step of the Wind: When you use either Step of the Wind feature (Disengage or Dash), you also gain the benefits of the other effect.
-
 * Purity of Body
 
 At the 10th level, your mastery of the Ki flowing through you makes you immune to disease and poison.
-
-* Step of the Wind
-
-You can spend 1 Ki point to take both the Disengage and Dash action as a bonus action on your turn, and your jump distance is doubled for the turn.
 
 
 ## Level 12
@@ -1084,9 +1066,9 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 ## Level 18
 
-* Superior Defense
+* Empty Body
 
-As a free action, you can spend 3 Ki Points to perfectly bolster yourself against harm for 1 minute or until you become incapacitated. During that time, you have resistance to all damage except Force damage.
+You can use your action to spend 4 Ki points to become invisible for 1 minute. During that time, you also have resistance to all damage but force damage.
 
 
 ## Level 19
@@ -1098,9 +1080,9 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 ## Level 20
 
-* Body and Mind
+* Perfect Self
 
-You have honed your body and mind to new heights. Your Dexterity and Wisdom increase by 4.
+When you start battle and have no Ki points remaining, you regain 4 Ki points.
 
 
 
@@ -1356,10 +1338,6 @@ You can spend 1 minute creating camouflage for yourself. Once camouflaged, you g
 
 You are adept at living and traveling in a certain type of terrain.
 
-* Nature's Veil
-
-You draw on the powers of nature to hide yourself from view briefly. As a bonus action, you can magically become invisible, along with any equipment you are wearing or carrying, until the start of your next turn. You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
-
 
 ## Level 12
 
@@ -1461,10 +1439,6 @@ You can take a bonus action on each of your turns in combat. This action can be 
 
 Select a Roguish Archetype that will steer your talents in varying directions.
 
-* Steady Aim
-
-As a bonus action, you give yourself advantage on your next attack roll on the current turn. You can use this bonus action only if you haven't moved during this turn, and after you use the bonus action, your speed is 0 until the end of the current turn.
-
 
 ## Level 4
 
@@ -1474,10 +1448,6 @@ Choose between increasing your ability scores or gaining a bonus feat.
 
 
 ## Level 5
-
-* Cunning Strike
-
-You have developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can forgo Sneak Attack dice to add instead additional Cunning Strike effects.
 
 * Uncanny Dodge
 
@@ -1531,10 +1501,6 @@ Choose between increasing your ability scores or gaining a bonus feat.
 * Blindsense
 
 You are aware of the location of any hidden or invisible creature within 2 cells of you.
-
-* Devious Strike
-
-You have practiced new ways to use your Sneak Attack deviously.
 
 
 ## Level 15
@@ -1628,13 +1594,6 @@ You gain the ability to twist your spells to suit your needs. You gain two Metam
 * Ability Score Choice
 
 Choose between increasing your ability scores or gaining a bonus feat.
-
-
-## Level 5
-
-* Magical Guidance
-
-You can tap into your inner wellspring of magic to try and conjure success from failure. When you make an ability check that fails, you can spend 1 sorcery point to reroll the d20, and you must use the new roll, potentially turning the failure into a success.
 
 
 ## Level 8
