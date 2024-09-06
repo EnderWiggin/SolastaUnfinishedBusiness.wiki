@@ -4,7 +4,9 @@
 
 **STEP 1:** Install Unity Mod Manager (UMM):
 
-
+* Have you read the ATTENTION block?
+* Are you sure you've read it?
+* Come on, you haven't. Please go back and read
 *  Download Unity Mod Manager from [Nexus Mods](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=2705&game_id=2295) and extract the zip to a folder of your preference [don't use the Solasta game folder].
 *  Start the program *UnityModManager.exe*
 *  Select *Solasta: Crown of the Magister* from the list of available games
