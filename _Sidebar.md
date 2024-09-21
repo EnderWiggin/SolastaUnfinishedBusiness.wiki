@@ -20,6 +20,7 @@
 - [[Undead]]
 
 ## Character Options [UB] and [SOL]
+- [[Backgrounds]]
 - [[Races]]
 - [[Subraces]]
 - [[Classes]]
