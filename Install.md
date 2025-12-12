@@ -14,7 +14,7 @@
 *  The Unity Mod Manager should now launch when game is launched
 
 
-![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/UMM-01.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/UMM-01.png?raw=true)
+![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/UMM-01.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/UMM-01.png?raw=true)
 
 **HINT:** Doorstop Proxy is the preferred install method but won't work on some Windows configurations or MacOS. Use the Assembly method as an alternative in case you don't see the UMM UI upon game launch.
 
@@ -24,7 +24,7 @@
 *  Download UB from the [releases](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) section and drag and drop the zip over the UMM Mods tab
 
 
-![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/UMM-02.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/UMM-02.png?raw=true)
+![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/UMM-02.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/UMM-02.png?raw=true)
 
 ## **How to Install - MacOS**
 
@@ -34,15 +34,15 @@
 *  Download the [custom MacOS UMM](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/dev/MacOS/SolastaUnfinishedBusiness-UMM-MACOS.zip), unzip and copy the **Contents** folder to the clipboard
 *  Open Steam or GOG client, navigate to your game library, select Solasta and *Browse Local Files*
 
-    ![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/macos-00.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/macos-00.png?raw=true)
+    ![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/macos-00.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/macos-00.png?raw=true)
 
 *  Right-click **Solasta** and *Show Package Contents*
 
-    ![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/macos-01.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/macos-01.png?raw=true)
+    ![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/macos-01.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/macos-01.png?raw=true)
 
 *  Paste here the contents folder from the clipboard. CHOOSE MERGE!
 
-    ![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/macos-02.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/master/Media/macos-02.png?raw=true)
+    ![https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/macos-02.png?raw=true](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/blob/release/Media/macos-02.png?raw=true)
 
 
 **STEP 2:** Install Unfinished Business (UB):
